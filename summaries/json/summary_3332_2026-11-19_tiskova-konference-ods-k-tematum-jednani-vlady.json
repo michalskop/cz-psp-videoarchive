@@ -1,0 +1,105 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-24T23:34:55",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3332",
+    "name": "Tisková konference ODS k tématům jednání vlády",
+    "classification": "Tiskové konference",
+    "start_date": "2026-11-19T15:38",
+    "end_date": "2026-11-19T15:59",
+    "sources": [
+      "final/event_3332_2026-11-19_tiskova-konference-ods-k-tematum-jednani-vlady.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5820",
+        "playback_start": "2026-11-19T15:38:24"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference byla svolána zástupci ODS, aby reflektovali aktuální politické dění, zejména jednání vlády Andreje Babiše a mezinárodní bezpečnostní agendu. Hlavními tématy byla nejasná pozice premiéra na jednání „koalice ochotných“ ve Velké Británii, vnitřní rozpory ve vládě ohledně dodávek letounů Skyfox na Ukrajinu a kritika neobsazené pozice poradce pro národní bezpečnost.\n\nKromě bezpečnostních otázek se řečníci věnovali také vládní systematizaci státní správy, kritice rušení analytických útvarů a jmenování nového vedení stavebního superúřadu. Cílem konference bylo poukázat na nekonzistentnost vládní politiky a rizika spojená s bezpečnostní situací státu.",
+    "main_points": [
+      "**Jana Černochová (ODS)** — Kritika nejasného mandátu premiéra Babiše v „koalici ochotných“, chaosu kolem dodávek letounů Skyfox na Ukrajinu, 102denní neobsazenosti postu poradce pro národní bezpečnost a působení náměstků bez bezpečnostní prověrky na MO. `[1/00:45]`",
+      "**Jiří Havránek (ODS)** — Ocenění sbírky pro ukrajinské hasiče, kritika netransparentnosti při přesunu úředníků pod stavební superúřad, kritika nákladů na EET (200 mil. Kč) a rušení analytických útvarů státu. `[1/08:01]`"
+    ],
+    "outcome": "Jednání nemělo formální rozhodovací charakter, šlo o vyjádření opozičního postoje. ODS se shodla na kritice vládní nekonzistence, netransparentnosti v bezpečnostních otázkách a neefektivitě v oblasti úspor ve státní správě. Dominujícím postojem je obava z izolace ČR v rámci bezpečnostní politiky a zpochybňování schopnosti vlády řídit státní agendu.",
+    "notes": "Přepis obsahuje drobné chyby v diakritice a občasné stylistické neobratnosti způsobené automatickým přepisem, které však nemají vliv na pochopení obsahu."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Jana Černochová",
+        "person_id": "psp:person:5903",
+        "affiliation": "ODS"
+      },
+      {
+        "name": "Jiří Havránek",
+        "person_id": "psp:person:6755",
+        "affiliation": "ODS"
+      }
+    ],
+    "parties": [
+      "ODS",
+      "SPD"
+    ],
+    "institutions": [
+      "Vláda ČR",
+      "Ministerstvo obrany",
+      "Aero Vodochody",
+      "Český hydrometeorologický ústav"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Funkce poradce pro národní bezpečnost je neobsazená 102 dní, což je v této bezpečnostní situaci obrovským rizikem.",
+      "type": "paraphrase",
+      "speaker": "Jana Černochová",
+      "affiliation": "ODS",
+      "timestamp": "1/04:54",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3332_highlight_00.jpg",
+      "context": "Funkce poradce pro národní bezpečnost byla zřízena v roce 2023. Délku neobsazení postu lze ověřit z oficiálních záznamů Úřadu vlády ČR, přičemž tvrzení o bezpečnostním riziku je subjektivním politickým hodnocením."
+    },
+    {
+      "text": "Vláda Andreje Babiše plánuje navýšit počet úředníků o 200 míst pro správu EET, což znamená náklady zhruba 200 milionů korun ročně.",
+      "type": "paraphrase",
+      "speaker": "Jiří Havránek",
+      "affiliation": "ODS",
+      "timestamp": "1/12:01",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3332_highlight_01.jpg",
+      "context": "Tento výrok se vztahuje k historickému období (vláda Andreje Babiše). Náklady na provoz EET a počet úředníků byly předmětem veřejných debat a rozpočtových analýz MF ČR, nicméně konkrétní čísla se v čase vyvíjela podle rozsahu implementace systému."
+    },
+    {
+      "text": "Na Ministerstvu obrany sedí dva náměstci a ani jeden z nich nemá bezpečnostní prověrku, přestože je zákonem povinná.",
+      "type": "paraphrase",
+      "speaker": "Jana Černochová",
+      "affiliation": "ODS",
+      "timestamp": "1/07:10",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3332_highlight_02.jpg",
+      "context": "Zákon č. 412/2005 Sb., o ochraně utajovaných informací, stanovuje povinnost prověrky pro určité funkce. Ověření konkrétních osob vyžaduje nahlédnutí do personálních spisů ministerstva, které nejsou veřejně dostupné; tvrzení je tedy bez konkrétních jmen obtížně verifikovatelné."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kdo:** Jana Černochová (ODS)\n**Co:** Upozornila, že na Ministerstvu obrany sedí dva náměstci bez bezpečnostní prověrky, přestože je zákon vyžaduje.\n**Proč:** Je to politicky citlivé, protože jde o přímé ohrožení bezpečnosti státu a obcházení zákona v klíčovém silovém resortu.\n**Čas:** 1/06:03",
+      "speaker": "Jana Černochová",
+      "affiliation": "ODS",
+      "timestamp": "1/06:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3332_controversy_00.jpg",
+      "context": "Jde o zopakování tvrzení z bodu h2. Povinnost bezpečnostní prověrky pro náměstky na Ministerstvu obrany vyplývá ze zákona č. 412/2005 Sb., pokud se seznamují s utajovanými informacemi; ověření aktuálního stavu prověrek konkrétních osob podléhá režimu utajení."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

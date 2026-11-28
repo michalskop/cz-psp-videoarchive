@@ -1,0 +1,104 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-28T18:12:02",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3360",
+    "name": "Tisková konference ODS po jednání stínové vlády",
+    "classification": "Tiskové konference",
+    "start_date": "2026-11-26T12:41",
+    "end_date": "2026-11-26T12:52",
+    "sources": [
+      "final/event_3360_2026-11-26_tiskova-konference-ods-po-jednani-stinove-vlady.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5852",
+        "playback_start": "2026-11-26T12:41:23",
+        "from_sec": 2
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference se zaměřila na prezentaci postojů stínové vlády ODS k problematice migrace, kterou strana považuje za jedno z klíčových bezpečnostních témat současnosti. Cílem bylo definovat jasný přístup k rozlišení mezi nelegální migrací (kterou strana odmítá) a legální migrací (kterou považuje za nezbytnou pro pracovní trh).\n\nStínová vláda ODS představila 10 tezí, které mají sloužit jako základ pro budoucí strategii státu. Důraz byl kladen na ochranu vnějších hranic EU, efektivní návratovou politiku, přípravu na ukončení dočasné ochrany pro uprchlíky z Ukrajiny a nutnost transparentní komunikace vlády vůči veřejnosti, aby se předešlo šíření dezinformací a zbytečného strachu.",
+    "main_points": [
+      "**Martin Kupka (ODS, stínový premiér)** — Zdůraznil, že v migrační politice není prostor pro politickou korektnost. Požaduje, aby vláda podala jasnou zprávu o aktuálním stavu migrace v ČR a připravila se na možný migrační tlak. Zdůraznil potřebu férových podmínek pro osoby s dočasnou ochranou po skončení válečného konfliktu na Ukrajině. `[1/02:02]`",
+      "**Martin Červíček (ODS, stínový ministr vnitra)** — Představil 10 tezí stínové vlády. Podporuje migrační pakt v částech týkajících se ochrany vnějších hranic a kooperace států, ale kritizuje návratovou politiku a princip solidarity. Navrhuje zřizování návratových center a zdůrazňuje nutnost, aby stát aktivně rozhodoval o tom, jaké profese a lidi v rámci legální migrace na území ČR přijme. `[1/04:02]`"
+    ],
+    "outcome": "Jednání stínové vlády vyústilo v definování 10 tezí k migrační politice, které ODS nabízí vládě jako podklad pro další strategickou diskuzi. Konsenzem je odmítnutí nelegální migrace, podpora selektivní legální pracovní migrace a požadavek na revizi nefunkčních prvků evropského migračního paktu.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Martin Kupka",
+        "person_id": "psp:person:6538",
+        "affiliation": "ODS"
+      },
+      {
+        "name": "Martin Červíček",
+        "person_id": "psp:person:6595",
+        "affiliation": "ODS"
+      }
+    ],
+    "parties": [
+      "ODS"
+    ],
+    "institutions": [
+      "stínová vláda ODS",
+      "Poslanecká sněmovna",
+      "Evropská unie"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Stát musí chtít rozhodovat o tom, jaký kód, jaký profese, jaký lidi chce vlastně na našem území mít.",
+      "type": "paraphrase",
+      "speaker": "Martin Červíček",
+      "affiliation": "ODS",
+      "timestamp": "1/04:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3360_highlight_00.jpg",
+      "context": "Jde o politický postoj k imigrační politice. Stát má v rámci své suverenity a zákonů (např. zákon č. 326/1999 Sb., o pobytu cizinců) zákonné nástroje k regulaci migrace a určování priorit v oblasti pracovní migrace."
+    },
+    {
+      "text": "V případě migrační politiky není žádný prostor pro politickou korektnost, váhavost, musí být úplně jasný ten základní princip fungování.",
+      "type": "citation",
+      "speaker": "Martin Kupka",
+      "affiliation": "ODS",
+      "timestamp": "1/00:42",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3360_highlight_01.jpg",
+      "context": "Jde o subjektivní politické vyjádření. Migrační politika EU a ČR je definována řadou mezinárodních smluv a unijních předpisů, přičemž míra „politické korektnosti“ v diskuzi je věcí politické interpretace, nikoliv ověřitelný fakt."
+    },
+    {
+      "text": "My nemůžeme migrační pakt odmítat en bloc, ale neříkejme, že všechno je funkční, protože není.",
+      "type": "paraphrase",
+      "speaker": "Martin Červíček",
+      "affiliation": "ODS",
+      "timestamp": "1/06:06",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3360_highlight_02.jpg",
+      "context": "Nový migrační a azylový balíček EU byl schválen v dubnu 2024. Výrok reflektuje fakt, že ČR pro některé části balíčku hlasovala a pro jiné nikoliv, a poukazuje na probíhající debatu o implementačních výzvách a efektivitě těchto opatření."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kdo:** Martin Červíček (ODS)\n**Co:** Podpora zřizování návratových center pro nelegální migranty mimo území EU (např. ve Rwandě).\n**Proč:** Jde o politicky citlivé téma, které vyvolává debaty o lidských právech a etice v rámci evropské migrační politiky.\n**Čas:** 1/04:02",
+      "speaker": "Martin Červíček",
+      "affiliation": "ODS",
+      "timestamp": "1/04:02",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3360_controversy_00.jpg",
+      "context": "Debata o externích azylových centrech (tzv. 'offshoring') je aktuálním tématem na úrovni EU, inspirovaným např. britským modelem (Rwanda). Zatím neexistuje žádná legislativní shoda EU, která by taková centra plošně zřizovala; jde o návrh, který je předmětem právních a etických sporů ohledně souladu s Úmluvou o ochraně lidských práv."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

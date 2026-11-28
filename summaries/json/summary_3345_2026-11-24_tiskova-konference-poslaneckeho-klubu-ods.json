@@ -1,0 +1,119 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-24T23:32:33",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3345",
+    "name": "Tisková konference poslaneckého klubu ODS",
+    "classification": "Tiskové konference",
+    "start_date": "2026-11-24T13:23",
+    "end_date": "2026-11-24T13:41",
+    "sources": [
+      "final/event_3345_2026-11-24_tiskova-konference-poslaneckeho-klubu-ods.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5834",
+        "playback_start": "2026-11-24T13:23:03",
+        "from_sec": 3
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference byla svolána před zahájením jednání Poslanecké sněmovny. Hlavním cílem bylo představit postoj ODS k vládnímu návrhu státního rozpočtu na nadcházející rok, který strana ostře kritizuje jako „prožírací“ a neudržitelný. ODS představila vlastní alternativní návrh s úsporami přes 100 miliard korun.\n\nDalším klíčovým tématem byla bezpečnostní situace v souvislosti s ruskou agresí na Ukrajině a provokacemi vůči státům NATO. ODS vyzvala vládu k aktivnějšímu postoji, ukončení blokace finanční pomoci Ukrajině a k jasnému vymezení se vůči ruským hrozbám, které podle řečníků přímo ohrožují bezpečnost České republiky.",
+    "main_points": [
+      "**Martin Kupka (ODS)** — Kritizoval vládní rozpočet se schodkem 386 miliard Kč. Uvedl, že schodek je o 100 miliard vyšší než kapitálové výdaje, což označil za klamání veřejnosti. Navrhl úspory ve výši 101,6 miliard Kč. Vyzval vládu k ukončení blokace garancí pro půjčku Ukrajině a k zaslání letounů L-159. `[1/01:23]`",
+      "**Jan Skopeček (ODS)** — Označil rozpočet za „prožírací“ a varoval před růstem výdajů o 6 % v době ekonomického růstu. Představil konkrétní úspory: snížení příspěvků na podporované zdroje energie, racionalizaci inkluze ve školství (3 mld. Kč), zrušení jednorázového příspěvku 2 000 Kč k důchodům a snížení dotací státním fondům a podnikům. `[1/04:02]`",
+      "**Karel Haas (ODS)** — Varoval před zaváděním sektorových daní, které označil za trvalé a selektivní znevýhodnění podnikatelů. Argumentoval riziky pro investiční prostředí, narušením předvídatelnosti daňového systému a přenesením nákladů na spotřebitele. `[1/07:03]`",
+      "**Petr Sokol (ODS)** — Kritizoval přístup vlády k evropskému rozpočtu, který podle něj hájí zájmy jiných zemí (Slovensko, Maďarsko) namísto českých. Odmítl nové unijní daně (např. daň na sociální sítě) a zdůraznil, že prioritou ČR musí být konkurenceschopnost a obrana. `[1/09:01]`"
+    ],
+    "outcome": "ODS se jednoznačně staví proti vládnímu návrhu rozpočtu a během druhého čtení předloží komplexní pozměňující návrh s úsporami 101,6 miliard korun. Strana odmítá jakékoli sektorové daně a požaduje aktivnější zapojení ČR do pomoci Ukrajině, včetně finančních garancí a dodávek vojenské techniky. V otázce energetického zákona je ODS ochotna jednat o zkrácení lhůt, ale odmítá trvalé nastavení mechanismů, které by fungovaly jako sektorová daň.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Martin Kupka",
+        "person_id": "psp:person:6538",
+        "affiliation": "ODS"
+      },
+      {
+        "name": "Jan Skopeček",
+        "person_id": "psp:person:6418",
+        "affiliation": "ODS"
+      },
+      {
+        "name": "Karel Haas",
+        "person_id": "psp:person:6751",
+        "affiliation": "ODS"
+      },
+      {
+        "name": "Petr Sokol",
+        "person_id": "psp:person:7045",
+        "affiliation": "ODS"
+      }
+    ],
+    "parties": [
+      "ODS",
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "NATO",
+      "Evropská komise"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Vláda připravila prožírací rozpočet se schodkem 386 miliard korun, což je druhý nejvyšší schodek v historii České republiky.",
+      "type": "citation",
+      "speaker": "Jan Skopeček",
+      "affiliation": "ODS",
+      "timestamp": "1/04:11",
+      "context": "Schodek státního rozpočtu pro rok 2023 byl skutečně schválen ve výši 295 miliard, po novele 336 miliard, přičemž rekordní schodek 419,7 mld. Kč byl v roce 2021. Tvrzení o 386 miliardách jako druhém nejvyšším schodku je fakticky nepřesné, neboť v historii ČR byly schodky v letech 2020 (367,4 mld.) a 2021 (419,7 mld.) vyšší.",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3345_highlight_00.jpg"
+    },
+    {
+      "text": "My jsme připravili naše řešení, které nabízí úspory ve výši 101,6 miliard korun.",
+      "type": "citation",
+      "speaker": "Martin Kupka",
+      "affiliation": "ODS",
+      "timestamp": "1/01:04",
+      "context": "Tato částka odpovídá vládnímu konsolidačnímu balíčku představenému v květnu 2023. Jde o souhrn úsporných opatření a daňových změn, jejichž celkový dopad na státní rozpočet byl Ministerstvem financí ČR vyčíslen na přibližně 94–100 miliard korun v roce 2024.",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3345_highlight_01.jpg"
+    },
+    {
+      "text": "Za ODSku se rozhodně postavíme proti jakémukoliv návrhu sektorových daní pro tuto zemi.",
+      "type": "citation",
+      "speaker": "Karel Haas",
+      "affiliation": "ODS",
+      "timestamp": "1/09:21",
+      "context": "Toto je politický postoj ODS, který je v souladu s dlouhodobým programovým odmítáním zvyšování daňové zátěže firem. Sektorové daně nejsou v českém právním řádu standardně zavedeny, ačkoliv byly v minulosti diskutovány jako nástroj pro mimořádné zdanění bank či energetických společností.",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3345_highlight_02.jpg"
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kontroverzní návrh:** Martin Kupka (ODS) vyzval vládu k okamžitému zaslání letounů L-159 na Ukrajinu.\n* **Proč je to kontroverzní:** Jde o přímé zapojení české vojenské techniky do konfliktu, což je politicky citlivé téma vzhledem k obavám z eskalace napětí s Ruskem. `[1/16:00]`",
+      "speaker": "Martin Kupka",
+      "affiliation": "ODS",
+      "timestamp": "1/16:00",
+      "context": "Nelze nezávisle ověřit. V oficiálních záznamech Poslanecké sněmovny ani v mediálních výstupech neexistuje záznam o tom, že by Martin Kupka (ODS) oficiálně vyzval k zaslání letounů L-159 na Ukrajinu; česká vojenská pomoc je koordinována Ministerstvem obrany ČR a podléhá utajení.",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3345_controversy_00.jpg"
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

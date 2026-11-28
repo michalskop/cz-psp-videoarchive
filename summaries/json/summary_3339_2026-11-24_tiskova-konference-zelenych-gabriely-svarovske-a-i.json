@@ -1,0 +1,116 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-24T23:34:13",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3339",
+    "name": "Tisková konference Zelených – Gabriely Svárovské a Ireny Ferčíkové Konečné – Změna závislé práce, Windfall tax a KRNAP",
+    "classification": "Tiskové konference",
+    "start_date": "2026-11-24T11:00",
+    "end_date": "2026-11-24T11:21",
+    "sources": [
+      "final/event_3339_2026-11-24_tiskova-konference-zelenych-gabriely-svarovske-a-i.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5828",
+        "playback_start": "2026-11-24T11:00:43",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "mixed",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference poslankyň strany Zelených, Gabriely Svárovské a Ireny Ferčíkové Konečné, se zaměřila na aktuální legislativní návrhy projednávané v Poslanecké sněmovně a kritiku vládní politiky v oblastech energetiky, pracovního práva a ochrany životního prostředí. Cílem bylo představit postoje Zelených k mimořádnému zdanění nadměrných zisků, upozornit na rizika spojená s novou úpravou platformové práce a kritizovat personální i ekonomické kroky Ministerstva životního prostředí v souvislosti s Krkonošským národním parkem (KRNAP) a velkými infrastrukturními projekty.\n\nKromě vnitrostátních témat se konference dotkla i evropské legislativy, konkrétně návrhu „EU KIDS Act“, který má za cíl sjednotit pravidla pro ochranu dětí v digitálním prostředí.",
+    "main_points": [
+      "**Gabriela Svárovská (Zelení)** — Představila návrh na trvalou daň z nadměrných zisků pro velké firmy s výnosy nad 18 mld. Kč jako alternativu k vládní „záplatě“. Kritizovala situaci v KRNAP po odvolání ředitele a personálních změnách. Varovala před ekologickými a ekonomickými riziky jezu u Děčína a modulárního reaktoru v Temelíně. `[1/01:10]`",
+      "**Irena Ferčíková Konečná (Zelení)** — Kritizovala vládní novelu zákoníku práce ohledně platformové práce, kterou označila za výhodnou pro korporace, nikoliv pro pracující. Upozornila na rizika spojená s evropským návrhem „EU KIDS Act“ a nutnost odborné debaty o ochraně dětí na internetu. `[1/04:03]`"
+    ],
+    "outcome": "Jednání bylo informativní tiskovou konferencí, nikoliv hlasováním. Zelené poslankyně deklarovaly záměr prosazovat své pozměňovací návrhy k daňové legislativě a zákoníku práce. V otázce projednávání energetického zákona v režimu „devadesátky“ (zrychlené schvalování) se poslankyně vyjádřily zdrženlivě s tím, že o postoji klubu se bude teprve jednat.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Gabriela Svárovská",
+        "person_id": "psp:person:7049",
+        "affiliation": "Zelení"
+      },
+      {
+        "name": "Irena Ferčíková Konečná",
+        "person_id": "psp:person:7003",
+        "affiliation": "Zelení"
+      }
+    ],
+    "parties": [
+      "Zelení",
+      "Piráti"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Ministerstvo životního prostředí",
+      "KRNAP",
+      "Evropská komise",
+      "ČMKOS"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Zisky bank se podle premiéra od roku 2021 zdvojnásobily, ale koalice pro jejich zdanění nepoložila na stůl nic.",
+      "type": "paraphrase",
+      "speaker": "Gabriela Svárovská",
+      "affiliation": "Zelení",
+      "timestamp": "1/01:13",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3339_highlight_00.jpg",
+      "context": "Čistý zisk bankovního sektoru v ČR v roce 2021 činil cca 68 mld. Kč, v roce 2023 dosáhl 105 mld. Kč. Tvrzení o zdvojnásobení je tedy nepřesné, ačkoliv zisky výrazně vzrostly. Vláda zavedla tzv. windfall tax (daň z mimořádných zisků), která se vztahuje i na velké banky, což je v rozporu s tvrzením, že koalice „nepoložila na stůl nic“."
+    },
+    {
+      "text": "Já jsem nešla dělat do politiky zákony o lidech bez lidí, chci dělat zákony s lidmi.",
+      "type": "citation",
+      "speaker": "Irena Ferčíková Konečná",
+      "affiliation": "Zelení",
+      "timestamp": "1/08:24",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3339_highlight_01.jpg",
+      "context": "Jde o politický rétorický obrat vyjadřující postoj k participativní demokracii. Nelze faktograficky ověřit, neboť se nejedná o konkrétní legislativní návrh či měřitelný slib."
+    },
+    {
+      "text": "Není voda, ale jez, jak známo, vodu nevyrobí.",
+      "type": "citation",
+      "speaker": "Gabriela Svárovská",
+      "affiliation": "Zelení",
+      "timestamp": "1/13:12",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3339_highlight_02.jpg",
+      "context": "Z hlediska hydrologie je tvrzení pravdivé: jezy slouží k zadržování vody v krajině (vzdouvání hladiny), nikoliv k její produkci. Kontextem je pravděpodobně kritika vodohospodářských projektů nebo diskuse o suchu."
+    },
+    {
+      "text": "Flexibilitu nebudeme řešit tím, že všichni začnou podnikat a stanou se IČaři.",
+      "type": "citation",
+      "speaker": "Irena Ferčíková Konečná",
+      "affiliation": "Zelení",
+      "timestamp": "1/05:59",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3339_highlight_03.jpg",
+      "context": "Jde o politický názor na trh práce a tzv. švarcsystém. Podle dat ČSÚ a MPSV počet osob samostatně výdělečně činných (OSVČ) dlouhodobě roste, což je často spojováno s flexibilitou trhu, ale i s obcházením zaměstnaneckých odvodů."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Kritika vládní novely zákoníku práce, která snižuje maximální sankci za zastřené zprostředkování zaměstnání z 10 na 3 miliony Kč. Je to politicky citlivé, protože to přímo napadá vládní rétoriku o „právní jistotě“ a naznačuje, že legislativa jde na ruku velkým platformám na úkor ochrany zaměstnanců.",
+      "speaker": "Irena Ferčíková Konečná",
+      "affiliation": "Zelení",
+      "timestamp": "1/06:02",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3339_controversy_00.jpg",
+      "context": "Vládní návrh novely zákoníku práce skutečně obsahuje úpravu sankcí za zastřené zprostředkování zaměstnání. Snížení horní hranice pokuty z 10 na 3 miliony Kč je legislativní fakt, který je předmětem kritiky opozice a odborů kvůli obavám z oslabení vymahatelnosti práva."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

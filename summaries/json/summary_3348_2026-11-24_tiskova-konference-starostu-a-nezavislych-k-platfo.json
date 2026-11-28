@@ -1,0 +1,135 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-24T23:31:22",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3348",
+    "name": "Tisková konference Starostů a nezávislých k platformové práci a podpoře v nezaměstnanosti",
+    "classification": "Tiskové konference",
+    "start_date": "2026-11-24T14:30",
+    "end_date": "2026-11-24T14:45",
+    "sources": [
+      "final/event_3348_2026-11-24_tiskova-konference-starostu-a-nezavislych-k-platfo.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5837",
+        "playback_start": "2026-11-24T14:30:43"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference zástupců hnutí STAN, Pirátů a Českomoravské konfederace odborových svazů (ČMKOS) se zaměřila na kritiku vládních návrhů v oblasti pracovního práva a sociální politiky. Hlavními tématy byla transpozice evropské směrnice o platformové práci, kterou řečníci vnímají jako ohrožení pracovních podmínek a legalizaci švarcsystému, a nesouhlas se snižováním podpory v nezaměstnanosti.\n\nCílem jednání bylo upozornit na rizika spojená s redefinicí závislé práce, která podle řečníků povede k výpadkům příjmů státního rozpočtu v řádech miliard korun a k destabilizaci pracovního trhu. Účastníci zároveň vyzvali vládu k přehodnocení těchto kroků a zdůraznili potřebu ochrany zaměstnanců před tlakem na přechod na práci na IČO.",
+    "main_points": [
+      "**Pavla Pivoňka Vaňková (STAN)** — Kritizovala vládní koalici za „destrukci pracovního trhu“ a redefinici závislé práce. Upozornila, že změny motivují zaměstnavatele k využívání práce na IČO (švarcsystém), což je v rozporu s bojem proti šedé ekonomice. Zdůraznila, že STAN nepodpoří žádnou kompromisní variantu v otázce platformové práce. `[1/02:04]`",
+      "**Irena Ferčíková Konečná (Piráti)** — Upozornila, že transpozice směrnice o platformové práci by měla zlepšovat podmínky, nikoliv snižovat úroveň ochrany, což čl. 26 směrnice přímo zakazuje. Varovala, že současný návrh slouží velkým korporacím a vytváří návod na obcházení zákoníku práce. `[1/04:01]`",
+      "**Eliška Olšáková (STAN)** — Poukázala na absenci dopadových studií (RIA) u vládního tisku 300. Varovala před propadem příjmů státního rozpočtu o 10–12 miliard korun ročně. Představila pozměňovací návrhy na odklad účinnosti systému odměňování a sankcí o půl roku, aby se předešlo administrativnímu kolapsu příspěvkových organizací. `[1/06:01]`",
+      "**Josef Středula (ČMKOS)** — Označil vládní návrhy za „neumětelství nebo úmysl“ sloužící vlastníkům kapitálu. Odmítl jakékoliv snižování podpory v nezaměstnanosti a zdůraznil, že ČMKOS s takovým krokem nikdy nesouhlasila. Varoval, že snižování podpory v době rostoucí nezaměstnanosti poškozuje ekonomiku a spotřebu domácností. `[1/08:04]`"
+    ],
+    "outcome": "Jednání vyústilo v jasné odmítnutí vládních návrhů ze strany zástupců STAN, Pirátů a odborů. Nebylo dosaženo žádného konsenzu s vládní koalicí; naopak, řečníci vyzvali vládu ke stažení požadavku na redefinici závislé práce. Poslankyně STAN podaly pozměňovací návrhy směřující k odkladu účinnosti některých opatření, aby se předešlo negativním dopadům na příspěvkové organizace a zaměstnance.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Pavla Pivoňka Vaňková",
+        "person_id": "psp:person:6762",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Eliška Olšáková",
+        "person_id": "psp:person:6766",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Irena Ferčíková Konečná",
+        "person_id": "psp:person:7003",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Josef Středula",
+        "person_id": null,
+        "affiliation": "ČMKOS"
+      }
+    ],
+    "parties": [
+      "STAN",
+      "Piráti",
+      "ČMKOS",
+      "SPD",
+      "ANO"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Českomoravská konfederace odborových svazů"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Analýza například PAQ Research, ale i odborů, jasně ukazuje, že přijdeme v rozpočtu o miliardy.",
+      "type": "paraphrase",
+      "speaker": "Pavla Pivoňka Vaňková",
+      "affiliation": "STAN",
+      "timestamp": "1/12:17",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3348_highlight_00.jpg",
+      "context": "PAQ Research v analýzách dopadů změn v zákoníku práce a odvodových povinnostech skutečně upozorňuje na rizika výpadků příjmů veřejných rozpočtů v důsledku plošného přechodu na práci na IČO. Výpočet konkrétních miliardových ztrát je však závislý na zvoleném modelu a předpokládaném rozsahu přesunu zaměstnanců do švarcsystému."
+    },
+    {
+      "text": "Čl. 26 směrnice o platformové práci přímo zakazuje, aby se v rámci transpozice snížila úroveň ochrany.",
+      "type": "citation",
+      "speaker": "Irena Ferčíková Konečná",
+      "affiliation": "Piráti",
+      "timestamp": "1/03:40",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3348_highlight_01.jpg",
+      "context": "Směrnice Evropského parlamentu a Rady (EU) 2024/1785 o zlepšení pracovních podmínek při práci za pomoci platforem obsahuje v článku 26 ustanovení o 'úrovni ochrany', které členským státům zakazuje využít transpozici směrnice jako odůvodnění pro snížení celkové úrovně ochrany pracovníků v dotčené oblasti."
+    },
+    {
+      "text": "Pokud nebudeme mít odvody, které dneska jsou a pokud budou lidé pracovat ve švarcsystému, budeme mít ještě větší dluh.",
+      "type": "citation",
+      "speaker": "Eliška Olšáková",
+      "affiliation": "STAN",
+      "timestamp": "1/06:01",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3348_highlight_02.jpg",
+      "context": "Tvrzení o prohloubení dluhu při masivním rozšíření švarcsystému vychází z principu fungování průběžného důchodového systému a zdravotního pojištění, kde OSVČ odvádějí výrazně nižší pojistné než zaměstnanci. Ekonomické dopady jsou předmětem odborné debaty, ale dlouhodobě nižší příjmy z odvodů jsou doložitelné daty MF ČR a ČSÚ."
+    },
+    {
+      "text": "ČMKOS nikdy nikomu a je to pro mě nepředstavitelné, že by dali jakýkoliv souhlas ve věci snížení podpor v nezaměstnanosti.",
+      "type": "citation",
+      "speaker": "Josef Středula",
+      "affiliation": "ČMKOS",
+      "timestamp": "1/14:35",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3348_highlight_03.jpg",
+      "context": "Postoj ČMKOS k podpoře v nezaměstnanosti je dlouhodobě konzistentní a odbory se proti jejímu snižování veřejně vymezují. Zápisy z jednání tripartity potvrzují, že ČMKOS k takovému kroku nedala souhlasné stanovisko."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "*   **Kdo:** Pavla Pivoňka Vaňková (STAN) a Irena Ferčíková Konečná (Piráti).\n    *   **Co:** Tvrdí, že vládní redefinice závislé práce fakticky legalizuje švarcsystém a motivuje firmy k rušení pracovních smluv ve prospěch práce na IČO.\n    *   **Proč:** Je to politicky citlivé, protože vláda (zejména Aleš Juchelka) tyto kroky prezentuje jako modernizaci, zatímco opozice a odbory v nich vidí ohrožení práv zaměstnanců a výpadek daňových příjmů.\n    *   **Čas:** 1/02:04",
+      "speaker": "Pavla Pivoňka Vaňková",
+      "affiliation": "STAN",
+      "timestamp": "1/02:04",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3348_controversy_00.jpg",
+      "context": "Otázka, zda redefinice závislé práce fakticky legalizuje švarcsystém, je předmětem právního sporu. Zatímco zastánci vládního návrhu argumentují flexibilitou trhu práce, kritici (včetně PAQ Research a odborů) varují, že zmírnění definice závislé práce oslabí vymahatelnost práva a motivuje k obcházení zákoníku práce."
+    },
+    {
+      "statement": "*   **Kdo:** Josef Středula (ČMKOS) reagující na tvrzení SPD (Okamura, Fiala).\n    *   **Co:** Středula kategoricky popřel, že by ČMKOS souhlasila se snížením podpory v nezaměstnanosti, a označil taková tvrzení za nepravdivá.\n    *   **Proč:** Jde o přímý střet mezi odbory a politickou stranou (SPD) ohledně interpretace vyjednávání o sociálních reformách.\n    *   **Čas:** 1/12:05",
+      "speaker": "Josef Středula",
+      "affiliation": "ČMKOS",
+      "timestamp": "1/12:05",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3348_controversy_01.jpg",
+      "context": "Středulovo tvrzení je ověřitelné skrze veřejná prohlášení ČMKOS a záznamy z jednání Rady hospodářské a sociální dohody (tripartity). Neexistuje žádný oficiální dokument, který by dokládal souhlas ČMKOS se snížením podpory v nezaměstnanosti."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

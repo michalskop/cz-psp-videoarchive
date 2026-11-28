@@ -1,0 +1,132 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-24T23:32:59",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3338",
+    "name": "27. schůze Rozpočtového výboru",
+    "classification": "Jednání výborů",
+    "start_date": "2026-11-24T08:01",
+    "end_date": "2026-11-24T08:38",
+    "sources": [
+      "final/event_3338_2026-11-24_27-schuze-rozpoctoveho-vyboru.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5826",
+        "playback_start": "2026-11-24T08:01:27",
+        "from_sec": 3
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání 27. schůze Rozpočtového výboru Poslanecké sněmovny se konalo dne 24. listopadu 2026. Hlavním cílem schůze bylo projednání rozpočtových opatření v kapitole Ministerstva práce a sociálních věcí (MPSV) a následné jednání garančního výboru k pozměňovacím návrhům ke sněmovnímu tisku č. 311.\n\nV rámci prvního bloku výbor schválil změny závazných ukazatelů v rozpočtu MPSV, které byly vyvolány legislativními změnami a posunem náběhu tzv. „superdávky“. Druhá část jednání byla věnována hlasování o stanoviscích k rozsáhlému balíku pozměňovacích návrhů k daňové legislativě (sněmovní tisk č. 311), přičemž výbor u všech předložených návrhů přijal nedoporučující stanovisko.",
+    "main_points": [
+      "**Karel Tauchman (MPSV)** — Prezentoval rozpočtové opatření v kapitole 313, způsobené posunem náběhu superdávky. Uvedl poklesy u dávek státní sociální pomoci (-32,79 %) a nárůst u pěstonské péče (+12,27 %). `[1/02:09]`",
+      "**Jiří Havránek (poslanec)** — Zpravodaj, který potvrdil, že změny jsou technického rázu v důsledku legislativních změn. `[1/04:00]`",
+      "**Vendula Svobodová (poslankyně)** — Předložila návrh B1 na úpravu sektorové daně. `[1/16:14]`",
+      "**Jan Jakob (poslanec)** — Předložil návrhy F1, F2, F3 týkající se sektorové daně a hrubé marže. `[1/18:00]`",
+      "**Marian Jurečka (poslanec)** — Předložil sérii návrhů E1–E9 zaměřených na zemědělský sektor a daňové bonusy. `[1/24:02]`",
+      "**Sedmihradská (poslankyně)** — Předložila návrhy A1–A9 v rámci „chytré reformy“. `[1/18:00]`"
+    ],
+    "outcome": "Výbor přijal 195. usnesení, kterým schválil rozpočtové opatření v kapitole MPSV. K celému balíku pozměňovacích návrhů ke sněmovnímu tisku č. 311 (daňová legislativa) přijal výbor nedoporučující stanovisko. Další schůze byla stanovena na 9. prosince 2026.",
+    "notes": "Přepis obsahuje četné technické chyby, opakující se fráze a místy nesrozumitelné pasáže způsobené automatickým přepisem."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Karel Tauchman",
+        "person_id": null,
+        "affiliation": "MPSV"
+      },
+      {
+        "name": "Jiří Havránek",
+        "person_id": "psp:person:6755",
+        "affiliation": null
+      },
+      {
+        "name": "Vendula Svobodová",
+        "person_id": "psp:person:7051",
+        "affiliation": null
+      },
+      {
+        "name": "Jan Jakob",
+        "person_id": "psp:person:6687",
+        "affiliation": null
+      },
+      {
+        "name": "Marian Jurečka",
+        "person_id": "psp:person:6205",
+        "affiliation": null
+      },
+      {
+        "name": "Sedmihradská",
+        "person_id": "psp:person:7042",
+        "affiliation": null
+      },
+      {
+        "name": "Patrik Pařil",
+        "person_id": "psp:person:7031",
+        "affiliation": null
+      }
+    ],
+    "parties": [],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Rozpočtový výbor",
+      "Ministerstvo práce a sociálních věcí",
+      "Ministerstvo financí"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Navrhované rozpočtové opatření reaguje na aktuální vývoj čerpání výdajů v kapitole MPSV, zejména tříměsíční posun náběhu superdávky.",
+      "type": "paraphrase",
+      "speaker": "Karel Tauchman",
+      "affiliation": "MPSV",
+      "timestamp": "1/02:49",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3338_highlight_00.jpg",
+      "context": "Změna termínu náběhu tzv. superdávky (sloučení čtyř sociálních dávek do jedné) je v souladu s aktuální legislativní úpravou MPSV, která posunula účinnost reformy na 1. července 2025. Rozpočtové dopady jsou vázány na harmonogram implementace systému v rámci MPSV."
+    },
+    {
+      "text": "Snížení sazby mimořádné sektorové daně na 25 % a rozšíření o uhelné elektrárny.",
+      "type": "citation",
+      "speaker": "Vendula Svobodová",
+      "affiliation": null,
+      "timestamp": "1/16:46",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3338_highlight_01.jpg",
+      "context": "Daň z neočekávaných zisků (tzv. windfall tax) byla zavedena zákonem č. 458/2022 Sb. Návrh na změnu sazby či rozšíření základu daně o uhelné elektrárny je politickým návrhem, který podléhá legislativnímu procesu v rámci projednávání daňových zákonů."
+    },
+    {
+      "text": "Výbor zaujímá nedoporučující stanovisko ke všem předloženým pozměňovacím návrhům.",
+      "type": "paraphrase",
+      "speaker": "Patrik Pařil",
+      "affiliation": null,
+      "timestamp": "1/32:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3338_highlight_02.jpg",
+      "context": "Jedná se o procedurální fakt. Stanoviska výborů Poslanecké sněmovny jsou veřejně dostupná v systému digitální knihovny PSP ČR (sněmovní tisky) a odrážejí aktuální hlasování členů výboru."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Předložení a následné zamítnutí všech pozměňovacích návrhů k daňovému tisku č. 311 vládní většinou v rozpočtovém výboru.",
+      "speaker": "Vendula Svobodová, Jan Jakob, Marian Jurečka, Sedmihradská",
+      "affiliation": null,
+      "timestamp": "1/16:14",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3338_controversy_00.jpg",
+      "context": "Průběh hlasování ve výborech je zaznamenán v zápisech z jednání příslušného výboru. Zamítnutí pozměňovacích návrhů vládní většinou je standardním politickým procesem, který lze ověřit v hlasovacích protokolech konkrétního výboru ke sněmovnímu tisku č. 311."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}

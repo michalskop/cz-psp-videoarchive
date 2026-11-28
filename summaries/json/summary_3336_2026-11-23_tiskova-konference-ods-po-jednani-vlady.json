@@ -1,0 +1,96 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-24T23:34:39",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3336",
+    "name": "Tisková konference ODS po jednání vlády",
+    "classification": "Tiskové konference",
+    "start_date": "2026-11-23T14:30",
+    "end_date": "2026-11-23T14:42",
+    "sources": [
+      "final/event_3336_2026-11-23_tiskova-konference-ods-po-jednani-vlady.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5824",
+        "playback_start": "2026-11-23T14:30:19"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference ODS se zaměřila na reflexi aktuální bezpečnostní situace v souvislosti s válkou na Ukrajině, kritiku postoje současné vlády k evropské pomoci a rozpočtové politice a vyjádření k vnitrostátním tématům, jako je regulace cen pohonných hmot a legislativní návrhy v dopravě.\n\nCílem vystoupení bylo prezentovat opoziční pohled na zahraniční politiku, zdůraznit potřebu aktivní podpory Ukrajiny jako součásti české národní bezpečnosti a představit alternativní návrhy ODS pro státní rozpočet.",
+    "main_points": [
+      "**Martin Kupka (ODS)** — prezentoval následující body:\n    *   **Ukrajina:** Upozornil na kritickou situaci na Ukrajině po své třetí návštěvě země. Zdůraznil, že ruská agrese představuje přímou hrozbu pro bezpečnost Evropy a ČR. `[1/02:03]`\n    *   **Kritika vlády:** Vyzval vládu k předvolání ruské velvyslankyně v reakci na útoky na rakouskou ambasádu a provokace v Polsku. `[1/04:03]`\n    *   **Sankce a pomoc:** Kritizoval selhávání kontroly sankcí a odmítavý postoj Andreje Babiše k evropské půjčce pro Ukrajinu, která by mohla podpořit český obranný průmysl. `[1/04:03]`\n    *   **Rozpočet:** Představil web `lepsirozpocet.cz` jako alternativu k vládnímu návrhu. Prosazuje šetření na provozu institucí a dotacích. `[1/06:00]`\n    *   **Doprava:** Podpořil zpřísnění trestů za agresivní jízdu, ale vyjádřil výhrady k zabavování vozidel třetím osobám. `[1/08:03]`\n    *   **Pohonné hmoty:** Podpořil snížení spotřební daně, ale kritizoval zastropování cen jako zbytečný zásah do trhu. `[1/10:00]`"
+    ],
+    "outcome": "Jednání nebylo formálním rozhodovacím procesem, ale tiskovým brífinkem. ODS deklarovala, že na nadcházející schůzi Poslanecké sněmovny bude požadovat, aby vláda předložila jasnou strategii k situaci na Ukrajině. Strana nadále prosazuje svůj alternativní rozpočtový plán a odmítá vládní regulace cen pohonných hmot jako neefektivní.",
+    "notes": "Přepis obsahuje drobné chyby v diakritice a občasné gramatické nedokonalosti, které však nemají vliv na srozumitelnost obsahu."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Martin Kupka",
+        "person_id": "psp:person:6538",
+        "affiliation": "ODS"
+      }
+    ],
+    "parties": [
+      "ODS"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "vláda ČR"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Ukrajinci tím svým odporem staví zároveň zeď, která brání i naši svobodu.",
+      "type": "paraphrase",
+      "speaker": "Martin Kupka",
+      "affiliation": "ODS",
+      "timestamp": "1/01:50",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3336_highlight_00.jpg",
+      "context": "Jde o politickou interpretaci bezpečnostní situace, nikoliv o faktické tvrzení. Strategický význam ukrajinského odporu pro bezpečnost členských států NATO a EU je předmětem širokého konsenzu vládní koalice i bezpečnostních expertů."
+    },
+    {
+      "text": "Česká republika nesmí blokovat půjčku pro Ukrajinu, evropskou půjčku pro Ukrajinu, naopak má se k ní přihlásit a může pak z ní také těžit.",
+      "type": "citation",
+      "speaker": "Martin Kupka",
+      "affiliation": "ODS",
+      "timestamp": "1/06:22",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3336_highlight_01.jpg",
+      "context": "ČR se k mechanismům finanční pomoci EU pro Ukrajinu (např. nástroj Ukraine Facility) připojila. Možnost „těžit“ z půjčky odkazuje na zapojení českého obranného průmyslu do zakázek financovaných z těchto prostředků, což je v souladu s pravidly EU pro veřejné zakázky."
+    },
+    {
+      "text": "Evropa má šetřit, má šetřit na provozu svých institucí, má šetřit na zbytečných dotacích, ale naopak má investovat do důležitých projektů výzkumu a rozvoje.",
+      "type": "citation",
+      "speaker": "Martin Kupka",
+      "affiliation": "ODS",
+      "timestamp": "1/07:20",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3336_highlight_02.jpg",
+      "context": "Toto je politický programový postoj, nikoliv ověřitelné faktické tvrzení. Efektivita výdajů EU a priority v oblasti výzkumu a vývoje jsou dlouhodobým tématem vyjednávání o víceletém finančním rámci EU."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kritika Andreje Babiše za blokování evropské půjčky pro Ukrajinu, která by paradoxně mohla financovat nákup českých letounů Skyfox.**\n\n*   **Kdo:** Martin Kupka (ODS)\n*   **Proč:** Jde o politicky citlivé téma, neboť spojuje národní ekonomické zájmy s ideologickým odporem opozice vůči pomoci Ukrajině.\n*   **Čas:** 1/04:03",
+      "speaker": "Martin Kupka",
+      "affiliation": "ODS",
+      "timestamp": "1/04:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3336_controversy_00.jpg",
+      "context": "Možnost financování českých letounů Skyfox (výrobce Aero Vodochody) z evropských prostředků určených pro Ukrajinu je reálnou součástí diskusí o zapojení českého průmyslu do obnovy a obrany Ukrajiny. Blokování finančních nástrojů ze strany opozice je politický fakt, přímá kauzalita mezi konkrétním zablokováním a ztrátou zakázky na Skyfox je však předmětem politické debaty."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

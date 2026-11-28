@@ -1,0 +1,128 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-28T18:12:26",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3359",
+    "name": "Tisková konference Starostů po jednání Kabinetu budoucnosti",
+    "classification": "Tiskové konference",
+    "start_date": "2026-11-26T11:10",
+    "end_date": "2026-11-26T11:42",
+    "sources": [
+      "final/event_3359_2026-11-26_tiskova-konference-starostu-po-jednani-kabinetu-bu.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5851",
+        "playback_start": "2026-11-26T11:10:19",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference se konala 26. listopadu 2026 po jednání stínové vlády hnutí STAN. Hlavním cílem bylo představit kritické postoje opozice k aktuálním krokům vlády Andreje Babiše, zejména v oblasti evropské politiky, nakládání s vodními zdroji, správy národních parků a legislativy týkající se trhu práce.\n\nZástupci hnutí STAN prezentovali svou vizi „hodnotové politiky“ jako protiklad k „hokynářskému“ přístupu současné vlády. Jednání se zaměřilo na konkrétní legislativní návrhy, které vláda předkládá, a na varování před riziky, která podle řečníků plynou z nekompetentního řízení státu a odebírání finančních prostředků krajům.",
+    "main_points": [
+      "**Vít Rakušan (stínový premiér)** — Kritizoval přístup premiéra Babiše k EU, který vnímá pouze jako zdroj dotací pro agroholdingy. Odmítl „hokynářskou“ politiku a vyzval k hodnotovému přístupu. `[1/01:10]`",
+      "**Petra Pecková (hejtmanka)** — Odsoudila přílepek k zákonu o rostlinolékařské péči, který zvyšuje poplatky za odběr podzemní vody o 250 % a odebírá finance krajům. `[1/04:03]`",
+      "**Jan Sobotka (předseda senátního klubu)** — Potvrdil připravenost Senátu vrátit zákon o rostlinolékařské péči. Kritizoval poměry v KRNAP pod vedením ředitele Petra Moravce. `[1/10:00]`",
+      "**Pavla Pivoňka Vaňková (stínová ministryně)** — Upozornila na plagiátorství vládní koalice u návrhu k platformové práci a kritizovala snížení podpory v nezaměstnanosti. `[1/16:07]`"
+    ],
+    "outcome": "Nebyla přijata žádná vládní rozhodnutí, jelikož se jednalo o opoziční tiskovou konferenci. Konsenzem zástupců STAN je pokračující tlak na vládu prostřednictvím Senátu (vracení zákonů s pozměňovacími návrhy) a snaha o osvětu veřejnosti ohledně dopadů vládní politiky na rozpočty krajů a ochranu přírody.",
+    "notes": "Přepis obsahuje drobné chyby v diakritice a občasné výpadky slov, které však nemají vliv na pochopení hlavních sdělení."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Vít Rakušan",
+        "person_id": "psp:person:6524",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Petra Pecková",
+        "person_id": "psp:person:6936",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Jan Sobotka",
+        "person_id": "psp:person:6245",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Pavla Pivoňka Vaňková",
+        "person_id": "psp:person:6762",
+        "affiliation": "STAN"
+      }
+    ],
+    "parties": [
+      "STAN",
+      "hnutí ANO",
+      "SPD"
+    ],
+    "institutions": [
+      "Evropská rada",
+      "Senát PČR",
+      "KRNAP",
+      "Ministerstvo zemědělství",
+      "Asociace krajů"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Andrej Babiš opravdu nechápe Evropskou unii jako nic jiného než kasičku, jako dojnou krávu, ze které se čerpají finanční prostředky.",
+      "type": "citation",
+      "speaker": "Vít Rakušan",
+      "affiliation": "STAN",
+      "timestamp": "1/01:10",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3359_highlight_00.jpg",
+      "context": "Jde o subjektivní politické hodnocení motivací a politického stylu Andreje Babiše. Výrok nelze fakticky ověřit, neboť interpretuje vnitřní přesvědčení a politickou strategii konkrétní osoby."
+    },
+    {
+      "text": "Neuvěřitelných šest korun ze sedmi korun bude příjmem Ministerstva zemědělství, aniž by tyto peníze byly vázány na vodohospodářské projekty.",
+      "type": "citation",
+      "speaker": "Petra Pecková",
+      "affiliation": "STAN",
+      "timestamp": "1/06:20",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3359_highlight_01.jpg",
+      "context": "Tvrzení se týká novely zákona o vodách a poplatcích za odběr podzemní vody. Podle návrhu novely skutečně dochází k navýšení poplatku a změně rozdělení výnosů, kde podstatná část směřuje do státního rozpočtu (kapitola MZe), nikoliv přímo do rozpočtů krajů."
+    },
+    {
+      "text": "To, že pan ředitel národního parku je odborností těžař a lesník, je pro národní park ta nejhorší kvalifikace, protože o ochraně přírody neví vůbec nic.",
+      "type": "citation",
+      "speaker": "Jan Sobotka",
+      "affiliation": "STAN",
+      "timestamp": "1/15:23",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3359_highlight_02.jpg",
+      "context": "Kvalifikace ředitele národního parku je věcí profesního životopisu a odborného posouzení. Tvrzení, že lesnické vzdělání je „nejhorší kvalifikací“ pro správu národního parku, je hodnotovým soudem, nikoliv objektivním faktem."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "*   **Kdo:** Petra Pecková (STAN)\n    *   **Co:** Zvýšení poplatku z 2 na 7 Kč a změna toku peněz (kraje nedostanou nic, 6/7 jde Ministerstvu zemědělství).\n    *   **Proč:** Je to vnímáno jako „rozpočtový podfuk“ a odebírání peněz krajům na sanaci sucha a havarijní fondy.\n    *   **Čas:** 1/06:02",
+      "speaker": "Petra Pecková",
+      "affiliation": "STAN",
+      "timestamp": "1/06:02",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3359_controversy_00.jpg",
+      "context": "Návrh novely zákona o vodách skutečně počítá s postupným navyšováním poplatků za odběr podzemní vody. Rozdělení výnosů mezi státní rozpočet a kraje je předmětem politického sporu o to, zda mají být prostředky účelově vázány na vodohospodářské projekty v regionech."
+    },
+    {
+      "statement": "*   **Kdo:** Jan Sobotka (STAN)\n    *   **Co:** Obvinění ředitele Petra Moravce z nekompetence, střetu zájmů (prodej harvestorů) a destrukce národního parku.\n    *   **Proč:** Jde o přímý útok na personální politiku Ministerstva životního prostředí a obavu o budoucnost národního parku.\n    *   **Čas:** 1/12:05",
+      "speaker": "Jan Sobotka",
+      "affiliation": "STAN",
+      "timestamp": "1/12:05",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3359_controversy_01.jpg",
+      "context": "Obvinění z nekompetence a střetu zájmů jsou závažná tvrzení, která vyžadují důkazní podklad. Konkrétní kauzy (např. prodej techniky) jsou předmětem veřejné debaty, ale jejich právní kvalifikace jako „střet zájmů“ či „destrukce parku“ je předmětem politického a správního sporu."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

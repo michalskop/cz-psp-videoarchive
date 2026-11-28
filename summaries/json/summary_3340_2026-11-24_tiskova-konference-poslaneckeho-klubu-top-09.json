@@ -1,0 +1,127 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-24T23:33:59",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3340",
+    "name": "Tisková konference poslaneckého klubu TOP 09",
+    "classification": "Tiskové konference",
+    "start_date": "2026-11-24T11:23",
+    "end_date": "2026-11-24T11:45",
+    "sources": [
+      "final/event_3340_2026-11-24_tiskova-konference-poslaneckeho-klubu-top-09.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5829",
+        "playback_start": "2026-11-24T11:23:19",
+        "from_sec": 3
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference poslaneckého klubu TOP 09 se zaměřila na kritiku vládní politiky v oblastech národní bezpečnosti, rozpočtové odpovědnosti a střetu zájmů premiéra Andreje Babiše. Zástupci strany vyjádřili znepokojení nad nejasnou koncepcí protivzdušné obrany státu, absencí financí na obnovu obcí po povodních v návrhu rozpočtu na rok 2027 a zaváděním sektorových daní, které podle nich poškozují ekonomiku.\n\nCílem konference bylo prezentovat postoj TOP 09 před nadcházejícím jednáním Poslanecké sněmovny, představit záměr předložit pozměňovací návrhy ke státnímu rozpočtu (včetně přesunu 2 miliard Kč na program ŽIVEL 1) a vymezit se vůči spekulacím o politickém spojování stran.",
+    "main_points": [
+      "**Matěj Ondřej Havel (TOP 09)** — Kritizoval nekoncepčnost vlády v otázce protivzdušné obrany a označil vládu za bezpečnostní riziko. Upozornil na střet zájmů premiéra Babiše v souvislosti s jeho cestou do Izraele a podnikatelskými aktivitami v sektoru zdravotnictví (SynBiol). Kritizoval zrušení analytického útvaru na úřadu vlády a odmítl vládní novelu zákona o střetu zájmů. `[1/00:03]`",
+      "**Zdeňka Blišťanová (TOP 09)** — Zdůraznila nutnost rozpočtové odpovědnosti a plnění závazků vůči obcím zasaženým povodněmi. Upozornila, že v návrhu rozpočtu na rok 2027 chybí prostředky na program ŽIVEL 1. Navrhuje vnitřní přesun 2 miliard Kč na tento program. `[1/06:06]`",
+      "**Lukáš Otys (TOP 09)** — Odmítl zavádění sektorových daní (zejména v bankovnictví a obranném průmyslu), které označil za socialistické a poškozující klienty. Kritizoval rozporuplnou komunikaci vlády vůči úspěšným firmám. `[1/10:03]`",
+      "**Jan Jakob (TOP 09)** — Doplnil informace k rozpočtu: cílem je úspora 96 miliard Kč a snížení schodku na 290 miliard Kč. Prioritou jsou investice do vzdělávání, vědy, bezpečnosti a paměťových institucí. Kritizoval absenci komunikace vlády s opozicí při projednávání zákonů ve zrychleném řízení (§ 90). `[1/16:00]`"
+    ],
+    "outcome": "Jednání bylo informativní tiskovou konferencí. TOP 09 potvrdila, že zítra představí komplexní pozměňovací návrh ke státnímu rozpočtu, který cílí na úspory 96 miliard Kč. Strana deklarovala připravenost podpořit navýšení výdajů na obranu, pokud k tomu vláda přistoupí, a odmítla spekulace o fúzi s ODS, přičemž zdůraznila potřebu koordinované opoziční spolupráce.",
+    "notes": "Přepis obsahuje drobné gramatické chyby a občasné opakování slov způsobené automatickým přepisem, které však nebrání pochopení obsahu."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Matěj Ondřej Havel",
+        "person_id": "psp:person:6754",
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "Zdeňka Blišťanová",
+        "person_id": "psp:person:6992",
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "Lukáš Otys",
+        "person_id": null,
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "Jan Jakob",
+        "person_id": "psp:person:6687",
+        "affiliation": "TOP 09"
+      }
+    ],
+    "parties": [
+      "TOP 09",
+      "ODS",
+      "SPD",
+      "Motoristé"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Úřad vlády",
+      "Evropská komise"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Náš pozměňovací návrh ke státnímu rozpočtu dosahuje úspor ve výši 96 miliard korun a cílem je snížit hypotetický schodek na úroveň 290 miliard.",
+      "type": "paraphrase",
+      "speaker": "Jan Jakob",
+      "affiliation": "TOP 09",
+      "timestamp": "1/16:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3340_highlight_00.jpg",
+      "context": "Výše úspor a cílový schodek jsou politickým návrhem, který lze ověřit porovnáním s vládním návrhem zákona o státním rozpočtu na příslušný rok (MF ČR). Zda jsou tyto úspory reálně proveditelné, je předmětem rozpočtové debaty, nikoliv objektivní fakt."
+    },
+    {
+      "text": "Navrhujeme přesunout 2 miliardy korun přímo na program ŽIVEL 1, protože obce po povodních potřebují jistotu, že na ně stát nezapomíná.",
+      "type": "paraphrase",
+      "speaker": "Zdeňka Blišťanová",
+      "affiliation": "TOP 09",
+      "timestamp": "1/08:07",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3340_highlight_01.jpg",
+      "context": "Program ŽIVEL je dotační titul Ministerstva pro místní rozvoj (MMR) určený na obnovu majetku obcí po živelních pohromách. Návrh na přesun 2 miliard korun je konkrétní rozpočtovou prioritou, jejíž realizovatelnost závisí na schválení rozpočtového výboru a pléna Poslanecké sněmovny."
+    },
+    {
+      "text": "My jsme jako TOP 09 připraveni podpořit vládu v případě národní bezpečnosti a obejít koaliční extremistické partnery Andreje Babiše.",
+      "type": "citation",
+      "speaker": "Matěj Ondřej Havel",
+      "affiliation": "TOP 09",
+      "timestamp": "1/02:02",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3340_highlight_02.jpg",
+      "context": "Toto tvrzení je politickým vyjádřením postoje strany k parlamentní spolupráci. Označení koaličních partnerů za „extremistické“ je subjektivní politické hodnocení, které nelze fakticky verifikovat."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "*   **Kdo:** Lukáš Otys (TOP 09)\n*   **Co:** Kritika záměru vlády zavést sektorové daně (banky, rafinérie).\n*   **Proč:** Je to citlivé, protože vláda se snaží získat prostředky do rozpočtu, zatímco opozice to vnímá jako trestání úspěšných firem a riziko pro klienty (např. dražší hypotéky).\n*   **Čas:** 1/10:03",
+      "speaker": "Lukáš Otys",
+      "affiliation": "TOP 09",
+      "timestamp": "1/10:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3340_controversy_00.jpg",
+      "context": "Debata o sektorové dani je legitimním politickým tématem. Ekonomické dopady (např. přenesení nákladů na klienty) jsou předmětem odborných analýz, přičemž vládní záměr a opoziční kritika představují dva odlišné politické názory na fiskální politiku státu."
+    },
+    {
+      "statement": "*   **Kdo:** Matěj Ondřej Havel (TOP 09)\n*   **Co:** Obvinění premiéra Babiše ze střetu zájmů při návštěvě izraelské nemocnice Hadassah v souvislosti s jeho podnikáním v SynBiolu.\n*   **Proč:** Jde o přímé napadení integrity premiéra a jeho podnikatelských vazeb v kontextu měnící se úhradové vyhlášky.\n*   **Čas:** 1/04:00",
+      "speaker": "Matěj Ondřej Havel",
+      "affiliation": "TOP 09",
+      "timestamp": "1/04:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3340_controversy_01.jpg",
+      "context": "Střet zájmů Andreje Babiše byl v minulosti předmětem auditů Evropské komise a šetření českých orgánů. Konkrétní tvrzení o vazbě mezi návštěvou nemocnice Hadassah a úhradovou vyhláškou je politickým obviněním, které vyžaduje důkazní podklad; nelze nezávisle ověřit bez konkrétních dokumentů prokazujících přímou kauzalitu."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

@@ -1,0 +1,115 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-28T18:09:47",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3351",
+    "name": "Tisková konference poslaneckého klubu TOP 09 ke státnímu rozpočtu na příští rok",
+    "classification": "Tiskové konference",
+    "start_date": "2026-11-25T07:59",
+    "end_date": "2026-11-25T08:16",
+    "sources": [
+      "final/event_3351_2026-11-25_tiskova-konference-poslaneckeho-klubu-top-09-ke-st.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5841",
+        "playback_start": "2026-11-25T07:59:54",
+        "from_sec": 3
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference poslaneckého klubu TOP 09 se konala dne 25. listopadu 2026 v souvislosti s projednáváním státního rozpočtu na rok 2027 ve druhém čtení. Hlavním cílem bylo představit alternativní návrh rozpočtových úspor a kritiku vládního přístupu k zadlužování státu.\n\nZástupci TOP 09 představili plán na úspory ve výši 96 miliard korun, které by měly být převedeny do vládní rozpočtové rezervy, čímž by se mohl snížit výsledný schodek rozpočtu. Strana zdůraznila nutnost rozpočtové odpovědnosti a kritizovala vládní koalici za neochotu k hlubším škrtům a za financování běžných výdajů dluhem.",
+    "main_points": [
+      "**Matěj Ondřej Havel (TOP 09)** — Kritizoval vládní koalici a zejména hnutí Motoristé za nedostatečnou kontrolu rozpočtu. Představil návrh na úspory ve výši 96 miliard korun, které by mohly snížit schodek na 290 miliard. [1/00:03]",
+      "**Jan Jakob (TOP 09)** — Detailně rozepsal položky úspor v celkové výši 96 miliard korun: provoz státu (23,34 mld. Kč), populistické plošné dotace (cca 37 mld. Kč) a ostatní úspory (35,7 mld. Kč). [1/04:05]",
+      "**Michal Zuna (TOP 09)** — Představil pozměňovací návrh na přesun 20,17 miliardy korun ve prospěch bezpečnosti a obrany (modernizace armády, BIS a NÚKIB). [1/09:01]"
+    ],
+    "outcome": "Formální rozhodnutí na tiskové konferenci nepadlo, neboť se jednalo o prezentaci postojů a návrhů pro druhé čtení státního rozpočtu v Poslanecké sněmovně. TOP 09 deklarovala, že bude usilovat o podporu svých pozměňovacích návrhů, přičemž věří, že navržené úspory jsou pro vládní koalici akceptovatelné.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Matěj Ondřej Havel",
+        "person_id": "psp:person:6754",
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "Jan Jakob",
+        "person_id": "psp:person:6687",
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "Michal Zuna",
+        "person_id": "psp:person:6796",
+        "affiliation": "TOP 09"
+      }
+    ],
+    "parties": [
+      "TOP 09",
+      "Motoristé",
+      "ANO"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Ministerstvo financí",
+      "Česká televize",
+      "Český rozhlas",
+      "BIS",
+      "NÚKIB"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Dokázali bychom ušetřit 104 miliard korun ve státním rozpočtu na příští rok, nicméně náš návrh bude takový, aby byl pro vládní koalici akceptovatelný, přinášíme úspory ve výši 96 miliard korun.",
+      "type": "paraphrase",
+      "speaker": "Matěj Ondřej Havel",
+      "affiliation": "TOP 09",
+      "timestamp": "1/02:05",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3351_highlight_00.jpg",
+      "context": "Jedná se o politický návrh úspor, nikoliv o právně závazný dokument. Reálnost úspor závisí na konkrétních rozpočtových kapitolách a jejich schválení v rámci zákona o státním rozpočtu dle zákona č. 218/2000 Sb., o rozpočtových pravidlech."
+    },
+    {
+      "text": "Pokud vláda těchto 96 miliard korun nevyčerpá, může skutečný schodek státního rozpočtu klesnout na 290 miliard korun.",
+      "type": "citation",
+      "speaker": "Matěj Ondřej Havel",
+      "affiliation": "TOP 09",
+      "timestamp": "1/03:33",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3351_highlight_01.jpg",
+      "context": "Výpočet je hypotetický a závisí na celkové výši příjmů a výdajů státního rozpočtu. Konečný schodek je ovlivněn mnoha proměnnými, jako je vývoj ekonomiky, inflace a plnění daňových výnosů, které sleduje Ministerstvo financí ČR."
+    },
+    {
+      "text": "Proč má rodina, která šetří každou kilowatthodinu ze svých daní, přispívat sousedovi na vyhřívaný bazén?",
+      "type": "citation",
+      "speaker": "Jan Jakob",
+      "affiliation": "TOP 09",
+      "timestamp": "1/05:50",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3351_highlight_02.jpg",
+      "context": "Jde o řečnickou otázku ilustrující politický postoj k adresnosti sociální a dotační politiky. Neexistuje žádný přímý dotační titul, který by plošně financoval provoz soukromých bazénů z daní občanů."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Kritika plošných dotací, konkrétně zmínka o zemědělských dotacích, které „čerpá Agrofert“.",
+      "speaker": "Jan Jakob",
+      "affiliation": "TOP 09",
+      "timestamp": "1/06:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3351_controversy_00.jpg",
+      "context": "Čerpání dotací zemědělskými subjekty holdingu Agrofert je veřejně dohledatelné v evidencích Státního zemědělského intervenčního fondu (SZIF). Kritika se dlouhodobě zaměřuje na systém tzv. plošných dotací na plochu, které jsou v EU nastaveny jako nárokové."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

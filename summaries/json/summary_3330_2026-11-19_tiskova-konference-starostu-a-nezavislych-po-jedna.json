@@ -1,0 +1,125 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-24T23:35:12",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3330",
+    "name": "Tisková konference Starostů a nezávislých po jednání Kabinetu budoucnosti",
+    "classification": "Tiskové konference",
+    "start_date": "2026-11-19T11:09",
+    "end_date": "2026-11-19T11:32",
+    "sources": [
+      "final/event_3330_2026-11-19_tiskova-konference-starostu-a-nezavislych-po-jedna.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5818",
+        "playback_start": "2026-11-19T11:09:07"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference byla svolána zástupci hnutí STAN (stínová vláda „Kabinet budoucnosti“) jako reakce na aktuální kroky vlády Andreje Babiše. Hlavním cílem bylo kritizovat vládní úsporná opatření, která podle řečníků postrádají koncepci, poškozují regiony a sociálně slabší občany, a zároveň představit vlastní alternativní vizi vládnutí založenou na datech a odborných analýzách.\n\nŘečníci se vymezili proti stylu vládnutí, který označili za „mikromanagement“ a „odtržení od reality“, a zdůraznili potřebu obnovy vládních analytických kapacit, které současná vláda ruší.",
+    "main_points": [
+      "**Vít Rakušan (STAN)** — Kritizoval rušení vládního analytického útvaru, který označil za „kompas a mapu“ pro vládnutí. Obvinil vládu z neomylnosti a upřednostňování politického přežití před potřebami občanů. Slíbil, že v případě volebního vítězství STAN tento útvar obnoví. `[01:02]`",
+      "**Pavla Pivoňka Vaňková (STAN)** — Zaměřila se na sociální oblast. Odmítla vládní plány na omezení podpory v nezaměstnanosti a kritizovala rušení definice závislé práce, což podle ní připraví rozpočet o desítky miliard korun. Vyzvala vládu, aby přestala vyplácet „Agrofertí dotace“. `[06:05]`",
+      "**Barbora Urbanová (STAN)** — Kritizovala vládu za nečinnost v oblasti bezpečnosti dětí. Uvedla, že vláda ignoruje technické řešení „dětského certifikátu“ (systém notifikací pro prevenci práce sexuálních predátorů s dětmi), které bylo připraveno, a místo toho se věnuje „kulturním bitvičkám“. `[08:03]`",
+      "**Lukáš Vlček (STAN)** — Věnoval se energetice a projektu Dukovany. Upozornil na nečinnost vlády a nedostatečné financování přípravných projektů (v rozpočtu MMR vyčleněno pouze 25 mil. Kč). Navrhuje aktivnější zapojení kraje Vysočina a urychlené rozhodnutí o projektu Temelín a státní energetické koncepci. `[12:03]`"
+    ],
+    "outcome": "Jednání nemělo formální legislativní výstup, šlo o politickou deklaraci opozičního postoje. Konsenzem řečníků je, že současná vláda selhává v kvalitě vládnutí, ignoruje odborné podklady a podléhá vnitřním koaličním sporům (zejména vlivu SPD a „Motoristů“ na hnutí ANO). STAN se profiluje jako konstruktivní opozice, která je připravena převzít odpovědnost a zavést systémové změny založené na datech.",
+    "notes": "Přepis obsahuje drobné chyby v diakritice a občasné gramatické neúplnosti způsobené automatickým přepisem. Část dotazů novinářů byla srozumitelná, jedna otázka na konci byla nesrozumitelná (chybějící mikrofon)."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Vít Rakušan",
+        "person_id": "psp:person:6524",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Pavla Pivoňka Vaňková",
+        "person_id": "psp:person:6762",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Barbora Urbanová",
+        "person_id": "psp:person:6788",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Lukáš Vlček",
+        "person_id": "psp:person:6789",
+        "affiliation": "STAN"
+      }
+    ],
+    "parties": [
+      "STAN",
+      "ANO",
+      "SPD"
+    ],
+    "institutions": [
+      "Kabinet budoucnosti",
+      "Poslanecká sněmovna",
+      "Ministerstvo pro místní rozvoj"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Vláda se rozhodla šetřit, ale je to, jako když jdete na expedici a vyhodíte kompas a mapu.",
+      "type": "paraphrase",
+      "speaker": "Vít Rakušan",
+      "affiliation": "STAN",
+      "timestamp": "1/00:35",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3330_highlight_00.jpg",
+      "context": "Jde o metaforické politické hodnocení vládní rozpočtové politiky, nikoliv o faktické tvrzení. Nelze nezávisle ověřit, zda je vládní strategie bez „kompasu a mapy“, neboť jde o subjektivní kritiku ekonomického směřování kabinetu."
+    },
+    {
+      "text": "Je mi nesmírně líto, že musím říct, že vládě Andreje Babiše zcela jistě nezáleží na bezpečí našich dětí.",
+      "type": "citation",
+      "speaker": "Barbora Urbanová",
+      "affiliation": "STAN",
+      "timestamp": "1/09:09",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3330_highlight_01.jpg",
+      "context": "Toto tvrzení je hodnotícím politickým soudem, nikoliv ověřitelným faktem. Bezpečnost dětí je komplexní téma zahrnující legislativu, sociální politiku a školství, přičemž míra zájmu vlády je subjektivně interpretovatelná."
+    },
+    {
+      "text": "Ve státním rozpočtu na naplňování akčního plánu pro Dukovany je čistá nula.",
+      "type": "citation",
+      "speaker": "Lukáš Vlček",
+      "affiliation": "STAN",
+      "timestamp": "1/00:37",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3330_highlight_02.jpg",
+      "context": "Výdaje na jadernou energetiku jsou v rozpočtu obvykle rozprostřeny do různých kapitol (např. MPO nebo prostřednictvím státních firem jako ČEZ). Je nutné ověřit konkrétní rozpočtovou kapitolu a položku v zákoně o státním rozpočtu pro daný rok, zda je položka „akční plán Dukovany“ skutečně nulová, nebo zda jsou prostředky alokovány pod jiným názvem."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "* **Kdo:** Vít Rakušan (STAN)\n* **Co:** Kritizoval premiéra Babiše za to, že není schopen prosadit jednotnou zahraniční politiku a podléhá vlivu SPD a Petra Macinky, kteří zpochybňují pomoc Ukrajině.\n* **Proč:** Jde o citlivé téma vnitřní stability vlády a jejího mezinárodního směřování.\n* **Čas:** 1/16:01",
+      "speaker": "Vít Rakušan",
+      "affiliation": "STAN",
+      "timestamp": "1/16:01",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3330_controversy_00.jpg",
+      "context": "Tvrzení o vlivu SPD a Petra Macinky na zahraniční politiku Andreje Babiše je politickou interpretací. Vztahy mezi politickými subjekty a jejich vliv na rozhodování premiéra nejsou objektivně měřitelné a jde o subjektivní politické hodnocení."
+    },
+    {
+      "statement": "* **Kdo:** Vít Rakušan (STAN)\n* **Co:** Označil vládní snahu o zmrazení platů za populismus. Navrhl, aby se místo toho sáhlo na „náhrady“, které nejsou pod kontrolou veřejnosti.\n* **Proč:** Politicky citlivé téma, které zpochybňuje upřímnost vládních úsporných opatření.\n* **Čas:** 1/21:03",
+      "speaker": "Vít Rakušan",
+      "affiliation": "STAN",
+      "timestamp": "1/21:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3330_controversy_01.jpg",
+      "context": "Náhrady výdajů poslanců a senátorů jsou upraveny zákonem č. 236/1995 Sb. a jsou veřejně dohledatelné v rámci rozpočtu Poslanecké sněmovny. Označení vládního návrhu za „populismus“ je politický názor, nikoliv faktická kategorie."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
