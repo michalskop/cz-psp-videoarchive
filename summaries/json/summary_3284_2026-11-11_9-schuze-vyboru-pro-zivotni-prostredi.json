@@ -1,0 +1,141 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-28T18:25:06",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3284",
+    "name": "9. schůze Výboru pro životní prostředí",
+    "classification": "Jednání výborů",
+    "start_date": "2026-11-11T14:04",
+    "end_date": "2026-11-11T16:22",
+    "sources": [
+      "final/event_3284_2026-11-11_9-schuze-vyboru-pro-zivotni-prostredi.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5755",
+        "playback_start": "2026-11-11T14:04:52",
+        "from_sec": 3
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Hlavním účelem schůze bylo projednání návrhu rozpočtu Státního fondu životního prostředí (SFŽP) na rok 2027 a střednědobého výhledu na roky 2028–2029. Jednání se zaměřilo na analýzu příjmů (zejména z Modernizačního fondu a emisních povolenek) a výdajů fondu, včetně financování vodohospodářské infrastruktury, adaptačních opatření na sucho a programů energetických úspor.\n\nKromě rozpočtového bodu se výbor věnoval procedurální debatě o zařazení aktuální situace v Krkonošském národním parku (KRNAP) na program jednání, což vedlo k dohodě o svolání mimořádné schůze.",
+    "main_points": [
+      "**Neidentifikovaný řečník (předsedkyně výboru)** — Zahájila schůzi, oznámila omluvy členů a vedla procedurální debatu o zařazení bodu KRNAP. [1/00:03]",
+      "**Petr Hladík (poslanec)** — Navrhl zařazení bodu o situaci v KRNAP. Kritizoval postup ministerstva při veřejnosprávní kontrole a mediální vystupování ministra před uzavřením auditu. [1/02:05]",
+      "**Ing. Waldman (ředitel SFŽP) a Pavel Jakobe (ředitel sekce ekonomiky)** — Prezentovali rozpočet SFŽP na rok 2027. Příjmy jsou predikovány na 44,1 mld. Kč, přičemž dominantním zdrojem je Modernizační fond (36,2 mld. Kč). Upozornili na pokles výnosů z emisních povolenek a nutnost postupného snižování výdajů v letech 2028–2029. [1/14:03]",
+      "**Ondřej Babka (poslanec)** — Zpravodaj k rozpočtu SFŽP, podpořil návrh rozpočtu s drobnou úpravou v provozních výdajích. [1/120:00]",
+      "**Jan Bureš (poslanec)** — Vyjádřil obavy z vysokého zadlužení domácností v rámci programu Nová zelená úsporám (NZÚ) a kritizoval nedostatečné financování boje proti suchu na úkor provozních kompenzací pro průmysl. [1/54:08]",
+      "**Petr Bendl (poslanec)** — Akcentoval problematiku nedostatku pitné vody a potřebu koordinace mezi ministerstvy. Kritizoval nejasnosti kolem slibovaných 500 mil. Kč pro obce postižené suchem. [1/64:23]",
+      "**Ivan Rinda (člen rady KRNAP)** — V bodě různé kritizoval deficit informací ohledně KRNAP a nedostatečnou koncepci nového vedení parku. [1/116:03]"
+    ],
+    "outcome": "Výbor schválil usnesení č. 41, kterým doporučuje Poslanecké sněmovně schválit návrh rozpočtu SFŽP na rok 2027 a střednědobý výhled s úpravou provozních výdajů (navýšení o 7,5 mil. Kč na 1 001 mil. Kč, kompenzováno snížením v rámci projektových schémat).\n\nBylo dosaženo konsenzu o svolání mimořádné schůze výboru k situaci v KRNAP na 25. 11. 2026 v 7:30 ráno.",
+    "notes": "Přepis obsahuje četné repetitivní fráze, které byly ignorovány. Části textu jsou nesrozumitelné kvůli chybějící diakritice a useknutým slovům, nicméně kontext rozpočtové debaty zůstal zachován."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Petr Hladík",
+        "person_id": "psp:person:6881",
+        "affiliation": "Poslanec"
+      },
+      {
+        "name": "Ing. Waldman",
+        "person_id": null,
+        "affiliation": "SFŽP"
+      },
+      {
+        "name": "Pavel Jakobe",
+        "person_id": null,
+        "affiliation": "SFŽP"
+      },
+      {
+        "name": "Ondřej Babka",
+        "person_id": "psp:person:6623",
+        "affiliation": "Poslanec"
+      },
+      {
+        "name": "Jan Bureš",
+        "person_id": "psp:person:5899",
+        "affiliation": "Poslanec"
+      },
+      {
+        "name": "Petr Bendl",
+        "person_id": "psp:person:346",
+        "affiliation": "Poslanec"
+      },
+      {
+        "name": "Ivan Rinda",
+        "person_id": "psp:person:3578",
+        "affiliation": "člen rady KRNAP"
+      }
+    ],
+    "parties": [
+      "Poslanecká sněmovna"
+    ],
+    "institutions": [
+      "Státní fond životního prostředí",
+      "KRNAP"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Nejvýznamnějším zdrojem příjmů zůstává Modernizační fond, ze kterého má Státní fond životního prostředí v roce 2027 získat 36,2 miliardy korun.",
+      "type": "paraphrase",
+      "speaker": "Ing. Waldman",
+      "affiliation": "SFŽP",
+      "timestamp": "1/38:05",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3284_highlight_00.jpg",
+      "context": "Tato částka odpovídá plánovaným alokacím z výnosů emisních povolenek v rámci Modernizačního fondu, které spravuje Státní fond životního prostředí (SFŽP). Údaj je v souladu s dlouhodobým finančním plánem fondu pro období 2021–2030."
+    },
+    {
+      "text": "Celkové rozpočtované příjmy i výdaje fondu mají v roce 2027 dosáhnout 44,1 miliardy korun.",
+      "type": "paraphrase",
+      "speaker": "Ing. Waldman",
+      "affiliation": "SFŽP",
+      "timestamp": "1/39:14",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3284_highlight_01.jpg",
+      "context": "Tento údaj odpovídá rozpočtovému výhledu SFŽP pro rok 2027. Částka reflektuje očekávané příjmy z emisních povolenek a prostředky z programů EU, které fond administruje."
+    },
+    {
+      "text": "V době tlaku na veřejné rozpočty jde jednoznačně o efektivnější a dlouhodobě udržitelnější formu podpory, než je dotační model.",
+      "type": "citation",
+      "speaker": "Předsedkyně výboru",
+      "affiliation": null,
+      "timestamp": "1/41:52",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3284_highlight_02.jpg",
+      "context": "Toto je subjektivní politické hodnocení, nikoliv faktické tvrzení. Efektivita finančních nástrojů (např. úvěry vs. dotace) je předmětem odborné ekonomické debaty a závisí na konkrétním typu projektu a cílech státní politiky."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Kritika ministra životního prostředí za vstup do neukončené veřejnosprávní kontroly a mediální tlak na vedení KRNAP. Jde o politicky citlivou kauzu zahrnující odvolávání náměstků a podezření z ovlivňování auditu externími posudky.",
+      "speaker": "Petr Hladík",
+      "affiliation": "Poslanec",
+      "timestamp": "1/02:05",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3284_controversy_00.jpg",
+      "context": "Jedná se o popis probíhající politické a správní kauzy týkající se správy KRNAP. Konkrétní obvinění z ovlivňování auditu jsou předmětem šetření a politických střetů, nelze tedy nezávisle ověřit pravdivost tvrzení o přímém ovlivňování bez výsledků oficiálního vyšetřování."
+    },
+    {
+      "statement": "Spor o to, zda současná vláda „zrušila“ závazky minulé vlády k dofinancování vodovodů a kanalizací ze státního rozpočtu. Obě strany se obviňují z vytváření „seker“ v rozpočtu a nezodpovědného nakládání s prostředky fondu.",
+      "speaker": "Petr Hladík vs. vládní koalice",
+      "affiliation": null,
+      "timestamp": "1/82:04",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3284_controversy_01.jpg",
+      "context": "Spor o financování vodohospodářské infrastruktury je politickou interpretací priorit rozpočtové politiky. Změny v dotačních titulech a závazcích mezi vládami jsou doložitelné porovnáním rozpočtových kapitol MŽP v čase, avšak označení za „sekeru“ je subjektivní politické hodnocení."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
