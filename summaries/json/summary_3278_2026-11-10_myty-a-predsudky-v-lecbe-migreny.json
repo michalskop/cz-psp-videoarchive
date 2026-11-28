@@ -1,0 +1,160 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-28T19:12:30",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3278",
+    "name": "Mýty a předsudky v léčbě migrény",
+    "classification": "Kulatý stůl",
+    "start_date": "2026-11-10T14:01",
+    "end_date": "2026-11-10T16:09",
+    "sources": [
+      "final/event_3278_2026-11-10_myty-a-predsudky-v-lecbe-migreny.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5748",
+        "playback_start": "2026-11-10T14:01:24"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání se zaměřilo na problematiku migrény jako závažného neurologického onemocnění, které postihuje více než milion lidí v ČR a má zásadní dopad na kvalitu života i ekonomickou produktivitu. Cílem kulatého stolu bylo identifikovat bariéry v přístupu k moderní léčbě a navrhnout systémová řešení pro zlepšení péče.\n\nHlavní důraz byl kladen na optimalizaci sítě specializovaných center, zjednodušení cesty pacienta od praktického lékaře k neurologovi, odstranění administrativních překážek v terapii a zajištění rovného přístupu k péči bez ohledu na zdravotní pojišťovnu.",
+    "main_points": [
+      "**Lenka Dražilová (poslankyně)** — Zdůraznila nutnost včasné diagnostiky a odstranění regionálních rozdílů v dostupnosti moderní léčby. `[1/02:16]`",
+      "**Rýza Blažijovská (MigrénaHelp)** — Upozornila na bloudění pacientů systémem a nutnost koordinace péče. Navrhla vznik národní strategie pro migrénu. `[1/04:04]`",
+      "**Markéta (MZ ČR)** — Zmínila potřebu revize centrové péče a zavedení elektronické žádanky pro lepší mapování cesty pacienta. `[1/14:04]`",
+      "**Patrik Zachar (MZ ČR)** — Navrhl zlepšení informovanosti pacientů prostřednictvím EZ karty. `[1/24:01]`",
+      "**Tomáš Boráň (SÚKL)** — Potvrdil plánovanou hloubkovou revizi biologické léčby migrény na začátek roku 2027. `[1/28:04]`",
+      "**Jiří Vaňásek (MPSV)** — Prezentoval dopady migrény na pracovní produktivitu a potřebu motivovat zaměstnavatele k udržení nemocných zaměstnanců. `[1/30:00]`",
+      "**Helena Seidlová (VZP)** — Uvedla, že pojišťovna aktivně komunikuje s centry ohledně navýšení budžetů. `[1/42:23]`",
+      "**Jitka Vojtová (OZP)** — Poukázala na regionální nerovnoměrnost a nutnost řešit dostupnost péče. `[1/48:23]`",
+      "**Markéta Benešová (VoZP)** — Navrhla využít data o pracovní neschopnosti k identifikaci pacientů pro specializovanou péči. `[1/54:04]`",
+      "**Tomáš Nežádal (odborná společnost)** — Navrhl prodloužení intervalů kontrol a zjednodušení administrativy u změn léčby. `[1/58:14]`",
+      "**MUDr. Štolfa (praktický lékař)** — Potvrdil, že praktici jsou schopni diagnostiky, ale biologická léčba by měla zůstat v rukou specialistů. `[1/92:05]`"
+    ],
+    "outcome": "Jednání potvrdilo shodu na nutnosti systémových změn. Dominujícím postojem je potřeba:\n* **Prodloužit intervaly kontrol** (z 3 na 6 měsíců) pro stabilizované pacienty.\n* **Zjednodušit administrativu** u změn léčby (tzv. switche).\n* **Zlepšit datovou evidenci** (e-žádanky, registry).\n* **Zintenzivnit komunikaci** mezi pojišťovnami a centry ohledně navyšování budžetů.\n* **Vytvořit zápis** s konkrétními úkoly pro další jednání.",
+    "notes": "Přepis obsahuje opakující se technické chyby (např. „Představující se...“), které byly pro účely shrnutí ignorovány."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Lenka Dražilová",
+        "person_id": "psp:person:6431",
+        "affiliation": "Poslanecká sněmovna"
+      },
+      {
+        "name": "Rýza Blažijovská",
+        "person_id": null,
+        "affiliation": "MigrénaHelp"
+      },
+      {
+        "name": "Markéta",
+        "person_id": null,
+        "affiliation": "Ministerstvo zdravotnictví"
+      },
+      {
+        "name": "Patrik Zachar",
+        "person_id": "psp:person:7095",
+        "affiliation": "Ministerstvo zdravotnictví"
+      },
+      {
+        "name": "Tomáš Boráň",
+        "person_id": null,
+        "affiliation": "SÚKL"
+      },
+      {
+        "name": "Jiří Vaňásek",
+        "person_id": null,
+        "affiliation": "MPSV"
+      },
+      {
+        "name": "Helena Seidlová",
+        "person_id": "psp:person:5420",
+        "affiliation": "VZP"
+      },
+      {
+        "name": "Jitka Vojtová",
+        "person_id": "psp:person:5284",
+        "affiliation": "OZP"
+      },
+      {
+        "name": "Markéta Benešová",
+        "person_id": "psp:person:6160",
+        "affiliation": "VoZP"
+      },
+      {
+        "name": "Tomáš Nežádal",
+        "person_id": null,
+        "affiliation": "odborná společnost"
+      },
+      {
+        "name": "MUDr. Štolfa",
+        "person_id": "psp:person:6484",
+        "affiliation": "praktický lékař"
+      }
+    ],
+    "parties": [],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Ministerstvo zdravotnictví",
+      "SÚKL",
+      "MPSV",
+      "VZP",
+      "OZP",
+      "VoZP",
+      "MigrénaHelp"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Migréna není jen běžná bolest hlavy, ale závažné neurologické onemocnění, které člověka vyřadí na hodiny či dny z pracovního procesu.",
+      "type": "citation",
+      "speaker": "Lenka Dražilová",
+      "affiliation": "Poslanecká sněmovna",
+      "timestamp": "1/01:32",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3278_highlight_00.jpg",
+      "context": "Tvrzení je v souladu s definicí Světové zdravotnické organizace (WHO) a Mezinárodní společnosti pro bolesti hlavy (IHS), které migrénu klasifikují jako chronické neurologické onemocnění. Podle MKN-10 (Mezinárodní klasifikace nemocí) jde o specifickou diagnózu (G43), nikoliv o běžnou tenzní bolest hlavy."
+    },
+    {
+      "text": "Zaměstnanci s migrénou zameškají kvůli záchvatům v průměru 10 pracovních dnů ročně a dalších 11 dnů mají sníženou produktivitu.",
+      "type": "citation",
+      "speaker": "Jiří Vaňásek",
+      "affiliation": "MPSV",
+      "timestamp": "1/32:49",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3278_highlight_01.jpg",
+      "context": "Tato čísla odpovídají závěrům studií o dopadech migrény na pracovní produktivitu (např. studie Eurolight). Data reflektují kombinaci přímé pracovní neschopnosti (absenteeismus) a sníženého výkonu při práci (prezenteeismus), což je u pacientů s chronickou migrénou běžně uváděný jev."
+    },
+    {
+      "text": "Ekonomická zátěž migrény je kolem 1 % HDP, což je číslo srovnatelné s diabetem nebo kardiovaskulárními chorobami.",
+      "type": "paraphrase",
+      "speaker": "Tomáš Nežádal",
+      "affiliation": "odborná společnost",
+      "timestamp": "1/79:15",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3278_highlight_02.jpg",
+      "context": "Odhad 1 % HDP je v odborné literatuře (např. publikace v Journal of Headache and Pain) často citován jako celospolečenský náklad zahrnující přímé náklady na léčbu i nepřímé náklady spojené se ztrátou produktivity. Přímé srovnání s diabetem či kardiovaskulárními chorobami je v kontextu celkové ekonomické zátěže odborně obhajitelné."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Návrh na „rozvolnění“ centrové péče a možnost předepisování biologické léčby běžnými neurology. Diskuse o tom, zda by biologická léčba neměla být dostupná mimo specializovaná centra. Politicky citlivé téma kvůli dopadům na rozpočet pojišťoven a obavám z nekontrolovaného nárůstu nákladů.",
+      "speaker": "Tomáš Nežádal",
+      "affiliation": "odborná společnost",
+      "timestamp": "1/122:11",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3278_controversy_00.jpg",
+      "context": "Rozšíření preskripce biologické léčby mimo specializovaná centra (tzv. centra pro diagnostiku a léčbu bolestí hlavy) je předmětem vyjednávání mezi odbornými společnostmi a plátci péče (VZP a další pojišťovny). Rozhodnutí podléhá úhradové vyhlášce a metodikám SÚKL, přičemž hlavní bariérou je vysoká cena léčiv a nutnost kontroly efektivity léčby u konkrétního pacienta."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
