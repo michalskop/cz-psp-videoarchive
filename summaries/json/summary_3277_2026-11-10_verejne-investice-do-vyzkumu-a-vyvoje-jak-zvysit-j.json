@@ -1,0 +1,186 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-29T14:36:34",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3277",
+    "name": "VEŘEJNÉ INVESTICE DO VÝZKUMU A VÝVOJE: Jak zvýšit jejich dopad na českou ekonomiku?",
+    "classification": "Seminář",
+    "start_date": "2026-11-10T13:36",
+    "end_date": "2026-11-10T16:16",
+    "sources": [
+      "final/event_3277_2026-11-10_verejne-investice-do-vyzkumu-a-vyvoje-jak-zvysit-j.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T13:30:02",
+        "from_sec": 403
+      },
+      {
+        "part": 2,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T13:40:02"
+      },
+      {
+        "part": 3,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T13:50:02"
+      },
+      {
+        "part": 4,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T14:00:02"
+      },
+      {
+        "part": 5,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T14:10:02"
+      },
+      {
+        "part": 6,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T14:20:02"
+      },
+      {
+        "part": 7,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T14:30:02"
+      },
+      {
+        "part": 8,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T14:40:02"
+      },
+      {
+        "part": 9,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T14:50:02"
+      },
+      {
+        "part": 10,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T15:00:02"
+      },
+      {
+        "part": 11,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T15:10:02"
+      },
+      {
+        "part": 12,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T15:20:02"
+      },
+      {
+        "part": 13,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T15:30:02"
+      },
+      {
+        "part": 14,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T15:40:02"
+      },
+      {
+        "part": 15,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T15:50:02"
+      },
+      {
+        "part": 16,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T16:00:02"
+      },
+      {
+        "part": 17,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5747",
+        "playback_start": "2026-11-10T16:10:02"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 17,
+    "parts_total": 17,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Seminář se zabýval efektivitou veřejných investic do vědy, výzkumu a inovací (VaVaI) v ČR. Cílem bylo identifikovat bariéry v čerpání prostředků, diskutovat o zjednodušení administrativy (GBER) a nastavit priority pro budoucí rozpočtové období tak, aby podpora vedla k reálnému hospodářskému růstu a konkurenceschopnosti.",
+    "main_points": [
+      "**Neidentifikovaný řečník (poslanec)** — Zdůraznil, že efektivita se měří výsledky, nikoliv objemem peněz. `[1/06:24]`",
+      "**Jaromír Hanzal (Asociace pro aplikovaný výzkum)** — Upozornil na vysoký podíl soukromých investic firem a nutnost zjednodušení pravidel. `[2/02:11]`",
+      "**Neidentifikovaný řečník (ÚOHS)** — Představil revizi GBER a zjednodušení pro aplikovaný výzkum. `[2/04:07]`",
+      "**Náměstkyně Nebeská (MMR)** — Popsala přechod na výkonově orientovaný model fondů EU. `[4/08:06]`",
+      "**Pan Filipi (MPO)** — Zdůraznil nutnost prioritizace strategických oborů (obrana, dual-use). `[5/02:01]`",
+      "**Martin Jiránek (Zmocněnec pro startupy)** — Navrhl startupový zákon a daňové pobídky pro investory. `[11/02:06]`",
+      "**Martin Šolba (MPO)** — Hovořil o defragmentaci systému podpory pod TA ČR. `[13/02:04]`",
+      "**Pan Holub (Centrum veřejných financí)** — Kritizoval reálný pokles financování VaVaI. `[14/06:22]`"
+    ],
+    "outcome": "Konsenzus na nutnosti prioritizace, zjednodušení administrativy prostřednictvím nových pravidel GBER a potřeba sběru dat o komercializaci výzkumu pro lepší politické rozhodování.",
+    "notes": "Přepis obsahuje technické chyby a repetitivní fráze v částech 9 a 10, které byly pro účely shrnutí ignorovány."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Martin Jiránek",
+        "person_id": "psp:person:6462",
+        "affiliation": "Zmocněnec pro startupy"
+      },
+      {
+        "name": "Martin Šolba",
+        "person_id": null,
+        "affiliation": "MPO"
+      },
+      {
+        "name": "Pan Holub",
+        "person_id": null,
+        "affiliation": "Centrum veřejných financí"
+      }
+    ],
+    "parties": [
+      "Poslanecká sněmovna"
+    ],
+    "institutions": [
+      "MPO",
+      "MMR",
+      "TA ČR",
+      "ÚOHS"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Reálné výdaje na vědu a výzkum jsou o čtvrtinu nižší než v roce 2019 po započtení inflace.",
+      "type": "paraphrase",
+      "speaker": "Pan Holub",
+      "affiliation": "Centrum veřejných financí",
+      "timestamp": "14/06:22",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3277_highlight_00.jpg",
+      "context": "Tvrzení vyžaduje srovnání výdajů státního rozpočtu na výzkum, vývoj a inovace (VaVaI) v běžných cenách očištěných o kumulovanou inflaci (index spotřebitelských cen ČSÚ) mezi lety 2019 a 2024. Podle dat Rady pro výzkum, vývoj a inovace (RVVI) výdaje v nominálním vyjádření rostly, avšak po započtení vysoké inflace z let 2022–2023 došlo k reálnému poklesu kupní síly těchto prostředků, byť přesná hodnota 25 % závisí na metodice započtení investičních a neinvestičních výdajů."
+    },
+    {
+      "text": "Stát si nekupuje prototypy, ale znalosti a schopnosti ekonomiky.",
+      "type": "paraphrase",
+      "speaker": "Martin Šolba",
+      "affiliation": "MPO",
+      "timestamp": "13/04:16",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3277_highlight_01.jpg",
+      "context": "Jde o politické a ekonomické hodnocení účelu státních dotací do výzkumu a vývoje, nikoliv o faktické tvrzení. Nelze nezávisle ověřit jako pravdivé či nepravdivé, neboť definice 'nákupu znalostí' je subjektivní interpretací strategie MPO."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Reálný pokles financování vědy:** Pan Holub uvedl, že reálné výdaje na VaVaI jsou o čtvrtinu nižší než v roce 2019. Je to kontroverzní, protože vláda deklaruje vědu jako prioritu, ale rozpočtová realita ukazuje pokles.",
+      "speaker": "Pan Holub",
+      "affiliation": "Centrum veřejných financí",
+      "timestamp": "14/06:22",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3277_controversy_00.jpg",
+      "context": "Tvrzení o 25% poklesu je předmětem odborné debaty. Zatímco nominální výdaje na VaVaI v rozpočtu ČR v posledních letech stagnovaly nebo rostly jen mírně, vysoká inflace v letech 2022 a 2023 reálnou hodnotu těchto prostředků významně snížila. Rozpor mezi vládní rétorikou o prioritě vědy a reálným rozpočtovým plněním je doložitelný z rozpočtových kapitol MF ČR."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  }
+}
