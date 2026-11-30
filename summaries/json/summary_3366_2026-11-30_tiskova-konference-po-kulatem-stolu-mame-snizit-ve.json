@@ -1,0 +1,100 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-30T19:06:50",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3366",
+    "name": "Tisková konference po kulatém stolu: Máme snížit věk trestní odpovědnost?",
+    "classification": "Tiskové konference",
+    "start_date": "2026-11-30T17:30",
+    "end_date": "2026-11-30T17:48",
+    "sources": [
+      "final/event_3366_2026-11-30_tiskova-konference-po-kulatem-stolu-mame-snizit-ve.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5859",
+        "playback_start": "2026-11-30T17:30:51",
+        "from_sec": 4
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Tisková konference se konala po odborném kulatém stole v Poslanecké sněmovně, jehož cílem bylo diskutovat o návrhu vládní koalice na snížení věkové hranice trestní odpovědnosti (z 15 na 13 let). Účastníci konference, zastupující odbornou veřejnost a opoziční politické síly, se shodli na tom, že snížení věkové hranice není efektivním nástrojem pro řešení kriminality mládeže.\n\nHlavním poselstvím bylo, že současný systém práce s ohroženými dětmi a dětskými pachateli trpí systémovými nedostatky, jako je nedostatek odborníků (psychiatrů, psychologů), podfinancování včasné prevence a absence specializovaných zařízení. Řešením by podle řečníků nemělo být trestání dětí vězením, ale implementace vládního programu „Bezpečné dětství“, posílení mezioborové spolupráce a vznik forenzních psychiatrických oddělení pro nejzávažnější případy.",
+    "main_points": [
+      "**Karel Dvořák (poslanec)** — Argumentuje, že snížení věku trestní odpovědnosti neřeší příčiny kriminality a nezajistí bezpečnější společnost. Upozorňuje na nedostatek pracovníků a nástrojů pro prevenci a kritizuje současný stav výchovných ústavů. `[1/00:04]`",
+      "**Lucie Bartošová (poslankyně)** — Volá po mezioborové spolupráci mezi ministerstvy a ústavně-právním výborem. Navrhuje oddělit dětské pachatele od dětí v ústavní péči a varuje před populismem vládního návrhu. `[1/04:16]`",
+      "**Klára Šimáčková-Laurenčíková (vládní zmocněnkyně)** — Uvádí, že dětští pachatelé jsou často sami oběťmi násilí. Kritizuje systém financování a prosazuje vznik forenzních psychiatrických oddělení. Odkazuje na negativní zkušenost z Dánska. `[1/06:01]`"
+    ],
+    "outcome": "Jednání potvrdilo silný konsenzus mezi přítomnými odborníky a opozičními politiky, že snížení věku trestní odpovědnosti je nekoncepční krok. Dominujícím postojem je požadavek na systémové změny: včasnou identifikaci ohrožených dětí, posílení krizové pomoci v rodinách a vznik specializovaných forenzních psychiatrických pracovišť. Politici vyzvali k naplnění již existujícího vládního programu „Bezpečné dětství“ namísto hledání rychlých, populistických řešení.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Karel Dvořák",
+        "person_id": "psp:person:7002",
+        "affiliation": "Poslanec"
+      },
+      {
+        "name": "Lucie Bartošová",
+        "person_id": "psp:person:6989",
+        "affiliation": "Poslankyně, podvýbor pro náhradní výchovnou péči"
+      },
+      {
+        "name": "Klára Šimáčková-Laurenčíková",
+        "person_id": null,
+        "affiliation": "Vládní zmocněnkyně"
+      }
+    ],
+    "parties": [
+      "Vládní koalice"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Ústavně-právní výbor"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Snížení věkové odpovědnosti není nástroj, kterým bychom řešili ten problém, který zde máme.",
+      "type": "paraphrase",
+      "speaker": "Lucie Bartošová",
+      "affiliation": "Poslankyně",
+      "timestamp": "1/05:13",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3366_highlight_00.jpg",
+      "context": "Jde o politický názor na legislativní nástroj, nikoliv o faktické tvrzení. Debata o snížení věkové hranice trestní odpovědnosti (aktuálně 15 let dle § 25 trestního zákoníku č. 40/2009 Sb.) je předmětem odborných diskusí, kde se střetávají názory na preventivní vs. represivní přístup k mladistvým."
+    },
+    {
+      "text": "Dětští původci násilí byli předtím sami oběťmi násilí.",
+      "type": "citation",
+      "speaker": "Klára Šimáčková-Laurenčíková",
+      "affiliation": "Vládní zmocněnkyně",
+      "timestamp": "1/15:55",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3366_highlight_01.jpg",
+      "context": "Tvrzení odpovídá poznatkům kriminologie a dětské psychologie, které potvrzují vysokou korelaci mezi zkušeností s násilím v dětství (traumata, dysfunkční rodina) a pozdějším násilným chováním pachatele. Tento jev je v odborné literatuře označován jako transgenerační přenos násilí."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Návrh vládní koalice na snížení věku trestní odpovědnosti z 15 na 13 let. Odborníci jej považují za populistické a povrchní řešení, které neřeší příčiny násilí u dětí a může vést k negativním společenským dopadům.",
+      "speaker": "Vládní koalice",
+      "affiliation": null,
+      "timestamp": "1/10:02",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3366_controversy_00.jpg",
+      "context": "Označení za 'populistické' je subjektivní politické hodnocení. Odborná obec (např. psychologové, sociální pracovníci či organizace jako ČOSIV) se v otázce snížení věkové hranice skutečně dlouhodobě staví spíše kriticky s argumentem, že represe neřeší příčiny, zatímco část bezpečnostních expertů a politiků ji prosazuje jako nezbytný nástroj pro ochranu společnosti."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}
