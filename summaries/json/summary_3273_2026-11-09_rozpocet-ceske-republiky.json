@@ -1,0 +1,196 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-11-30T14:55:05",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3273",
+    "name": "Rozpočet České republiky",
+    "classification": "Seminář",
+    "start_date": "2026-11-09T10:04",
+    "end_date": "2026-11-09T12:15",
+    "sources": [
+      "final/event_3273_2026-11-09_rozpocet-ceske-republiky.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5744",
+        "playback_start": "2026-11-09T10:00:04",
+        "from_sec": 251
+      },
+      {
+        "part": 2,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5744",
+        "playback_start": "2026-11-09T10:10:00"
+      },
+      {
+        "part": 3,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5744",
+        "playback_start": "2026-11-09T10:20:01"
+      },
+      {
+        "part": 4,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5744",
+        "playback_start": "2026-11-09T10:30:06"
+      },
+      {
+        "part": 5,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5744",
+        "playback_start": "2026-11-09T10:40:06"
+      },
+      {
+        "part": 6,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5744",
+        "playback_start": "2026-11-09T10:50:01"
+      },
+      {
+        "part": 7,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5744",
+        "playback_start": "2026-11-09T11:00:01"
+      },
+      {
+        "part": 8,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5744",
+        "playback_start": "2026-11-09T11:10:09"
+      },
+      {
+        "part": 9,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5744",
+        "playback_start": "2026-11-09T11:20:09"
+      },
+      {
+        "part": 10,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5744",
+        "playback_start": "2026-11-09T11:30:01"
+      },
+      {
+        "part": 11,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5744",
+        "playback_start": "2026-11-09T11:40:01"
+      },
+      {
+        "part": 12,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5744",
+        "playback_start": "2026-11-09T11:50:02"
+      },
+      {
+        "part": 13,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5744",
+        "playback_start": "2026-11-09T12:00:02"
+      },
+      {
+        "part": 14,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5744",
+        "playback_start": "2026-11-09T12:10:06"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 14,
+    "parts_total": 14,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Seminář se konal 9. listopadu 2026 v Poslanecké sněmovně pod záštitou hnutí SPD a dalších subjektů. Cílem jednání byla odborná a politická debata o stavu státního rozpočtu ČR, analýza příčin vysokých deficitů a hledání cest k jejich konsolidaci. Řečníci se zaměřili na historické souvislosti, vliv daňových změn (zejména zrušení superhrubé mzdy), mandatorní výdaje a možnosti úspor či zvýšení příjmů státu bez plošného zvyšování daní.",
+    "main_points": [
+      "**Tomio Okamura (SPD)** — Kritizoval neefektivitu státní správy a „rozpočtovou slaboduchost“. Navrhl zaměřit se na revizi dotací a výdajů, které nepřinášejí prospěch občanům. `[1/04:24]`",
+      "**Miloš Zeman (bývalý prezident)** — Identifikoval zrušení superhrubé mzdy jako hlavní příčinu deficitu (výpadek 120–200 mld. Kč). Navrhl návrat k původní daňové úrovni jako nevyhnutelný krok. `[2/02:03]`",
+      "**Jiří Paroubek (bývalý premiér)** — Upozornil na nárůst zbrojních výdajů a dluhové služby. Navrhl zavedení sektorových daní (banky), majetkových daní pro nejbohatší a státní podporu komunální bytové výstavby. `[3/00:00]`",
+      "**Jiří Weigl (ekonomický expert)** — Zdůraznil nutnost plošných škrtů namísto parciálních. Kritizoval nárůst byrokracie a navrhl revizi rozpočtového určení daní. `[5/00:00]`",
+      "**Petr Mach (náměstek ministryně financí, SPD)** — Představil návrh na zkrácení povinné školní docházky z 9 na 8 let (úspora 50 mld. Kč) a upozornil na konec dotací pro solární elektrárny v roce 2030. `[7/02:13]`",
+      "**Jan Mládek (bývalý ministr průmyslu a obchodu)** — Varoval před „novým normálem“ trvalých deficitů a kritizoval netransparentnost vládních čísel. `[9/00:00]`"
+    ],
+    "outcome": "Jednání vyznělo jako shoda na tom, že současný deficit je strukturální a vyžaduje radikální politické rozhodnutí. Nebylo přijato žádné formální usnesení, ale dominoval postoj, že technokratické škrty nestačí a je nutná politická odvaha k zásadním reformám.",
+    "notes": "Přepis obsahuje četné chyby v diakritice a opakující se nesmyslné fráze, které byly pro účely shrnutí ignorovány."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Tomio Okamura",
+        "person_id": "psp:person:6105",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Miloš Zeman",
+        "person_id": "psp:person:253",
+        "affiliation": null
+      },
+      {
+        "name": "Jiří Paroubek",
+        "person_id": "psp:person:5384",
+        "affiliation": null
+      },
+      {
+        "name": "Jiří Weigl",
+        "person_id": null,
+        "affiliation": null
+      },
+      {
+        "name": "Petr Mach",
+        "person_id": null,
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Jan Mládek",
+        "person_id": "psp:person:5269",
+        "affiliation": null
+      }
+    ],
+    "parties": [
+      "SPD",
+      "ČSSD",
+      "ANO"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Ministerstvo financí",
+      "ČEZ",
+      "Evropská komise"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Zrušení superhrubé mzdy nabouralo státní rozpočet a deficit vzrostl o 120 až 200 miliard korun.",
+      "type": "paraphrase",
+      "speaker": "Miloš Zeman",
+      "affiliation": null,
+      "timestamp": "2/03:06",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3273_highlight_00.jpg",
+      "context": "Zrušení superhrubé mzdy (zákon č. 609/2020 Sb.) skutečně vedlo k výpadku příjmů státního rozpočtu v řádech desítek až nižších stovek miliard korun ročně. Odhady Ministerstva financí ČR se v době schvalování pohybovaly kolem 100 miliard korun, přičemž celkový dopad na veřejné rozpočty (včetně obcí a krajů) byl v dalších letech vyčíslen v rozmezí 100–130 miliard korun."
+    },
+    {
+      "text": "Státní rozpočet není technicko-ekonomická debata, je to debata politicko-ekonomická.",
+      "type": "citation",
+      "speaker": "Jan Mládek",
+      "affiliation": null,
+      "timestamp": "9/00:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3273_highlight_01.jpg",
+      "context": "Jde o subjektivní politické hodnocení, nikoliv o faktické tvrzení. Debata o státním rozpočtu je v parlamentní praxi vždy kombinací ekonomických dat a politických priorit vlády a opozice."
+    },
+    {
+      "text": "Zkrácení základní školní docházky o jeden rok by přineslo státnímu rozpočtu 50 miliard korun ročně.",
+      "type": "paraphrase",
+      "speaker": "Petr Mach",
+      "affiliation": "SPD",
+      "timestamp": "8/08:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3273_highlight_02.jpg",
+      "context": "Nelze nezávisle ověřit. Výpočet závisí na mnoha proměnných, jako jsou úspory na platech pedagogů, provozu škol a investicích versus ztráta budoucího ekonomického potenciálu a daňových výnosů z kvalifikovanější pracovní síly. Oficiální analýza Ministerstva školství nebo Ministerstva financí s takto konkrétní částkou neexistuje."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Miloš Zeman navrhl zrušení zákona o zrušení superhrubé mzdy, což by znamenalo přímé zvýšení daňové zátěže pro zaměstnance.",
+      "speaker": "Miloš Zeman",
+      "affiliation": null,
+      "timestamp": "2/06:05",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3273_controversy_00.jpg",
+      "context": "Zrušení zákona, který zrušil superhrubou mzdu, by fakticky znamenalo návrat k předchozímu systému zdanění, což by vedlo k vyššímu efektivnímu zdanění příjmů fyzických osob. V kontextu legislativního procesu by šlo o zvýšení daňové zátěže zaměstnanců oproti současnému stavu."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
