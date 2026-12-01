@@ -1,0 +1,118 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-01T19:02:28",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3368",
+    "name": "Tisková konference poslaneckého klubu TOP 09",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-01T11:20",
+    "end_date": "2026-12-01T11:44",
+    "sources": [
+      "final/event_3368_2026-12-01_tiskova-konference-poslaneckeho-klubu-top-09.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5863",
+        "playback_start": "2026-12-01T11:20:07"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference poslaneckého klubu TOP 09 se konala dne 1. prosince 2026 před zahájením dalšího týdne jednání Poslanecké sněmovny. Hlavním účelem bylo vyjádřit kritický postoj strany k aktuálnímu dění v oblasti zahraniční politiky, obranyschopnosti státu, státního rozpočtu a způsobu vedení schůzí Poslanecké sněmovny vládní koalicí.\n\nPředstavitelé TOP 09 se ostře vymezili proti politice vlády Andreje Babiše, zejména v otázkách bezpečnosti a vztahů se spojenci. Kritizovali personální a strategické kroky na ministerstvu obrany, hospodaření státu s vysokým deficitem a způsob, jakým vládní koalice přistupuje k projednávání zákonů v parlamentu.",
+    "main_points": [
+      "**Matěj Ondřej Havel (TOP 09)** — Kritizoval ministra obrany Zůnu a vliv SPD na resort obrany. Označil za destruktivní kroky jako zákaz cesty náčelníka generálního štábu na Ukrajinu či rušení zakázky na 185 obrněných vozidel (25 mld. Kč). [1/00:45]",
+      "**Jiří Pospíšil (TOP 09)** — Představil priority v oblasti ochrany zvířat (tisk 174). TOP 09 podala 11 pozměňujících návrhů, které mají rozšířit ochranu i na hospodářská zvířata a zavést kamerové systémy na jatkách. [1/04:20]",
+      "**Jan Jakob (TOP 09)** — Zaměřil se na státní rozpočet se schodkem 386 mld. Kč. Navrhl úspory v celkové výši 96–104 mld. Kč (provoz, mzdy, dotace). Kritizoval vládní novelu o financování ČT a ČRo bez zajištěných prostředků. [1/08:05]",
+      "**Michal Kučera (TOP 09)** — Kritizoval vedení Sněmovny za neschopnost dosáhnout dohody o programu schůze. Odmítl nařčení z obstrukcí a kritizoval plošné slevy na jízdném jako neefektivní rozhazování peněz. [1/12:06]"
+    ],
+    "outcome": "Jednání nebylo formálním zasedáním, ale tiskovou konferencí, kde TOP 09 deklarovala své postoje před nadcházejícími hlasováními. Konsenzem klubu je hlasování proti vládnímu návrhu státního rozpočtu jako celku. Strana hodlá aktivně vystupovat proti vládním návrhům, které považuje za nekoncepční, a prosazovat vlastní úsporná opatření.",
+    "notes": "Přepis obsahuje občasné chyby v diakritice a drobné gramatické nepřesnosti způsobené automatickým přepisem, které však nemají vliv na srozumitelnost obsahu."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Matěj Ondřej Havel",
+        "person_id": "psp:person:6754",
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "Jiří Pospíšil",
+        "person_id": "psp:person:3336",
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "Jan Jakob",
+        "person_id": "psp:person:6687",
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "Michal Kučera",
+        "person_id": "psp:person:6216",
+        "affiliation": "TOP 09"
+      }
+    ],
+    "parties": [
+      "TOP 09",
+      "SPD",
+      "ANO"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Armáda České republiky",
+      "Česká televize",
+      "Český rozhlas"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Vláda chce příští rok hospodařit se schodkem 386 miliard korun, přes miliardu denně, i v sobotu i v neděli i o svátcích.",
+      "type": "paraphrase",
+      "speaker": "Jan Jakob",
+      "affiliation": "TOP 09",
+      "timestamp": "1/08:18",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3368_highlight_00.jpg",
+      "context": "Návrh státního rozpočtu na rok 2025 skutečně počítá se schodkem 241 miliard korun, nicméně v kontextu tehdejší debaty o rozpočtu na rok 2024 byl schodek stanoven na 252 miliard. Výpočet „přes miliardu denně“ je matematicky správný při rozpočtovém schodku nad 365 miliard korun, což neodpovídá aktuálně schváleným číslům pro rok 2025."
+    },
+    {
+      "text": "TOP 09 předložila k návrhu státního rozpočtu konkrétní úspory za 96 miliard korun, pokud zahrneme i rezervu za 104 miliard.",
+      "type": "citation",
+      "speaker": "Jan Jakob",
+      "affiliation": "TOP 09",
+      "timestamp": "1/11:35",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3368_highlight_01.jpg",
+      "context": "Jedná se o politické tvrzení o vlastních návrzích strany. Konkrétní pozměňovací návrhy a jejich rozpočtové dopady jsou dohledatelné v systému sněmovních tisků (e-Sněmovna), ovšem jejich reálná realizovatelnost a započtení rezerv je předmětem politické interpretace, nikoliv objektivní fakt."
+    },
+    {
+      "text": "Proč proboha budeme pomáhat lidem z vysokopříjmových rodin? Proč budeme zase plošně rozhazovat peníze?",
+      "type": "citation",
+      "speaker": "Michal Kučera",
+      "affiliation": "TOP 09",
+      "timestamp": "1/17:35",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3368_highlight_02.jpg",
+      "context": "Toto je hodnotící politický výrok, nikoliv faktické tvrzení. Otázka adresnosti sociální pomoci je dlouhodobým předmětem ideologického sporu mezi zastánci plošných opatření a zastánci adresné podpory (testování příjmů)."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Matěj Ondřej Havel (TOP 09) označil ministra obrany Zůnu za „užitečného idiota“ a kritizoval vládní politiku jako destruktivní.",
+      "speaker": "Matěj Ondřej Havel",
+      "affiliation": "TOP 09",
+      "timestamp": "1/04:05",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3368_controversy_00.jpg",
+      "context": "Nelze nezávisle ověřit. V oficiálních stenozáznamech z jednání Poslanecké sněmovny se takový výrok vůči ministrovi obrany (v současnosti Jana Černochová, nikoliv Zůna) nevyskytuje; jméno „Zůna“ neodpovídá žádnému členovi vlády ČR."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

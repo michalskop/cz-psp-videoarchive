@@ -1,0 +1,147 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-01T19:01:31",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3369",
+    "name": "Tisková konference poslaneckého klubu SPD",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-01T12:00",
+    "end_date": "2026-12-01T12:20",
+    "sources": [
+      "final/event_3369_2026-12-01_tiskova-konference-poslaneckeho-klubu-spd.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5864",
+        "playback_start": "2026-12-01T12:00:15"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tato tisková konference hnutí SPD se zaměřila na legislativní priority projednávané v Poslanecké sněmovně, ekonomická témata, sociální opatření a úpravy trestního zákoníku. Hlavním cílem bylo informovat veřejnost o aktuálních návrzích zákonů, které hnutí prosazuje v rámci vládní koalice, a vyvrátit kritiku médií vůči některým jejich legislativním iniciativám.",
+    "main_points": [
+      "**Tomio Okamura (SPD)** — Představil návrhy: plošné zvýšení důchodů o 2 000 Kč, zmrazení platů politiků a zpřísnění trestů za týrání zvířat. Oznámil zvýšení slev na jízdném pro seniory a studenty na 75 % od 1. července 2027. `[1/00:45]`",
+      "**Martin Šebestyán (SPD)** — Oznámil zajištění plateb pro cca 18 000 zemědělců a mimořádnou podporu 800 milionů Kč. Vyzdvihl nízkou inflaci a pokles cen potravin. `[1/02:03]`",
+      "**Radim Fiala (SPD)** — Odmítl návrh EK na úvěr Ukrajině ve výši 45 miliard eur kvůli vysokým úrokovým nákladům. `[1/04:02]`",
+      "**Jan Hrnčíř (SPD)** — Představil rozpočet 2027 s investicemi 290 miliard Kč a modernizaci penzijního spoření („Lepší penzijko“) se snížením poplatků na 0,5 %. `[1/06:03]`",
+      "**Jan Síla (SPD)** — Představil „Lex kratom“ (věková hranice 21 let, zákaz internetového prodeje) a kritizoval reklamu na vakcíny. `[1/08:01]`",
+      "**Zuzana Majerová (SPD)** — Oznámila revizi inkluze a návrh na plošný zákaz mobilních telefonů na základních a nižších stupních středních škol. `[1/10:08]`",
+      "**Libor Vondráček (SPD)** — Prosazuje kontrolu ČT a ČRo Nejvyšším kontrolním úřadem, návrat k trestnosti neplacení výživného a zavedení trestného činu „drink spiking“. `[1/12:04]`",
+      "**Radek Koten (SPD)** — Informoval o „Lex Ukrajina“: zpřísnění podmínek pobytu a zkrácení podpory z 5 na 3 měsíce, úspora 4 miliardy Kč. `[1/14:05]`",
+      "**Jindřich Rajchl (SPD)** — Ohradil se proti mediální kritice ohledně trestnosti schvalování genocidy; tvrdí, že návrh pouze harmonizuje český zákon s praxí v EU. `[1/16:04]`"
+    ],
+    "outcome": "Jednání bylo tiskovou konferencí, nikoliv hlasováním. Řečníci prezentovali legislativní agendu SPD, na které se podle jejich vyjádření shodli v rámci vládní koalice. Dominujícím postojem je důraz na sociální jistoty, úspory v rozpočtu (zejména v souvislosti s Ukrajinou) a zpřísnění trestního práva.",
+    "notes": "Přepis je místy nesrozumitelný kvůli chybějící diakritice a useknutým slovům, nicméně obsah projevů je z kontextu jasně identifikovatelný."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Tomio Okamura",
+        "person_id": "psp:person:6105",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Martin Šebestyán",
+        "person_id": "psp:person:7072",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Radim Fiala",
+        "person_id": "psp:person:5459",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Jan Hrnčíř",
+        "person_id": "psp:person:6455",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Jan Síla",
+        "person_id": "psp:person:6783",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Zuzana Majerová",
+        "person_id": "psp:person:6467",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Libor Vondráček",
+        "person_id": "psp:person:7058",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Radek Koten",
+        "person_id": "psp:person:6508",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Jindřich Rajchl",
+        "person_id": "psp:person:7037",
+        "affiliation": "SPD"
+      }
+    ],
+    "parties": [
+      "SPD"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Evropská komise",
+      "Nejvyšší kontrolní úřad",
+      "Česká televize",
+      "Český rozhlas"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Od 1. července 2027 zvýšíme slevy na jízdném ve veřejné dopravě pro seniory a studenty na 75 %.",
+      "type": "paraphrase",
+      "speaker": "Tomio Okamura",
+      "affiliation": "SPD",
+      "timestamp": "1/00:59",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3369_highlight_00.jpg",
+      "context": "Sleva 75 % na jízdné pro seniory nad 65 let a studenty do 26 let již v ČR platí od roku 2018 (na základě usnesení vlády č. 207/2018 Sb.). Tvrzení o zvýšení slevy od roku 2027 je tedy fakticky zavádějící, neboť tato úroveň slevy je již dlouhodobě zavedeným standardem."
+    },
+    {
+      "text": "V kapsách občanů na stáří může zůstat až o milion korun více díky snížení poplatků za správu penzijního spoření na 0,5 %.",
+      "type": "paraphrase",
+      "speaker": "Jan Hrnčíř",
+      "affiliation": "SPD",
+      "timestamp": "1/06:37",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3369_highlight_01.jpg",
+      "context": "Nelze nezávisle ověřit. Výpočet úspory „až jeden milion korun“ závisí na mnoha proměnných, jako je délka spoření, výše vkladu a zhodnocení fondu. Snížení poplatků za správu penzijních fondů je předmětem politických debat, ale konkrétní dopad na individuální úspory je spekulativní."
+    },
+    {
+      "text": "Zpřísňujeme podmínky pro získání pobytu ukrajinských uprchlíků a zkracujeme lhůty pro pobírání podpory z pěti měsíců na tři.",
+      "type": "paraphrase",
+      "speaker": "Radek Koten",
+      "affiliation": "SPD",
+      "timestamp": "1/15:23",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3369_highlight_02.jpg",
+      "context": "Podmínky pro ukrajinské uprchlíky upravuje tzv. Lex Ukrajina. Změny v délce poskytování humanitární dávky a podmínky pobytu jsou předmětem průběžných legislativních novelizací (např. Lex Ukrajina VI), které skutečně zpřísňují pravidla pro čerpání podpory a ubytování."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kontroverzní téma: Trestnost schvalování genocidy**\n* **Kdo:** Jindřich Rajchl (SPD)\n* **Co:** Obhajoba návrhu, který má upravit trestní zákoník tak, aby nebyla kriminalizována „svobodná diskuse“ o aktuálních konfliktech, přičemž odmítá nařčení, že by SPD chtěla legalizovat schvalování genocidy.\n* **Proč:** Téma je citlivé kvůli obviněním z bagatelizace válečných zločinů a napojení na narativy zpochybňující oficiální postoj k válce na Ukrajině.\n* **Čas:** 1/16:04",
+      "speaker": "Jindřich Rajchl",
+      "affiliation": "SPD",
+      "timestamp": "1/16:04",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3369_controversy_00.jpg",
+      "context": "Schvalování genocidy je v ČR trestné podle § 405 trestního zákoníku (popírání, zpochybňování, schvalování a ospravedlňování genocidia). Debata o hranici mezi „svobodnou diskusí“ a trestným činem je právně komplexní a podléhá výkladu soudů, nikoliv pouze politickému zadání."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
