@@ -1,0 +1,121 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-01T14:08:12",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3374",
+    "name": "Tisková konference poslaneckého klubu ANO",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-01T13:41",
+    "end_date": "2026-12-01T14:00",
+    "sources": [
+      "final/event_3374_2026-12-01_tiskova-konference-poslaneckeho-klubu-ano.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5869",
+        "playback_start": "2026-12-01T13:41:15"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Tisková konference byla svolána za účelem bilancování legislativní činnosti Poslanecké sněmovny ke konci roku a představení priorit pro nadcházející týdny. Zástupci hnutí ANO se vyjádřili k aktuálnímu dění v parlamentu, odmítli kritiku opozice ohledně údajného blokování sněmovny a prezentovali konkrétní legislativní návrhy, které hodlají v nejbližší době prosadit.\n\nCílem bylo také obhájit vládní návrh státního rozpočtu na rok 2027, vysvětlit klíčové pozměňovací návrhy a zdůraznit úspěchy v oblasti sociální politiky a regulace trhu s návykovými látkami.",
+    "main_points": [
+      "**Alena Schillerová (ANO)** — Prezentovala statistiku, podle níž současná sněmovna jednala 786 hodin oproti 589 hodinám v minulém období. Prioritou je projednání zákonů: *lex kratom*, zákaz mobilů ve školách a novela trestního zákoníku. Obhajovala deficit rozpočtu 386 miliard Kč a představila „lepší penzíko“. `[01:41]`",
+      "**Neidentifikovaný řečník (ANO)** — Rozebral pozměňovací návrhy k rozpočtu 2027. Koaliční priority: +1,572 mld. Kč na sport, 400 mil. Kč pro církevní školství, 450 mil. Kč na vodní hospodářství. Podpora studentů a seniorů: návrat 75% slevy na jízdné. `[06:08]`",
+      "**Aleš Juchelka (ANO)** — Zaměřil se na novelu zákona o důchodovém pojištění. Zavedení věkových valorizací (kumulovaně až 3000 Kč), motivace pracujících seniorů (+1,5 % důchodu za rok práce) a návrh na jednorázový příspěvek 2000 Kč. Potvrdil vyplacení všech „superdávek“ v termínu. `[14:12]`",
+      "**Téma: Lex Kratom** — Vláda chce ukončit prodej kratomu v „šedé zóně“. Návrh zahrnuje zákaz internetového prodeje, zvýšení věkové hranice na 21 let, zavedení spotřební daně a označování tabákovou nálepkou. `[12:02]`"
+    ],
+    "outcome": "Jednání se neslo v duchu příprav na finální schvalování státního rozpočtu na rok 2027 a projednávání klíčových sociálních a zdravotnických tisků. Hnutí ANO deklarovalo připravenost k projednání všech předložených zákonů a odmítlo nařčení z obstrukcí. Nebylo přijato žádné formální rozhodnutí, šlo o informativní tiskovou konferenci.",
+    "notes": "Přepis obsahuje opakující se fráze v části 1/1 kolem času `[04:01]`, které byly ignorovány. Část textu o DPH u kratomu je nesrozumitelná kvůli chybějící diakritice a useknutým slovům."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Alena Schillerová",
+        "person_id": "psp:person:6545",
+        "affiliation": "ANO"
+      },
+      {
+        "name": "Aleš Juchelka",
+        "person_id": "psp:person:6463",
+        "affiliation": "ANO"
+      },
+      {
+        "name": "neidentifikovaný řečník",
+        "person_id": null,
+        "affiliation": "ANO"
+      }
+    ],
+    "parties": [
+      "ANO",
+      "ODS"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "MPSV",
+      "NKU",
+      "EU",
+      "OECD"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Díky této změně si běžný střadatel, který si začne důchod zodpovědně spořit co nejdříve, našetří oproti současnému stavu o celý 1 milion korun navíc.",
+      "type": "paraphrase",
+      "speaker": "Alena Schillerová",
+      "affiliation": "ANO",
+      "timestamp": "1/10:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3374_highlight_00.jpg",
+      "context": "Tvrzení je závislé na konkrétním nastavení parametrů nového důchodového spoření a předpokládaném zhodnocení. Nelze nezávisle ověřit bez znalosti konkrétního modelu výpočtu, který autorka výroku použila, a bez započtení inflačních vlivů."
+    },
+    {
+      "text": "Ve 100 letech pak o dalších 1000 Kč. Kumulovaně při získání nejvyššího věku a při jeho dosažení získá senior 3000 Kč navíc.",
+      "type": "citation",
+      "speaker": "Aleš Juchelka",
+      "affiliation": "ANO",
+      "timestamp": "1/15:13",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3374_highlight_01.jpg",
+      "context": "Tento výrok se týká valorizačních mechanismů důchodů. Konkrétní částky jsou závislé na aktuálním znění zákona o důchodovém pojištění (č. 155/1995 Sb.) a výpočtových vzorcích pro mimořádné zásluhy či věkové bonusy; bez specifikace konkrétního legislativního návrhu nelze přesnost částek ověřit."
+    },
+    {
+      "text": "Rozpočet, který přináší historicky nejvyšší výdaje na obranu naší vlasti a rekordní investice přes 290 miliard korun.",
+      "type": "citation",
+      "speaker": "neidentifikovaný řečník",
+      "affiliation": "ANO",
+      "timestamp": "1/09:43",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3374_highlight_02.jpg",
+      "context": "Výdaje na obranu ve výši 2 % HDP jsou zákonným závazkem ČR (zákon č. 214/2023 Sb.). Údaj o investicích přes 290 miliard korun odpovídá vládním rozpočtovým plánům pro rok 2025, které jsou veřejně dostupné v materiálech Ministerstva financí ČR."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Návrh na zdanění kratomu a regulaci jeho prodeje (zákaz internetového prodeje, věková hranice 21 let). Je to politicky citlivé téma kvůli střetu mezi ochranou veřejného zdraví a svobodným trhem.",
+      "speaker": "Alena Schillerová",
+      "affiliation": "ANO",
+      "timestamp": "1/12:02",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3374_controversy_00.jpg",
+      "context": "Návrh na regulaci kratomu je součástí vládní novely zákona o návykových látkách. Zavedení věkové hranice 21 let a omezení prodeje jsou předmětem odborné diskuse mezi Ministerstvem zdravotnictví a zástupci prodejců."
+    },
+    {
+      "statement": "Kritika ODS za „historické národohospodářské chyby“ a obvinění z pokusu o návrat k politice let 2022–2025, kdy měly reálné mzdy klesnout o třetinu.",
+      "speaker": "neidentifikovaný řečník",
+      "affiliation": "ANO",
+      "timestamp": "1/08:05",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3374_controversy_01.jpg",
+      "context": "Tvrzení o poklesu reálných mezd o třetinu je zavádějící. Podle dat ČSÚ došlo v letech 2022 a 2023 k reálnému poklesu mezd vlivem vysoké inflace, avšak kumulativně se nejedná o 33 %; v roce 2024 již reálné mzdy opět rostou."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
