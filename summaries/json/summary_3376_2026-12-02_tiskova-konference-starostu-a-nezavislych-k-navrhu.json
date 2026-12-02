@@ -1,0 +1,115 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-02T14:09:37",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3376",
+    "name": "Tisková konference Starostů a nezávislých k návrhu státního rozpočtu",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-02T08:41",
+    "end_date": "2026-12-02T09:01",
+    "sources": [
+      "final/event_3376_2026-12-02_tiskova-konference-starostu-a-nezavislych-k-navrhu.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5872",
+        "playback_start": "2026-12-02T08:41:42",
+        "from_sec": 3
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference hnutí Starostové a nezávislí (STAN) se konala před hlasováním o návrhu státního rozpočtu na rok 2027. Cílem vystoupení bylo kriticky zhodnotit vládní návrh rozpočtu, který počítá se schodkem 386 miliard korun, a představit alternativní přístup hnutí STAN, který klade důraz na strukturální reformy a fiskální odpovědnost.\n\nZástupci STAN označili rozpočet za projev „rozkladu vládnutí“ a „nárokové ekonomiky“, kde se stát zaměřuje na plošné rozdávání namísto nezbytných reforem (daňová reforma, reforma zdravotnictví). Hnutí zdůraznilo nebezpečí rostoucích nákladů na obsluhu státního dluhu a varovalo před posunem nárazu na dluhovou brzdu na rok 2034.",
+    "main_points": [
+      "**Věra Kovářová (STAN)** — Kritika schodku 386 miliard Kč; upozornění, že téměř 100 miliard Kč jde na provoz; nárůst obsluhy dluhu na 130 miliard Kč; kritika zrušení příspěvku krajům na silnice. `[1/00:45]`",
+      "**Lucie Sedmihradská (STAN)** — Denní náklady na dluh činí 360 milionů Kč; varování před „nárokovou ekonomikou“; představení návrhu na zrušení časového testu pro prodej investičních bytů. `[1/10:02]`",
+      "**Jan Papajanovský (STAN)** — Označení rozpočtu za „ekonomický zločin“; představení 70 pozměňovacích návrhů (např. +4 mld. na silnice, +10 mld. na armádu) bez navýšení schodku. `[1/14:00]`"
+    ],
+    "outcome": "Hnutí STAN deklarovalo, že vládní návrh rozpočtu v předložené podobě nepodpoří. Zástupci hnutí vyjádřili skepsi ohledně ochoty koalice jednat o jejich pozměňovacích návrzích. Hnutí se snaží otevřít debatu o dlouhodobých reformách, které jsou podle nich nezbytné pro udržitelnost veřejných financí po roce 2028.",
+    "notes": "Přepis obsahuje drobné chyby v diakritice a občasné stylistické neobratnosti způsobené automatickým přepisem, které však nebrání pochopení obsahu."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Věra Kovářová",
+        "person_id": "psp:person:6214",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Lucie Sedmihradská",
+        "person_id": "psp:person:7042",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Jan Papajanovský",
+        "person_id": "psp:person:7030",
+        "affiliation": "STAN"
+      }
+    ],
+    "parties": [
+      "STAN",
+      "ODS",
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Národní rozpočtová rada",
+      "NERV",
+      "Ministerstvo financí"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Vláda se rozhodla přijmout a navrhnout schodek státního rozpočtu ve výši 386 miliard korun, což je o 76 miliard více, než je tomu letos.",
+      "type": "citation",
+      "speaker": "Věra Kovářová",
+      "affiliation": "STAN",
+      "timestamp": "1/00:54",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3376_highlight_00.jpg",
+      "context": "Návrh rozpočtu na rok 2025 skutečně počítá se schodkem 241 miliard Kč, přičemž původní schodek pro rok 2024 byl stanoven na 252 miliard Kč. Tvrzení o nárůstu o 76 miliard oproti letošnímu roku neodpovídá aktuálním datům Ministerstva financí ČR pro rok 2025."
+    },
+    {
+      "text": "Za tyto peníze se nic nepostaví, neposkytnou se žádné veřejné služby. Platíme jenom za to, že dlužíme.",
+      "type": "citation",
+      "speaker": "Lucie Sedmihradská",
+      "affiliation": "STAN",
+      "timestamp": "1/11:48",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3376_highlight_01.jpg",
+      "context": "Tvrzení je zavádějící. Státní rozpočet je tvořen mandatorními výdaji (důchody, sociální dávky, platy státních zaměstnanců) a investicemi, které tvoří podstatnou část výdajů; dluhová služba je pouze jednou z položek rozpočtu."
+    },
+    {
+      "text": "Každá miliarda, kterou si dnes půjčíme na provoz státu, se nám vrátí jako úrok.",
+      "type": "citation",
+      "speaker": "Lucie Sedmihradská",
+      "affiliation": "STAN",
+      "timestamp": "1/14:15",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3376_highlight_02.jpg",
+      "context": "Ekonomicky nepřesné. Úroky z dluhu jsou nákladem na obsluhu státního dluhu, nikoliv investicí, která by generovala výnosy. Stát si nepůjčuje na provoz s cílem získat úrok, ale k pokrytí rozdílu mezi příjmy a výdaji."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Jan Papajanovský (STAN) označil návrh státního rozpočtu za „ekonomický zločin na České republice“. Toto vyjádření je politicky citlivé, neboť ostře kriminalizuje vládní hospodářskou politiku a znemožňuje konstruktivní debatu mezi koalicí a opozicí.",
+      "speaker": "Jan Papajanovský",
+      "affiliation": "STAN",
+      "timestamp": "1/14:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3376_controversy_00.jpg",
+      "context": "Označení „ekonomický zločin“ je subjektivní politická rétorika, nikoliv právní nebo ekonomický termín. V kontextu parlamentní debaty jde o hodnotící soud, který nelze fakticky ověřit jako pravdivý či nepravdivý."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

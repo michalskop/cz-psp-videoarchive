@@ -1,0 +1,107 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-02T14:09:23",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3377",
+    "name": "Tisková konference k manželství pro všechny po jednání pracovní skupiny",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-02T11:29",
+    "end_date": "2026-12-02T11:38",
+    "sources": [
+      "final/event_3377_2026-12-02_tiskova-konference-k-manzelstvi-pro-vsechny-po-jed.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5873",
+        "playback_start": "2026-12-02T11:29:31",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference Pirátů se konala po prvním jednání pracovní skupiny zaměřené na téma „manželství pro všechny“. Cílem setkání bylo informovat veřejnost o zahájení práce na legislativním návrhu, který má za cíl narovnat práva stejnopohlavních párů v České republice.\n\nPiráti zdůraznili, že téma považují za živé a společensky důležité. Jejich snahou je vést konstruktivní dialog napříč celým politickým spektrem, tedy nejen v rámci opozice, ale i s poslanci vládní koalice, aby se předešlo zbytečné polarizaci společnosti a „kulturním válkám“. Cílem je dosáhnout plného narovnání práv a legislativního ukotvení manželství pro všechny, přičemž navazují na práci odvedenou v minulém volebním období.",
+    "main_points": [
+      "**Lenka Martínková Španihelová (Piráti)** — Zdůraznila, že manželství pro všechny je téma s podporou veřejnosti. Uvedla, že zavedení partnerství v minulém období bylo důležitým krokem, ale nikoliv konečným cílem. Piráti chtějí vést věcnou diskuzi bez emocí a hledat shodu napříč koalicí i opozicí. `[1/00:30]`",
+      "**Katerina Demetrashvili (Piráti)** — Označila za absurdní, že se v roce 2026 stále řeší rovnost práv. Jako věřící poslankyně odmítla, aby víra sloužila jako záminka pro upírání práv jiným. Zdůraznila, že jde o občanské manželství v sekulárním státě a stát by neměl rozdělovat občany na dvě kategorie. `[1/02:45]`",
+      "**Legislativní postup:** Opoziční strany aktuálně pracují na přípravě návrhu zákona, který chtějí následně konzultovat s koaličními partnery.",
+      "**Kontinuita:** Piráti potvrdili, že nezačínají na „zelené louce“, ale navazují na návrhy a diskuze z minulého volebního období, které považují za důležitý základ.",
+      "**Strategie:** Téma chtějí udržovat ve veřejném prostoru pomocí kulatých stolů a výstav, aby se nestalo pouze „nálepkou“ opozice."
+    ],
+    "outcome": "Jednání pracovní skupiny bylo zahajovací a proběhlo na odborné úrovni. Nebylo přijato žádné finální rozhodnutí, neboť proces je ve fázi přípravy legislativního návrhu. Konsenzem mezi přítomnými pirátskými poslankyněmi je snaha o maximální politickou shodu napříč stranami, aby návrh měl reálnou šanci na úspěch v současném složení Poslanecké sněmovny.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Lenka Martínková Španihelová",
+        "person_id": "psp:person:7023",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Katerina Demetrashvili",
+        "person_id": "psp:person:6999",
+        "affiliation": "Piráti"
+      }
+    ],
+    "parties": [
+      "Piráti"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Česká televize",
+      "CNN Prima NEWS"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Manželství pro všechny neohrožuje něčí práva, neohrožuje ničí rodinu, ani to, v co kdo věří.",
+      "type": "paraphrase",
+      "speaker": "Katerina Demetrashvili",
+      "affiliation": "Piráti",
+      "timestamp": "1/03:49",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3377_highlight_00.jpg",
+      "context": "Jde o hodnotové a politické tvrzení, které nelze fakticky ověřit jako pravdivé či nepravdivé. Z právního hlediska zavedení manželství pro všechny nemění stávající práva či rodinné svazky jiných osob, nicméně otázka společenského dopadu na tradiční pojetí rodiny je předmětem dlouhodobé politické a společenské debaty."
+    },
+    {
+      "text": "Rovnost práv by neměla totiž být otázkou politické příslušnosti.",
+      "type": "citation",
+      "speaker": "Lenka Martínková Španihelová",
+      "affiliation": "Piráti",
+      "timestamp": "1/02:08",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3377_highlight_01.jpg",
+      "context": "Jedná se o politický názor na povahu lidských práv. V demokratickém systému je otázka rovnosti práv (např. v rámci Listiny základních práv a svobod) předmětem legislativního procesu, který je ze své podstaty politický."
+    },
+    {
+      "text": "Stát nemá co strkat lidem nos do toho, s kým chtějí žít a koho milují.",
+      "type": "citation",
+      "speaker": "Katerina Demetrashvili",
+      "affiliation": "Piráti",
+      "timestamp": "1/03:21",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3377_highlight_02.jpg",
+      "context": "Jde o vyjádření liberálního politického postoje k roli státu v soukromém životě občanů. Z hlediska platného práva ČR stát do soukromého života zasahuje skrze rodinné právo (Občanský zákoník č. 89/2012 Sb.), které definuje podmínky uzavírání manželství a registrovaného partnerství."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "* **Kdo:** Katerina Demetrashvili (Piráti)\n* **Co:** „Ty doby, kdy muž praštil svou vyvolenou kyjem po hlavě a odtáhl ji do jeskyně jsou dávno za namí...“\n* **Proč:** Jde o expresivní, až provokativní přirovnání tradičního pojetí rodiny, které může být vnímáno jako dehonestující pro zastánce konzervativních hodnot.\n* **Čas:** 1/02:55",
+      "speaker": "Katerina Demetrashvili",
+      "affiliation": "Piráti",
+      "timestamp": "1/02:55",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3377_controversy_00.jpg",
+      "context": "Jde o řečnickou nadsázku a metaforu, nikoliv o historicky či antropologicky podložené tvrzení o současné podobě rodiny. Výrok slouží jako expresivní prostředek v politické argumentaci a nelze jej hodnotit jako faktickou informaci."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

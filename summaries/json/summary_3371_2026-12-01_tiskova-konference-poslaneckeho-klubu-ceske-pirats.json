@@ -1,0 +1,138 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-02T14:06:04",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3371",
+    "name": "Tisková konference poslaneckého klubu České pirátské strany",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-01T12:39",
+    "end_date": "2026-12-01T12:57",
+    "sources": [
+      "final/event_3371_2026-12-01_tiskova-konference-poslaneckeho-klubu-ceske-pirats.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5866",
+        "playback_start": "2026-12-01T12:39:31",
+        "from_sec": 2
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "mixed",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference poslaneckého klubu České pirátské strany se konala dne 1. prosince 2026. Hlavním účelem bylo představit postoje Pirátů k aktuálně projednávaným bodům v Poslanecké sněmovně, zejména ke státnímu rozpočtu, sociální politice, regulaci kratomu a otázce manželství pro všechny.\n\nPiráti kritizovali vládní návrh státního rozpočtu, který považují za nekoncepční a nedostatečně reformní, a zdůraznili potřebu prioritizace investic do bydlení, školství a bezpečnosti. Dále se vymezili proti chaotickému postupu vlády v sociální oblasti a představili své návrhy v oblasti prevence závislostí a lidskoprávní legislativy.",
+    "main_points": [
+      "**Kateřina Stojanová (Piráti)** — Kritika státního rozpočtu se schodkem 386 miliard Kč. Navrhuje přenastavení priorit (investice do bydlení, škol, sociálních služeb a bezpečnosti). Upozorňuje na nutnost reforem, které by mohly snížit deficit o 100 miliard Kč bez zvyšování daní. Představila návrhy na posílení bezpečnosti (navýšení rozpočtu BIS o 330 mil. Kč, NÚKIB o 40 mil. Kč a 2 mld. Kč na protivzdušnou obranu). `[1/01:20]`",
+      "**Hana Ančincová (Piráti)** — Kritika vládní sociální politiky (chaos kolem definice závislé práce, zpožděné výplaty dávek). Odmítá plošné rozdělování 5,5 miliardy Kč na příspěvky seniorům a navrhuje přesun těchto prostředků do sociálních služeb (pečovatelská služba, osobní asistence). `[1/03:35]`",
+      "**Barbora Pipášová (Piráti)** — Vyjádření k „Lex kratom“. Podporuje zvýšení věkové hranice na 21 let a vyšší postihy pro prodejce, ale kritizuje netransparentní přípravu zákona. Navrhuje zachování online prodeje s dvoufázovým ověřením věku (i pro alkohol) a propojení výnosů ze spotřební daně s preventivními službami. Upozorňuje na nutnost prevence „drink spikingu“ u obou pohlaví. `[1/06:45]`",
+      "**Lenka Martínková Španihelová (Piráti)** — Oznámení o obnovení debaty o manželství pro všechny. Svolala pracovní skupinu za účasti zástupců STAN, TOP 09, ODS a iniciativy Jsme fér s cílem najít shodu na narovnání práv stejnopohlavních párů. `[1/10:15]`"
+    ],
+    "outcome": "Piráti deklarovali, že pro vládní návrh státního rozpočtu ve třetím čtení hlasovat nebudou. Zároveň potvrdili, že v rámci nadcházejících jednání Sněmovny hodlají využít přednostní práva k otevření témat bezpečnosti a kritice vládní sociální politiky. Nebylo dosaženo žádné formální dohody s koalicí ohledně programu schůze, což vytváří riziko zdržení projednávání rozpočtu kvůli předřazování jiných tisků (např. důchodové novely).",
+    "notes": "Přepis obsahuje občasné výpadky v plynulosti textu a drobné gramatické chyby způsobené automatickým přepisem, které však nebrání pochopení obsahu."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Kateřina Stojanová",
+        "person_id": "psp:person:7048",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Hana Ančincová",
+        "person_id": "psp:person:6986",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Barbora Pipášová",
+        "person_id": "psp:person:7035",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Lenka Martínková Španihelová",
+        "person_id": "psp:person:7023",
+        "affiliation": "Piráti"
+      }
+    ],
+    "parties": [
+      "Česká pirátská strana",
+      "STAN",
+      "TOP 09",
+      "ODS",
+      "KDU-ČSL"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "BIS",
+      "NÚKIB",
+      "Jsme fér"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Navrhujeme pouze přenastavit priority, to znamená, aby tento stát zejména investoval do budoucnosti, tedy do bydlení, do studentských kolejí, do vysokých škol, do rodin, do sociálních služeb a bezpečnosti.",
+      "type": "citation",
+      "speaker": "Kateřina Stojanová",
+      "affiliation": "Piráti",
+      "timestamp": "1/00:47",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3371_highlight_00.jpg",
+      "context": "Jde o politický návrh priorit rozpočtové politiky. Investice do bydlení, školství a sociálních služeb jsou legitimní politické cíle, jejichž realizace závisí na schváleném státním rozpočtu a prioritách vlády."
+    },
+    {
+      "text": "Plošné rozdělování peněz je úplně v rozporu se sociální politikou, která má být hlavně adresná.",
+      "type": "citation",
+      "speaker": "Hana Ančincová",
+      "affiliation": "Piráti",
+      "timestamp": "1/05:47",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3371_highlight_01.jpg",
+      "context": "Tvrzení reflektuje odborný konsenzus v sociální politice, kde je adresnost (cílení na potřebné) považována za efektivnější nástroj než plošná opatření. Jde o hodnotový postoj k distribuci veřejných prostředků."
+    },
+    {
+      "text": "Pokud ten prodej zakážeme, tak tím posílíme černý trh a ten kratom se bude k našim dětem dostávat nekontrolovatelně a neregulovaně.",
+      "type": "citation",
+      "speaker": "Barbora Pipášová",
+      "affiliation": "Piráti",
+      "timestamp": "1/08:47",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3371_highlight_02.jpg",
+      "context": "Argumentace rizikem vzniku černého trhu při plošném zákazu je častým tématem v debatách o regulaci návykových látek. Vychází z principu tzv. harm reduction (snižování rizik), který je předmětem odborných diskuzí mezi toxikology a zákonodárci."
+    },
+    {
+      "text": "Já nevidím jediný důvod, proč by některé rodiny měly mít menší práva a jistoty než jiné pro to, koho jejich rodiče milují.",
+      "type": "citation",
+      "speaker": "Lenka Martínková Španihelová",
+      "affiliation": "Piráti",
+      "timestamp": "1/12:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3371_highlight_03.jpg",
+      "context": "Výrok se týká probíhající legislativní debaty o manželství pro všechny. Právní status rodin je v ČR upraven občanským zákoníkem (zákon č. 89/2012 Sb.), přičemž otázka rovnosti práv je předmětem politického a společenského sporu."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "* **Kdo:** Kateřina Stojanová (Piráti)\n* **Co:** Obvinila premiéra ze setrvávání ve střetu zájmů a upřednostňování dotací pro firmy před bezpečností občanů.\n* **Proč:** Jde o přímý politický útok na integritu premiéra, který je politicky vysoce citlivý.\n* **Čas:** 1/02:45",
+      "speaker": "Kateřina Stojanová",
+      "affiliation": "Piráti",
+      "timestamp": "1/02:45",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3371_controversy_00.jpg",
+      "context": "Otázka střetu zájmů premiéra je dlouhodobým politickým tématem. Konkrétní obvinění z upřednostňování dotací je politickým hodnocením, jehož pravdivost závisí na interpretaci dotačních pravidel a auditních zpráv (např. auditů Evropské komise)."
+    },
+    {
+      "statement": "* **Kdo:** Hana Ančincová (Piráti)\n* **Co:** Kritika ministra Juchelky za „chaos“ v sociální politice a zpožděné výplaty dávek.\n* **Proč:** Ostrá kritika konkrétního člena vlády za selhání v klíčové agendě ministerstva.\n* **Čas:** 1/05:15",
+      "speaker": "Hana Ančincová",
+      "affiliation": "Piráti",
+      "timestamp": "1/05:15",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3371_controversy_01.jpg",
+      "context": "Kritika zpožděných výplat dávek se opírá o reálné problémy s digitalizací agendy Úřadu práce ČR, které byly v minulosti opakovaně medializovány a potvrzeny i zprávami Nejvyššího kontrolního úřadu (NKÚ)."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}
