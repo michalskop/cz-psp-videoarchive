@@ -1,0 +1,125 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-04T14:01:24",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3379",
+    "name": "Tisková konference České pirátské strany",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-03T09:20",
+    "end_date": "2026-12-03T09:30",
+    "sources": [
+      "final/event_3379_2026-12-03_tiskova-konference-ceske-piratske-strany.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5876",
+        "playback_start": "2026-12-03T09:20:01",
+        "from_sec": 2
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference České pirátské strany se zaměřila na projednávání Evropského aktu o svobodě médií (EMFA) v Poslanecké sněmovně. Hlavním cílem bylo upozornit na zpoždění v implementaci tohoto evropského nařízení, které je v ČR již od srpna minulého roku, a zdůraznit nutnost jeho projednání před kontroverzní změnou financování médií veřejné služby.\n\nPiráti kritizují současný vládní návrh na změnu financování České televize a Českého rozhlasu, který považují za netransparentní a v rozporu s evropskou legislativou. Strana požaduje zavedení konkrétních pojistek nezávislosti médií, stabilní financování a jasná pravidla pro obsazování vedení veřejnoprávních institucí.",
+    "main_points": [
+      "**Andrea Hoffmannová (Česká pirátská strana)** — zdůraznila, že adaptační zákon k EMFA leží ve Sněmovně rok, zatímco vláda upřednostňuje jiné, netransparentní kroky. `[1/01:10]`",
+      "**Kritika financování:** Vládní návrh na snížení financování ČT o 1,4 miliardy Kč (1 mld. pro ČT, 400 mil. pro ČRo) považuje za porušení evropského práva a ohrožení nezávislosti médií. `[1/03:30]`",
+      "**Požadavky Pirátů:**\n    *   Schválení EMFy bez dalších průtahů.\n    *   Zavedení pojistek nezávislosti vedení médií (objektivní výběrová řízení, kvalifikační předpoklady).\n    *   Zamezení politického odvolávání ředitelů a úprava lhůt pro soudní přezkum.\n    *   Zavedení střednědobých výhledů financování (3–4 roky) namísto každoročního vyjednávání.",
+      "**Kritika rozpočtu:** V reakci na dotaz ČT uvedla, že vláda ignorovala všech 140 pozměňovacích návrhů opozice ke státnímu rozpočtu na rok 2027. Rozpočet označila za neperspektivní pro mladou generaci a kritizovala neochotu koalice k diskuzi. `[1/09:00]`"
+    ],
+    "outcome": "Jednání nebylo formálním rozhodovacím procesem, ale tiskovou konferencí. Pirátská strana deklarovala svůj postoj: bude prosazovat pozměňovací návrhy k zákonu EMFA, které mají zajistit nezávislost veřejnoprávních médií. Zároveň vyzvala ministra Klempíře ke stažení zákona o financování médií, ačkoliv neočekává, že k tomu dojde.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Andrea Hoffmannová",
+        "person_id": "psp:person:6905",
+        "affiliation": "Česká pirátská strana"
+      },
+      {
+        "name": "Karolína Jelínková",
+        "person_id": null,
+        "affiliation": "Česká televize"
+      }
+    ],
+    "parties": [
+      "Česká pirátská strana"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Česká televize",
+      "Český rozhlas",
+      "Evropská komise",
+      "Evropský parlament"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Evropské nařízení platí již od srpna minulého roku, přitom tento adaptační zákon čeká ve Sněmovně od té doby a zatím nebyl projednán.",
+      "type": "citation",
+      "speaker": "Andrea Hoffmannová",
+      "affiliation": "Česká pirátská strana",
+      "timestamp": "1/00:31",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3379_highlight_00.jpg",
+      "context": "Dostupnost informací o konkrétním adaptačním zákoně závisí na identifikaci předpisu, nicméně legislativní proces v ČR často trvá měsíce. Ověření vyžaduje srovnání data účinnosti nařízení EU a data předložení konkrétního návrhu zákona v systému e-Klep."
+    },
+    {
+      "text": "Stát by měl médiím veřejné služby zaručit přiměřené, udržitelné a předvídatelné financování.",
+      "type": "citation",
+      "speaker": "Andrea Hoffmannová",
+      "affiliation": "Česká pirátská strana",
+      "timestamp": "1/02:47",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3379_highlight_01.jpg",
+      "context": "Tento požadavek je v souladu s principy nezávislosti médií veřejné služby, které definuje např. Doporučení Výboru ministrů Rady Evropy CM/Rec(2012)1. Jde o politický postoj, nikoliv o právně závazný stav v ČR."
+    },
+    {
+      "text": "Vláda teď rozhoduje, kdo bude mít média pod kontrolou.",
+      "type": "paraphrase",
+      "speaker": "Andrea Hoffmannová",
+      "affiliation": "Česká pirátská strana",
+      "timestamp": "1/05:05",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3379_highlight_02.jpg",
+      "context": "Jde o politickou interpretaci vlivu vlády na média. Míra nezávislosti ČT a ČRo je legislativně ošetřena zákonem č. 483/1991 Sb. a č. 484/1991 Sb., kde klíčovou roli hrají Rady volené Poslaneckou sněmovnou."
+    },
+    {
+      "text": "Rozpočet na rok 2027 této republiky je plně v rukou paní ministryně Schillerové a její vlády, už se nemůže na nic vymlouvat.",
+      "type": "citation",
+      "speaker": "Andrea Hoffmannová",
+      "affiliation": "Česká pirátská strana",
+      "timestamp": "1/09:20",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3379_highlight_03.jpg",
+      "context": "Tvrzení je fakticky nesprávné. Rozpočet na rok 2027 bude v kompetenci vlády, která vzejde z voleb v roce 2025. Alena Schillerová není ministryní financí od prosince 2021."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "*   **Kontroverzní návrh na financování médií:**\n    *   **Kdo:** Ministr Klempíř (vláda).\n    *   **Co:** Návrh na snížení financování ČT a ČRo o 1,4 miliardy korun a přechod na systém každoročního vyjednávání o rozpočtu.\n    *   **Proč:** Piráti jej považují za přímý útok na nezávislost médií a porušení evropské legislativy (EMFA), která vyžaduje stabilní a předvídatelné financování.\n    *   **Čas:** `1/03:30`",
+      "speaker": "Ministr Klempíř",
+      "affiliation": "Vláda ČR",
+      "timestamp": "1/03:30",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3379_controversy_00.jpg",
+      "context": "Evropský akt o svobodě médií (EMFA) skutečně klade důraz na stabilní a nezávislé financování médií veřejné služby. Návrh na každoroční vyjednávání rozpočtu je odborníky často kritizován jako nástroj potenciálního politického nátlaku."
+    },
+    {
+      "statement": "*   **Netransparentní jednání premiéra:**\n    *   **Kdo:** Premiér Andrej Babiš.\n    *   **Co:** Schůzky s panem Chudárkem ohledně financování médií mimo oficiální procesy.\n    *   **Proč:** Piráti to vnímají jako důkaz snahy vlády ovládnout média veřejné služby.\n    *   **Čas:** `1/05:15`",
+      "speaker": "Andrej Babiš",
+      "affiliation": "Vláda ČR",
+      "timestamp": "1/05:15",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3379_controversy_01.jpg",
+      "context": "Nelze nezávisle ověřit. Obvinění z netransparentních schůzek mimo oficiální procesy jsou v politickém boji častá, ale bez doložených záznamů či svědectví jde o tvrzení, které nelze fakticky potvrdit."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

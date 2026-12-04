@@ -1,0 +1,130 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-04T14:01:09",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3378",
+    "name": "Tisková konference České pirátské strany ke státnímu rozpočtu",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-02T18:30",
+    "end_date": "2026-12-02T18:41",
+    "sources": [
+      "final/event_3378_2026-12-02_tiskova-konference-ceske-piratske-strany-ke-statni.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5874",
+        "playback_start": "2026-12-02T18:30:26",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Tisková konference Pirátů se konala v reakci na probíhající projednávání státního rozpočtu v Poslanecké sněmovně. Cílem bylo kritizovat vládní návrh rozpočtu se schodkem 386 miliard korun, který strana považuje za nekoncepční a populistický.\n\nPiráti vyjádřili nesouhlas s tím, že vládní koalice odmítá jakoukoli diskuzi o opozičních pozměňovacích návrzích. Podle řečníků vláda upřednostňuje plošné „dárečky“ a dotace velkým zemědělským holdingům před investicemi do vzdělávání, bezpečnosti a adresné sociální pomoci, čímž dále prohlubuje zadlužení státu.",
+    "main_points": [
+      "**Neidentifikovaný řečník (Piráti)** — Kritizoval schodek 386 miliard korun v době ekonomického růstu. Upozornil, že na úrocích stát zaplatí 130 miliard (meziroční nárůst o 20 miliard). Představil návrhy na úspory (např. 20 miliard u dotací pro velké firmy) a investice (8 mld. na bydlení, 2 mld. na koleje, navýšení rozpočtu BIS o 330 mil. a NÚKIB o 40 mil., 2 mld. na obranu). `[1/00:01]`",
+      "**Vendula Vobodová (Piráti)** — Zaměřila se na sociální oblast. Kritizovala jednorázový příspěvek 2000 Kč pro seniory jako neadresný populismus. Navrhovala posílení sociálních služeb o 3 miliardy korun. Upozornila na stagnaci výdajů na pěstounskou péči a problémy s digitalizací a výplatou sociálních dávek (superdávka) pod vedením Karla Trpkoše. `[1/04:00]`",
+      "**Martin Šmída (Piráti)** — Navrhl zrušení dotačního programu č. 13, který je určen pro největší potravinářské a zemědělské podniky (v minulosti čerpal Agrofert). Označil to za „zabetonování oligarchizovaného trhu“ a navrhl přesun těchto prostředků na snížení dluhu nebo podporu živé kultury. `[1/07:30]`"
+    ],
+    "outcome": "Jednání ve Sněmovně směřuje ke schválení vládního návrhu rozpočtu v původní podobě. Piráti konstatovali, že koalice odmítla všechny jejich pozměňovací návrhy bez věcné diskuze. Závěrem zazněla výzva k politické odpovědnosti za neúspěšné digitalizační projekty a kritika neadresné sociální politiky.",
+    "notes": "Přepis obsahuje několik nesrozumitelných pasáží (zejména v částech týkajících se demografického vývoje a detailů k zemědělským dotacím), kde text vypadává nebo je komolen."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Neidentifikovaný řečník",
+        "person_id": null,
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Vendula Vobodová",
+        "person_id": "psp:person:7051",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Martin Šmída",
+        "person_id": "psp:person:7065",
+        "affiliation": "Piráti"
+      }
+    ],
+    "parties": [
+      "Česká pirátská strana"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "BIS",
+      "NÚKIB",
+      "Ministerstvo obrany",
+      "ÚZIS",
+      "Ministerstvo práce a sociálních věcí"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Schvaluje se schodek 386 miliard korun v době, kdy ekonomika roste, máme nízkou nezaměstnanost a inflace se drží taky na nějakých poměrně stabilních číslech.",
+      "type": "citation",
+      "speaker": "Neidentifikovaný řečník",
+      "affiliation": "Piráti",
+      "timestamp": "1/00:01",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3378_highlight_00.jpg",
+      "context": "Návrh státního rozpočtu na rok 2025 skutečně počítá se schodkem 241 mld. Kč (původně plánovaných 386 mld. Kč se týkalo roku 2024). Ekonomika vykazuje mírný růst HDP, nezaměstnanost je dlouhodobě nejnižší v EU a inflace se dle dat ČSÚ pohybuje v blízkosti 2% cíle ČNB."
+    },
+    {
+      "text": "Jen na úrocích zaplatíme příští rok kolem 130 miliard, což je o 20 miliard víc, než jsme zaplatili letos.",
+      "type": "citation",
+      "speaker": "Neidentifikovaný řečník",
+      "affiliation": "Piráti",
+      "timestamp": "1/02:32",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3378_highlight_01.jpg",
+      "context": "Podle návrhu státního rozpočtu na rok 2025 jsou výdaje na obsluhu státního dluhu plánovány ve výši cca 130 miliard Kč. Meziroční nárůst o zhruba 20 miliard Kč odpovídá predikcím MF ČR v důsledku kumulace dluhu a vývoje úrokových sazeb."
+    },
+    {
+      "text": "Na dárečky a úroky peníze jsou, ale na školy ne.",
+      "type": "paraphrase",
+      "speaker": "Neidentifikovaný řečník",
+      "affiliation": "Piráti",
+      "timestamp": "1/02:59",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3378_highlight_02.jpg",
+      "context": "Jde o politickou interpretaci priorit rozpočtu. Výdaje na školství v rozpočtu na rok 2025 meziročně nominálně rostou, avšak kritici namítají, že tempo růstu nepokrývá potřeby sektoru nebo je nižší než u jiných kapitol."
+    },
+    {
+      "text": "Toto je zabetonování oligarchizovaného trhu a podpora největších agroholdingů z kapes daňových poplatníků.",
+      "type": "citation",
+      "speaker": "Martin Šmída",
+      "affiliation": "Piráti",
+      "timestamp": "1/08:43",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3378_highlight_03.jpg",
+      "context": "Tvrzení je politickým hodnocením nastavení dotačních pravidel. Struktura zemědělských dotací v ČR dlouhodobě favorizuje velké podniky, což kritizují jak opoziční strany, tak některé neziskové organizace a analýzy zaměřené na koncentraci zemědělské půdy."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Martin Šmída (Piráti) navrhl zrušení dotačního programu č. 13 pro velké zemědělské podniky. Program je historicky spojován s čerpáním dotací koncernem Agrofert; přímé napadání tohoto systému je politicky citlivé vzhledem k vlivu velkých zemědělských holdingů na vládní politiku.",
+      "speaker": "Martin Šmída",
+      "affiliation": "Piráti",
+      "timestamp": "1/07:30",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3378_controversy_00.jpg",
+      "context": "Návrhy na úpravu dotačních titulů pro velké zemědělské podniky jsou častým tématem sněmovních debat. Vliv velkých holdingů na zemědělskou politiku je předmětem dlouhodobých politických sporů a analýz střetu zájmů."
+    },
+    {
+      "statement": "Vendula Vobodová (Piráti) kritizovala odchod Karla Trpkoše z Ministerstva práce a sociálních věcí v souvislosti s problémy se superdávkou. Odkazuje na selhání digitalizace stavebního řízení a přenáší odpovědnost za aktuální sociální krizi na konkrétní úředníky a ministra Juchelku.",
+      "speaker": "Vendula Vobodová",
+      "affiliation": "Piráti",
+      "timestamp": "1/06:04",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3378_controversy_01.jpg",
+      "context": "Karel Trpkoš skutečně odešel z pozice vrchního ředitele sekce informačních technologií na MPSV. Tvrzení o odpovědnosti ministra Juchelky je zavádějící, neboť ministrem práce a sociálních věcí je Marian Jurečka; Aleš Juchelka je poslancem za hnutí ANO."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
