@@ -1,0 +1,48 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-04T19:31:08",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3384",
+    "name": "Paměťová agenda",
+    "classification": "Seminář",
+    "start_date": "2026-12-04T09:00",
+    "end_date": "2026-12-04T16:00",
+    "sources": [
+      "final/event_3384_2026-12-04_pametova-agenda.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5882",
+        "playback_start": "2026-12-04T14:12:10"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Předložený záznam z jednání (semináře) s názvem „Paměťová agenda“, který se konal dne 4. prosince 2026, neobsahuje věcný obsah diskuse. Přepis se skládá výhradně z opakující se automaticky generované fráze, která se vyskytuje v pravidelných intervalech v průběhu celého záznamu.\n\nVzhledem k absenci jakýchkoliv konkrétních informací, argumentů, jmen řečníků či projednávaných bodů není možné identifikovat účel jednání, jeho průběh ani výsledky.",
+    "main_points": [
+      "**Neidentifikovaný řečník** — Vzhledem k technické povaze přepisu nelze identifikovat žádné konkrétní argumenty, návrhy ani rozhodnutí. `[1/00:00]`"
+    ],
+    "outcome": "Záznam neobsahuje žádné informace o výsledcích, závěrech či konsenzu. Dokument je z hlediska obsahu prázdný.",
+    "notes": "Přepis je zcela nečitelný a nepoužitelný pro účely analýzy obsahu. Celý text záznamu je tvořen repetitivní frází, která pravděpodobně vznikla chybou v procesu automatického přepisu (halucinace modelu). Chybí jakákoliv věcná data."
+  },
+  "entities": {
+    "speakers": [],
+    "parties": [],
+    "institutions": []
+  },
+  "highlights": [],
+  "controversial": [],
+  "quality": {
+    "transcript_quality": "poor",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
