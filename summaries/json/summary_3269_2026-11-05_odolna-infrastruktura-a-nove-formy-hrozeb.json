@@ -1,0 +1,125 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-05T19:10:50",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3269",
+    "name": "Odolná infrastruktura a nové formy hrozeb",
+    "classification": "Kulatý stůl",
+    "start_date": "2026-11-05T09:37",
+    "end_date": "2026-11-05T14:36",
+    "sources": [
+      "final/event_3269_2026-11-05_odolna-infrastruktura-a-nove-formy-hrozeb.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5736",
+        "playback_start": "2026-11-05T09:36:58",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání kulatého stolu se zaměřilo na problematiku odolnosti kritické infrastruktury České republiky v kontextu moderních bezpečnostních hrozeb. Cílem bylo identifikovat slabá místa v připravenosti státu, samospráv a klíčových institucí na krizové situace.\n\nJednání sloužilo jako platforma pro výměnu zkušeností mezi zástupci státní správy, bezpečnostních složek, akademické sféry a provozovatelů kritické infrastruktury.",
+    "main_points": [
+      "**Martin Koněřík (MV)** — Rizika online světa, radikalizace a zneužití AI. `[1/06:06]`",
+      "**Martin Klusal (MO)** — Infrastruktura jako podpora vojenských operací, hrozba hybridních operací RF. `[1/16:24]`",
+      "**Daniel Miklos (HZS)** — Kritika 30leté stagnace v přípravě, nutnost propojení analýz s praxí. `[1/52:04]`",
+      "**Petr Kostelka (VFN)** — Nemocnice jako měkký cíl, závislost na externích zdrojích a legislativní bariéry. `[1/26:01]`",
+      "**Pavel Havlíček (Výzkumné centrum)** — Data o útocích, potřeba implementace EU legislativy. `[1/38:24]`",
+      "**Lukáš Vyhlídal (NAKYT)** — Odolnost telekomunikací, potřeba centralizace investic. `[1/120:00]`",
+      "**Marta Spálenková (Jihočeský kraj)** — Komunikační problémy mezi kraji a obcemi, role radioamatérů. `[1/116:05]`"
+    ],
+    "outcome": "Shoda na nutnosti revize krizové legislativy, centralizaci krizového řízení, pravidelném cvičení všech úrovní státní správy a samosprávy a nutnosti práce s daty při zachování bezpečnosti.",
+    "notes": "Přepis obsahuje četné chyby v diakritice, useknutá slova a opakující se automatické fráze. Části přepisu po čase [1/94:23] jsou silně fragmentované."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Martin Koněřík",
+        "person_id": null,
+        "affiliation": "Ministerstvo vnitra"
+      },
+      {
+        "name": "Martin Klusal",
+        "person_id": "psp:person:6053",
+        "affiliation": "Ministerstvo obrany"
+      },
+      {
+        "name": "Daniel Miklos",
+        "person_id": null,
+        "affiliation": "Hasičský záchranný sbor"
+      },
+      {
+        "name": "Petr Kostelka",
+        "person_id": null,
+        "affiliation": "Všeobecná fakultní nemocnice"
+      },
+      {
+        "name": "Pavel Havlíček",
+        "person_id": "psp:person:6621",
+        "affiliation": "Výzkumné centrum"
+      },
+      {
+        "name": "Lukáš Vyhlídal",
+        "person_id": null,
+        "affiliation": "NAKYT"
+      },
+      {
+        "name": "Marta Spálenková",
+        "person_id": null,
+        "affiliation": "Jihočeský kraj"
+      }
+    ],
+    "parties": [],
+    "institutions": [
+      "Ministerstvo vnitra",
+      "Ministerstvo obrany",
+      "Hasičský záchranný sbor",
+      "NAKYT",
+      "Všeobecná fakultní nemocnice"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "My jsme prohospodařili třicet let naštčítaných problémů a uvědomění si vlastní odolnosti v ČR je na bodě nula.",
+      "type": "paraphrase",
+      "speaker": "Daniel Miklos",
+      "affiliation": "Hasičský záchranný sbor",
+      "timestamp": "1/56:10",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3269_highlight_00.jpg",
+      "context": "Jde o subjektivní hodnotící soud řečníka, který nelze fakticky ověřit. Odolnost státu (resilience) je komplexní pojem, který v ČR sledují různé strategické dokumenty, např. Bezpečnostní strategie ČR, přičemž hodnocení její úrovně je předmětem politické debaty, nikoliv exaktních dat."
+    },
+    {
+      "text": "Čech je typický představitel toho, že když si nerozbije držku, tak to nepochopí.",
+      "type": "citation",
+      "speaker": "Daniel Miklos",
+      "affiliation": "Hasičský záchranný sbor",
+      "timestamp": "1/62:22",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3269_highlight_01.jpg",
+      "context": "Jedná se o expresivní řečnický obrat (metaforu), nikoliv o vědecky podložené tvrzení. Společenské postoje k prevenci a krizové připravenosti jsou předmětem sociologických výzkumů, které však takové paušalizující hodnocení národní povahy nepotvrzují ani nevyvracejí."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Daniel Miklos (HZS) navrhl zavést trestní odpovědnost managementu za rozhodnutí vedoucí k selhání v krizové připravenosti. Je to politicky citlivé, neboť by to mohlo vést k paralyzování rozhodování manažerů ze strachu z kriminalizace.",
+      "speaker": "Daniel Miklos",
+      "affiliation": "Hasičský záchranný sbor",
+      "timestamp": "1/272:07",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3269_controversy_00.jpg",
+      "context": "Návrh na zavedení trestní odpovědnosti za manažerská rozhodnutí v krizovém řízení je legitimním tématem odborné diskuse, nikoliv platnou legislativou. Obava z tzv. 'defenzivního rozhodování' (paralýzy) v důsledku hrozby trestního stíhání je standardním argumentem v právní teorii i praxi při debatách o zpřísňování odpovědnosti veřejných činitelů."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
