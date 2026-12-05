@@ -1,0 +1,124 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-05T13:17:43",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3362",
+    "name": "O NÁS S NÁMI. Duševní zdraví a participace mladých lidí ve školách",
+    "classification": "Kulatý stůl",
+    "start_date": "2026-11-30T14:02",
+    "end_date": "2026-11-30T16:54",
+    "sources": [
+      "final/event_3362_2026-11-30_o-nas-s-nami-dusevni-zdravi-a-participace-mladych-.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5855",
+        "playback_start": "2026-11-30T14:02:06",
+        "from_sec": 4
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání kulatého stolu s názvem „O NÁS S NÁMI“ se zaměřilo na problematiku participace mladých lidí v českém školství a její přímý vliv na duševní zdraví žáků a studentů. Cílem bylo diskutovat o tom, jakým způsobem mohou školy a instituce smysluplně zapojovat studenty do rozhodovacích procesů, jak překonávat bariéry mezi dospělými a mladými lidmi a jak vytvářet bezpečné školní prostředí, které reflektuje potřeby současné generace.\n\nAkce sloužila jako platforma pro sdílení příkladů dobré praxe, kritickou reflexi formální participace („participace na oko“) a hledání konkrétních nástrojů pro zlepšení školního klimatu, jako je systém PBIS (Pozitivní podpora chování) nebo aktivní žákovské parlamenty.",
+    "main_points": [
+      "**Místopředsedkyně PS (neidentifikována)** — Zdůraznila význam participace mladých lidí jako klíčového tématu. `[1/00:04]`",
+      "**Markéta Boháčková, Agáta Farkášová, Kristýna Šeniglová (Young Sofa)** — Představily organizaci Young Sofa a jejich infografiky pro zlepšení komunikace mezi učiteli a žáky. `[1/04:06]`",
+      "**Lenka (SOFA)** — Odborný vhled do participace jako prevence duševních potíží a posílení odolnosti žáků. `[1/10:04]`",
+      "**Markéta a Sofia (Young Sofa)** — Sdílely zkušenosti z praxe, kde kontrastovaly odmítavý přístup učitele s přístupem nabízejícím podporu. `[1/25:03]`",
+      "**Klára Lampová (Nevypusť duši)** — Zdůraznila nutnost aktivního naslouchání a vymezení hranic spolupráce pro bezpečné prostředí. `[1/42:14]`",
+      "**Ivan Volhkov (NUDZ)** — Hovořil o systémovém zapojení mládeže do výzkumných projektů a grantových výzev. `[1/48:03]`",
+      "**Aleš a Jana Kovářová** — Diskutovali o úskalích participativních rozpočtů na školách a obcích. `[1/58:01]`",
+      "**Ludmila Růžičková (Centrum pro demokratické učení)** — Popsala fungování žákovského parlamentu na ZŠ v Blatné. `[1/70:12]`",
+      "**Jakub Zelený a Barbara Ratajová (ZŠ Benešov nad Ploučnicí)** — Prezentovali implementaci systému PBIS a reálnou zodpovědnost studentů. `[1/76:09]`",
+      "**Daniel Pražák (učitel)** — Reflektoval změnu v přístupu k participaci a zdůraznil nutnost učitelů „nechat ego doma“. `[1/86:04]`"
+    ],
+    "outcome": "Jednání nevedlo k formálnímu hlasování, ale k širokému konsenzu v následujících bodech:\n* Participace nesmí být pouze formální (na oko), ale musí vést k reálným změnám.\n* Klíčem k úspěchu je bezpečné prostředí a autentický vztah mezi učitelem a žákem.\n* Učitelé potřebují podporu a vzdělávání v tom, jak facilitovat participaci.\n* Je nutné hledat způsoby, jak participaci ukotvit systémově.",
+    "notes": "Přepis obsahuje opakující se technické fráze („Děkujeme za pozornost“), které byly v rámci shrnutí ignorovány. Části přepisu jsou místy nesrozumitelné kvůli useknutým větám."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Markéta Boháčková",
+        "person_id": null,
+        "affiliation": "Young Sofa"
+      },
+      {
+        "name": "Lenka",
+        "person_id": "psp:person:4670",
+        "affiliation": "SOFA"
+      },
+      {
+        "name": "Daniel Pražák",
+        "person_id": "psp:person:5211",
+        "affiliation": "učitel"
+      },
+      {
+        "name": "Klára Lampová",
+        "person_id": "psp:person:5888",
+        "affiliation": "Nevypusť duši"
+      }
+    ],
+    "parties": [
+      "Young Sofa",
+      "SOFA",
+      "Nevypusť duši"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "NUDZ",
+      "Centrum pro demokratické učení"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Když zažívají, že jejich hlas má váhu, tak mají větší pocit kontroly nad svým životem, což zase posiluje odolnost.",
+      "type": "paraphrase",
+      "speaker": "Lenka",
+      "affiliation": "SOFA",
+      "timestamp": "1/14:27",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3362_highlight_00.jpg",
+      "context": "Tvrzení vychází z konceptu 'vnitřního místa kontroly' (locus of control) a participativního rozhodování. Psychologické studie, např. v rámci teorie sebedeterminace (Deci & Ryan), potvrzují, že pocit autonomie a vlivu na vlastní prostředí pozitivně koreluje s duševním zdravím a odolností."
+    },
+    {
+      "text": "My jsme ochotní podle mě spolupracovat, ať už různými způsoby, jen musíme vědět, že to má smysl.",
+      "type": "citation",
+      "speaker": "Markéta",
+      "affiliation": "Young Sofa",
+      "timestamp": "1/48:09",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3362_highlight_01.jpg",
+      "context": "Nelze nezávisle ověřit. Jde o subjektivní vyjádření ochoty ke spolupráci podmíněné vnímanou efektivitou procesu, což je postoj, který nelze faktograficky potvrdit ani vyvrátit."
+    },
+    {
+      "text": "Čím lepší mají žáci vztah k učiteli, tím lepší mají výsledky.",
+      "type": "citation",
+      "speaker": "Daniel Pražák",
+      "affiliation": "učitel",
+      "timestamp": "1/92:33",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3362_highlight_02.jpg",
+      "context": "Tento vztah je podložen pedagogickým výzkumem, např. metaanalýzami Johna Hattieho (Visible Learning), které ukazují, že kvalita vztahu učitel-žák má jeden z nejvyšších vlivů na studijní výsledky žáků. Pozitivní klima ve třídě je klíčovým faktorem pro efektivní učení."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Diskuse o „participaci na oko“. Markéta a Sofia (Young Sofa) uvedly příklad učitelky, která posílá dotazníky jen proto, že to chce vedení, a nehodlá na nich nic měnit. Je to politicky citlivé, protože to odhaluje selhání pedagogů a vedení škol v naplňování deklarovaných demokratických principů.",
+      "speaker": "Markéta a Sofia",
+      "affiliation": "Young Sofa",
+      "timestamp": "1/46:12",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3362_controversy_00.jpg",
+      "context": "Jde o popis fenoménu tzv. 'tokenismu' v participaci. Ačkoliv neexistují celostátní statistiky o 'participaci na oko', zprávy České školní inspekce (ČŠI) opakovaně zmiňují rozdíly mezi formálním naplňováním demokratických principů a jejich skutečnou implementací v kultuře škol."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
