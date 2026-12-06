@@ -1,0 +1,161 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-06T03:00:38",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3363",
+    "name": "Komplexní revize krizové, obranné a související legislativy",
+    "classification": "Seminář",
+    "start_date": "2026-11-30T09:01",
+    "end_date": "2026-11-30T12:27",
+    "sources": [
+      "final/event_3363_2026-11-30_komplexni-revize-krizove-obranne-a-souvisejici-leg.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5856",
+        "playback_start": "2026-11-30T09:01:54"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Seminář „Komplexní revize krizové, obranné a související legislativy“ navázal na předchozí zářijové setkání a jeho hlavním cílem bylo definovat konkrétní legislativní kroky pro adaptaci České republiky na změněné bezpečnostní prostředí. Jednání se zaměřilo na překonání rezortismu, zefektivnění krizového řízení a zkrácení reakční doby státu, která se vlivem aktuálních hrozeb zkrátila z let na dny či týdny.\n\nCílem je vytvořit právní rámec, který umožní aktivovat nezbytná opatření (včetně zapojení soukromého sektoru a průmyslu) ještě před vyhlášením ústavních krizových stavů. Seminář byl rozdělen do dvou panelů: první se věnoval úpravám krizové legislativy a vnitřní bezpečnosti, druhý se zaměřil na roli průmyslu, energetiky a státních hmotných rezerv v systému obrany státu.",
+    "main_points": [
+      "**Ministr obrany (Ministerstvo obrany)** — Zdůraznil historicky nejvyšší výdaje na obranu (191 mld. Kč) a nutnost jejich efektivního využití. Prioritou je koncepce „celkových sil“ a překonání rezortismu. `[1/02:00]`",
+      "**Filip Říha (Ministerstvo vnitra)** — Volá po pojmovém zpřesnění a jasném rozdělení kompetencí. Identifikoval potřebu „stavu obnovy“ po skončení nouzového stavu a zdůraznil význam nového zákona o ochraně kritické infrastruktury proti dronům. `[1/16:05]`",
+      "**Marek Vlasák (Ministerstvo obrany)** — Prosazuje principy legality, subsidiarity a proporcionality. Navrhuje využít zahraniční zkušenosti a zavést „spící zákony“ či mimořádná opatření, která by umožnila státu reagovat dříve než při vyhlášení nouzového stavu. `[1/20:02]`",
+      "**Generál Miroslav Lafek (Generální štáb AČR)** — Upozornil na nutnost vybudovat nový koncept přípravy vojáků v záloze napříč armádou. Zdůraznil, že stát musí mít nástroje pro využití zdrojů v době míru. `[1/22:02]`",
+      "**Radim Samek (Ministerstvo obrany)** — Zaměřil se na vojenskou mobilitu a nutnost průběžné přípravy občanů k obraně státu. `[1/24:06]`",
+      "**Jan Jireš (Hospodářská komora)** — Požaduje předvídatelný vztah mezi státem a obranným průmyslem. Navrhuje rezervaci výrobních kapacit a zapojení firem do krizového plánování. `[1/122:03]`",
+      "**Pavel Švagr (Správa státních hmotných rezerv)** — Upozornil na potřebu modernizace rezerv na základě zkušeností z Ukrajiny. Podpořil princip rezervace výroby a služeb. `[1/134:01]`",
+      "**Jiří Hinek (AOBP)** — Kritizoval evropskou legislativu jako ohrožení obranyschopnosti. Zdůraznil, že schopnost vyrábět nelze v krizi vybudovat ze dne na den. `[1/138:08]`"
+    ],
+    "outcome": "Vláda se zavázala předložit analýzu krizové legislativy do července 2027 a konkrétní legislativní návrhy do konce roku 2027. Panuje konsenzus, že stávající legislativa je zastaralá a vázaná na stavy, které přicházejí příliš pozdě. Bude vytvořena pracovní skupina, která bude zahrnovat i zástupce průmyslu a samospráv, aby se zajistila provázanost mezi státní správou, armádou a soukromým sektorem.",
+    "notes": "Přepis obsahuje četné automatické chyby (chybějící diakritika, opakující se fráze typu „představující významu“), které byly pro účely shrnutí ignorovány. Části záznamu mezi `[100:24]` a `[116:24]` byly v přepisu prázdné nebo obsahovaly pouze nesrozumitelné fragmenty, což naznačuje výpadek v audio záznamu."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Ministr obrany",
+        "person_id": null,
+        "affiliation": "Ministerstvo obrany"
+      },
+      {
+        "name": "Filip Říha",
+        "person_id": null,
+        "affiliation": "Ministerstvo vnitra"
+      },
+      {
+        "name": "Marek Vlasák",
+        "person_id": null,
+        "affiliation": "Ministerstvo obrany"
+      },
+      {
+        "name": "Miroslav Lafek",
+        "person_id": "psp:person:17",
+        "affiliation": "Generální štáb AČR"
+      },
+      {
+        "name": "Radim Samek",
+        "person_id": null,
+        "affiliation": "Ministerstvo obrany"
+      },
+      {
+        "name": "Jan Jireš",
+        "person_id": null,
+        "affiliation": "Hospodářská komora"
+      },
+      {
+        "name": "Pavel Švagr",
+        "person_id": "psp:person:6269",
+        "affiliation": "Správa státních hmotných rezerv"
+      },
+      {
+        "name": "Jiří Hinek",
+        "person_id": null,
+        "affiliation": "Asociace obranného a bezpečnostního průmyslu"
+      }
+    ],
+    "parties": [
+      "NATO",
+      "EU"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Ministerstvo obrany",
+      "Ministerstvo vnitra",
+      "Generální štáb AČR",
+      "Hospodářská komora",
+      "Správa státních hmotných rezerv",
+      "Asociace obranného a bezpečnostního průmyslu"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Co budeme mít připraveno v době míru, budeme mít v době války.",
+      "type": "paraphrase",
+      "speaker": "Jiří Hinek",
+      "affiliation": "AOBP",
+      "timestamp": "1/141:11",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3363_highlight_00.jpg",
+      "context": "Jde o obecný strategický princip (tzv. připravenost), který vychází z doktrín krizového řízení a bezpečnosti státu. Nelze faktograficky ověřit jako konkrétní údaj, jde o hodnotový postoj k nutnosti dlouhodobého investování do obrany."
+    },
+    {
+      "text": "Víte, jak dlouho trvá výstavba nové výrobny nitrocelulózy? 4 až 7 let. Víte, jak dlouho trval nouzový stav na Ukrajině? 5 a půl hodiny.",
+      "type": "citation",
+      "speaker": "Jiří Hinek",
+      "affiliation": "AOBP",
+      "timestamp": "1/141:16",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3363_highlight_01.jpg",
+      "context": "Doba výstavby chemických provozů (včetně nitrocelulózy) odpovídá náročnosti povolovacího procesu a technologické výstavby. Tvrzení o „5 a půl hodinách“ nouzového stavu na Ukrajině je fakticky zavádějící; Ukrajina vyhlásila válečný stav 24. února 2022, který trvá kontinuálně dodnes."
+    },
+    {
+      "text": "Varovací doba se zkrátila z let na týdny až dny.",
+      "type": "citation",
+      "speaker": "Neidentifikovaný řečník",
+      "affiliation": null,
+      "timestamp": "1/13:24",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3363_highlight_02.jpg",
+      "context": "Tento výrok reflektuje aktuální hodnocení bezpečnostních expertů a zpravodajských služeb (např. BIS či VZ) ohledně zkracování varovných lhůt před možným konfliktem. Jde o expertní odhad, nikoliv o exaktní statistický údaj."
+    },
+    {
+      "text": "V příštím roce půjde na obranu státu historicky nejvyšší suma financí, to je 191 miliard.",
+      "type": "citation",
+      "speaker": "Ministr obrany",
+      "affiliation": "Ministerstvo obrany",
+      "timestamp": "1/04:49",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3363_highlight_03.jpg",
+      "context": "Podle návrhu státního rozpočtu na rok 2025 skutečně výdaje na obranu dosahují cca 191 miliard Kč, což odpovídá zákonnému závazku 2 % HDP (zákon č. 214/2023 Sb.). Částka je historicky nejvyšší v nominálním vyjádření."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kdo:** Jiří Hinek (AOBP)\n**Co:** Označil „úředníky Bruselu“ za bezpečnostní riziko a kritizoval evropské ekologické směrnice jako likvidační pro obranný průmysl.\n**Proč:** Jde o politicky citlivý střet mezi environmentální regulací EU a potřebami zbrojního průmyslu v době války.\n**Čas:** 1/138:08",
+      "speaker": "Jiří Hinek",
+      "affiliation": "AOBP",
+      "timestamp": "1/138:08",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3363_controversy_00.jpg",
+      "context": "Tvrzení o „likvidačním“ vlivu směrnic EU (např. ESG kritéria v bankovnictví) na zbrojní průmysl je předmětem politické debaty. Evropská komise v reakci na válku na Ukrajině začala některé regulace pro obranný sektor zmírňovat, aby podpořila navýšení výrobních kapacit."
+    },
+    {
+      "statement": "**Kdo:** Tomáš Soukup (student)\n**Co:** Dotázal se na neúčast ČR na cvičení „Koalicia“ v Polsku a na snižování počtu generálských míst.\n**Proč:** Zpochybňuje akceschopnost a důvěryhodnost ČR v rámci NATO.\n**Čas:** 1/196:01",
+      "speaker": "Tomáš Soukup",
+      "affiliation": null,
+      "timestamp": "1/196:01",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3363_controversy_01.jpg",
+      "context": "Účast na cvičeních NATO je plánována na základě priorit AČR a aliančních závazků. Počet generálských míst je v ČR dlouhodobě diskutovaným tématem v rámci reformy struktury armády a její efektivity; nelze nezávisle ověřit bez přístupu k interním plánům MO ČR."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
