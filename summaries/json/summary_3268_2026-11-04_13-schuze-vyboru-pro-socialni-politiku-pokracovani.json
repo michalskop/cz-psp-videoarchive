@@ -1,0 +1,134 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-06T14:06:44",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3268",
+    "name": "13. schůze Výboru pro sociální politiku - pokračování",
+    "classification": "Jednání výborů",
+    "start_date": "2026-11-04T19:15",
+    "end_date": "2026-11-04T19:44",
+    "sources": [
+      "final/event_3268_2026-11-04_13-schuze-vyboru-pro-socialni-politiku-pokracovani.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5735",
+        "playback_start": "2026-11-04T19:10:03",
+        "from_sec": 317
+      },
+      {
+        "part": 2,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5735",
+        "playback_start": "2026-11-04T19:20:03"
+      },
+      {
+        "part": 3,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5735",
+        "playback_start": "2026-11-04T19:30:03"
+      },
+      {
+        "part": 4,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5735",
+        "playback_start": "2026-11-04T19:40:03"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 4,
+    "parts_total": 4,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání výboru bylo pokračováním přerušené schůze, jejímž hlavním cílem bylo projednání rozpočtové kapitoly 313 (Ministerstvo práce a sociálních věcí) pro rok 2027. Členové výboru diskutovali o financování sociálních služeb, investicích do kapacit, platech ve státní sféře a o systémovém nastavení rozpočtu. Součástí jednání bylo také schválení usnesení k rozpočtu, projednání účasti na evropských akcích a administrativní zajištění svolání příští schůze výboru.",
+    "main_points": [
+      "**Ministr Juchelka (MPSV)** — Obhajoval rozpočet kapitoly 313. Uvedl, že na A-čkovou a B-čkovou síť sociálních služeb je alokováno 30 miliard korun. Zdůraznil, že investice do sociálních služeb jsou primárně záležitostí krajů a obcí. K otázce platů uvedl, že vláda připravuje reformu tabulek (přibližování 1. a 2. tabulky) s alokací 33,6 miliardy korun, která má řešit nízké příjmy u profesí, jako jsou kuchaři či asistenti pedagoga. `[1/06:02]`",
+      "**Poslanec Šerek (opozice)** — Kritizoval stagnaci rozpočtu na sociální služby v letech 2025–2026. Upozornil na nutnost oddělovat investiční a provozní prostředky. Vyjádřil obavu, že pokud nebudou prostředky na provoz dostatečné, dojde k odlivu pracovníků z oboru. `[1/06:02]`",
+      "**Poslanec Bauer (zpravodaj)** — Poukázal na dlouhodobou stabilitu podílu kapitoly 313 na celkovém rozpočtu (cca 40 %) a vysoký podíl mandatorních výdajů (94 %). Konstatoval, že rozpočet je politickým zadáním a bude zajímavé jej porovnat se závěrečným účtem. `[2/08:02]`",
+      "**Poslankyně Ančincová** — Dotazovala se na aktuální informace ohledně vývoje platových tarifů ve státní sféře a jejich dopadů na financování. `[3/04:23]`",
+      "**Poslankyně Olšáková** — Interpelovala ministra ohledně toho, zda se 33 miliard na úpravu tabulek bude týkat i pracovníků v sociálních službách, kteří nejsou přímo zaměstnanci státu, ale jsou placeni z dotací. `[3/06:01]`"
+    ],
+    "outcome": "Výbor přijal usnesení, kterým doporučil Poslanecké sněmovně schválit rozpočtovou kapitolu 313 a zmocnil zpravodaje k vystoupení na plénu. Hlasování dopadlo následovně: 7 pro, 0 proti, 5 se zdrželo. Dále bylo přijato zmocňovací usnesení pro předsedkyni výboru, aby mohla operativně svolat 14. schůzi výboru v závislosti na vývoji legislativního procesu v Poslanecké sněmovně.",
+    "notes": "Přepis obsahuje četné technické chyby, opakující se fráze („Představující se na výboru...“) a výpadky v diakritice. Části textu byly kvůli špatné kvalitě záznamu nesrozumitelné, nicméně klíčové argumenty byly z kontextu rekonstruovatelné."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Juchelka",
+        "person_id": "psp:person:1888",
+        "affiliation": "MPSV"
+      },
+      {
+        "name": "Šerek",
+        "person_id": null,
+        "affiliation": "opozice"
+      },
+      {
+        "name": "Bauer",
+        "person_id": "psp:person:586",
+        "affiliation": "zpravodaj"
+      },
+      {
+        "name": "Ančincová",
+        "person_id": "psp:person:6986",
+        "affiliation": null
+      },
+      {
+        "name": "Olšáková",
+        "person_id": "psp:person:6766",
+        "affiliation": null
+      }
+    ],
+    "parties": [],
+    "institutions": [
+      "Ministerstvo práce a sociálních věcí",
+      "Poslanecká sněmovna",
+      "Výbor pro sociální politiku"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "V roce 2021 byly příjmy 538 miliard, výdaje 709 miliard, dnes je to skoro bilion.",
+      "type": "paraphrase",
+      "speaker": "Bauer",
+      "affiliation": null,
+      "timestamp": "2/10:27",
+      "context": "Podle údajů MF ČR činily v roce 2021 příjmy státního rozpočtu 1 486 mld. Kč a výdaje 1 906 mld. Kč. Tvrzení o příjmech 538 mld. a výdajích 709 mld. neodpovídá celkovým číslům státního rozpočtu ČR a je fakticky nesprávné."
+    },
+    {
+      "text": "Na rok 27 bylo zhruba spočteno, že 57 % všech státních zaměstnanců by bylo pod svým platovým tarifem.",
+      "type": "citation",
+      "speaker": "Juchelka",
+      "affiliation": "MPSV",
+      "timestamp": "3/06:40",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3268_highlight_01.jpg",
+      "context": "Nelze nezávisle ověřit. Konkrétní výpočty o podílu zaměstnanců pod tarifem v roce 2027 nejsou veřejně dostupné jako oficiální vládní dokument, závisí na budoucím vývoji platových tabulek a valorizací."
+    },
+    {
+      "text": "My jsme přejali ten rozpočet po minulé vládě s 31 miliardami schodku a navýšili jsme ho o 17.",
+      "type": "citation",
+      "speaker": "Juchelka",
+      "affiliation": "MPSV",
+      "timestamp": "2/01:49",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3268_highlight_02.jpg",
+      "context": "Návrh rozpočtu na rok 2022 připravila vláda Andreje Babiše se schodkem 376,6 mld. Kč (nikoliv 31 mld.). Současná vláda následně v roce 2022 rozpočet novelizovala, přičemž schodek navýšila na 375 mld. Kč, později na 375 mld. Kč."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Ministr Juchelka označil argumentaci opozice (konkrétně pana exministra) za neférovou a kritizoval, že opozice v minulosti sama rozpočty nenavyšovala, ale nyní kritizuje současný návrh.",
+      "speaker": "Juchelka",
+      "affiliation": "MPSV",
+      "timestamp": "2/00:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3268_controversy_00.jpg",
+      "context": "Jde o politické hodnocení subjektivního postoje opozice. Historická data o rozpočtových procesech potvrzují, že každá vláda v minulosti opakovaně navyšovala výdaje v průběhu roku prostřednictvím rozpočtových opatření či novel zákona o státním rozpočtu."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
