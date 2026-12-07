@@ -1,0 +1,131 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-07T21:05:16",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3382",
+    "name": "Zdravá populace - hledání politické shody na směřování změn",
+    "classification": "Konference",
+    "start_date": "2026-12-07T09:39",
+    "end_date": "2026-12-07T15:09",
+    "sources": [
+      "final/event_3382_2026-12-07_zdrava-populace-hledani-politicke-shody-na-smerova.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5880",
+        "playback_start": "2026-12-07T09:39:09",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Konference se zaměřila na představení a diskuzi o klíčových legislativních a exekutivních změnách v českém zdravotnictví. Cílem bylo najít politickou shodu na nezbytných reformách, které mají připravit systém na demografické výzvy a zajistit jeho dlouhodobou udržitelnost.\n\nJednání bylo rozděleno do tří bloků: představení plánů Ministerstva zdravotnictví (MZ), vyjádření klíčových stakeholderů a panelová diskuze. Hlavními tématy byly legislativní změny, restrukturalizace lůžkové péče a posílení role prevence.",
+    "main_points": [
+      "**Jiří Mašek (Zdravotní výbor PS PČR)** — Zdůraznil potřebu odpolitizovat zdravotnictví a hledat shodu napříč politickým spektrem. `[1/02:01]`",
+      "**Adam Vojtěch (Ministr zdravotnictví)** — Představil legislativní priority: zákon o kompetencích nelékařů, zákon o veřejném zdravotním pojištění, zákon o ochraně veřejného zdraví a zákon o elektronizaci zdravotnictví. `[1/06:06]`",
+      "**Ladislav Švec (náměstek MZ)** — Varoval, že při zachování současné produktivity bude v polovině příští dekády chybět objem péče pro 1 milion pojištěnců. `[1/33:01]`",
+      "**Matyáš Fošum (MZ)** — Představil reformu hygienické služby a vznik Národního institutu veřejného zdraví. `[1/56:01]`",
+      "**Tomáš Hauer (MZ)** — Obhajoval centralizaci onkochirurgické péče jako cestu ke zkrácení čekacích dob. `[1/88:01]`",
+      "**Tomáš Kolář (Svaz průmyslu a dopravy)** — Zdůraznil, že zdraví zaměstnanců je strategickou komoditou pro ekonomiku. `[1/128:24]`",
+      "**Robert Hejzák (Asociace pacientů)** — Požaduje jasné vymezení nároku pacienta a zapojení pacientů do rozhodovacích procesů. `[1/148:00]`",
+      "**Dalibor Veselý (ČLK)** — Varoval před „overtreatmentem“ a zdůraznil, že při reformách nesmí dojít ke snižování nároků na erudici personálu. `[1/174:00]`"
+    ],
+    "outcome": "Jednání potvrdilo konsenzus mezi zástupci ministerstva, odborných společností a zaměstnavatelů o nutnosti systémové reformy. Dominujícím postojem je, že současný stav je neudržitelný a je třeba přejít od financování objemu péče k financování kvality a výsledků (value-based healthcare).",
+    "notes": "Přepis obsahuje četné technické artefakty, které byly pro účely shrnutí ignorovány. Část záznamu mezi 106:08 a 128:24 je silně poškozena automatickým přepisem."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Jiří Mašek",
+        "person_id": "psp:person:6534",
+        "affiliation": "Zdravotní výbor PS PČR"
+      },
+      {
+        "name": "Adam Vojtěch",
+        "person_id": "psp:person:5768",
+        "affiliation": "Ministerstvo zdravotnictví"
+      },
+      {
+        "name": "Ladislav Švec",
+        "person_id": "psp:person:7089",
+        "affiliation": "Ministerstvo zdravotnictví"
+      },
+      {
+        "name": "Matyáš Fošum",
+        "person_id": null,
+        "affiliation": "Ministerstvo zdravotnictví"
+      },
+      {
+        "name": "Tomáš Hauer",
+        "person_id": null,
+        "affiliation": "Ministerstvo zdravotnictví"
+      },
+      {
+        "name": "Tomáš Kolář",
+        "person_id": null,
+        "affiliation": "Svaz průmyslu a dopravy ČR"
+      },
+      {
+        "name": "Robert Hejzák",
+        "person_id": null,
+        "affiliation": "Asociace pacientů"
+      },
+      {
+        "name": "Dalibor Veselý",
+        "person_id": null,
+        "affiliation": "Česká lékařská komora"
+      }
+    ],
+    "parties": [
+      "ANO"
+    ],
+    "institutions": [
+      "Ministerstvo zdravotnictví",
+      "Poslanecká sněmovna",
+      "Česká lékařská komora"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "V té druhé polovině příští dekády bude chybět objem péče odpovídající průměrné péči poskytované jednomu milionu pojištěnců.",
+      "type": "paraphrase",
+      "speaker": "Ladislav Švec",
+      "affiliation": "Ministerstvo zdravotnictví",
+      "timestamp": "1/35:16",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3382_highlight_00.jpg",
+      "context": "Tvrzení vychází z predikcí demografického vývoje a stárnutí populace, které pravidelně zpracovává Ústav zdravotnických informací a statistiky (ÚZIS). Jde o odborný odhad budoucí zátěže systému veřejného zdravotního pojištění, nikoliv o právně závazný fakt."
+    },
+    {
+      "text": "Zdraví není náklad, nákladem je jeho ztráta.",
+      "type": "citation",
+      "speaker": "Tomáš Kolář",
+      "affiliation": "Svaz průmyslu a dopravy ČR",
+      "timestamp": "1/148:25",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3382_highlight_01.jpg",
+      "context": "Jde o hodnotové a rétorické tvrzení, nikoliv o faktografický údaj. Z ekonomického hlediska je tento výrok v souladu s koncepty preventivní medicíny, která argumentuje, že investice do prevence snižují budoucí náklady na léčbu chronických onemocnění."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kdo:** Radana Dymáčková (lékařka, onkologický ústav)\n**Co:** Kritika zrušení vyhlášky o školním stravování bez přítomnosti odborné veřejnosti.\n**Proč:** Jde o politicky citlivé téma prevence obezity a zdravého životního stylu dětí, kde se střetává odborný pohled na zdraví s praktickými problémy školních jídelen a politickým tlakem na „volnost“.\n**Čas:** 1/262:07",
+      "speaker": "Radana Dymáčková",
+      "affiliation": null,
+      "timestamp": "1/259:29",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3382_controversy_00.jpg",
+      "context": "Vyhláška č. 107/2005 Sb., o školním stravování, byla v minulosti předmětem diskusí o revizi nutričních norem. Kritika absence odborné diskuse při změnách regulací je subjektivním hodnocením procesu tvorby legislativy, které nelze objektivně potvrdit ani vyvrátit bez analýzy zápisů z meziresortních připomínkových řízení."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
