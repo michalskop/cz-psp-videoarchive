@@ -1,0 +1,159 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-08T14:01:09",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3385",
+    "name": "CHARTA 77 VČERA A DNES: PŮL STOLETÍ OD VZNIKU NEJDŮLEŽITĚJŠÍ OBČANSKÉ INICIATIVY",
+    "classification": "Seminář",
+    "start_date": "2026-12-07T09:00",
+    "end_date": "2026-12-07T15:32",
+    "sources": [
+      "final/event_3385_2026-12-07_charta-77-vcera-a-dnes-pul-stoleti-od-vzniku-nejdu.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5883",
+        "playback_start": "2026-12-07T09:00:02",
+        "from_sec": 3
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Seminář „Charta 77 včera a dnes“ se konal u příležitosti blížícího se 50. výročí vzniku této občanské iniciativy. Cílem akce bylo připomenout historický význam Charty 77, její roli v boji za lidská práva v komunistickém Československu, její vnitřní pluralitu a následný vývoj po listopadu 1989. Seminář se zaměřil na reflexi odkazu Charty, jejího vlivu na polistopadovou společnost a její aktuálnost jako inspirace pro současnou občanskou společnost v kontextu nových globálních i lokálních výzev.",
+    "main_points": [
+      "**Jiří Suk (historik)** — Analyzoval vývoj Charty 77 od jejího založení na principu konsenzu až po její rozpad v roce 1992. `[1/06:03]`",
+      "**Petr Blažek (ÚSTR)** — Zaměřil se na zahraniční ohlasy Charty 77 a roli západních diplomatů. `[1/24:16]`",
+      "**Tomáš Vilímek (historik)** — Představil typologii postojů běžných občanů k Chartě 77. `[1/58:19]`",
+      "**Jan Kalous (ÚDV)** — Popsal represivní reakci režimu, zejména akci „Asanace“. `[1/90:00]`",
+      "**Radek Schovánek (badatel)** — Odkryl detaily o propojení disentu s exilem a amatérismus tajné policie. `[1/110:03]`",
+      "**Anna Šabatová (bývalá mluvčí)** — Reflektovala princip konsenzu jako základní tmel Charty. `[1/202:02]`",
+      "**Jan Litomyský (bývalý mluvčí)** — Připomněl, že Charta nebyla jen politickým protestem, ale i nástrojem kultivace veřejné debaty. `[1/220:02]`",
+      "**Alexandr Vondra (bývalý mluvčí)** — Popsal přerod Charty v roce 1989 a roli „paralelní polis“. `[1/228:00]`",
+      "**Miroslav Tyl (bývalý mluvčí)** — Zamyslel se nad morálním rozměrem Charty a nutností spojit povinnost odpouštět s povinností pamatovat. `[1/250:13]`",
+      "**Alice Koubová (filozofka)** — Analyzovala Charta jako inspiraci pro dnešek, varovala před „sebeagresí“ společnosti. `[1/332:25]`"
+    ],
+    "outcome": "Jednání nemělo formální legislativní výstup. Konsenzem účastníků bylo, že odkaz Charty 77 není uzavřenou kapitolou, ale živou inspirací. Dominoval postoj, že současná občanská společnost musí být aktivní, bdělá vůči autoritářským tendencím a schopná dialogu napříč generacemi.",
+    "notes": "Přepis obsahuje četné chyby v diakritice, useknutá slova a opakující se nesmyslné fráze (např. „Představující se na www.hradeckralove.org“), které byly pro účely shrnutí ignorovány. Část záznamu v závěru obsahuje technické artefakty a nesouvislý text."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Jiří Suk",
+        "person_id": "psp:person:3907",
+        "affiliation": "historik"
+      },
+      {
+        "name": "Petr Blažek",
+        "person_id": "psp:person:6983",
+        "affiliation": "ÚSTR"
+      },
+      {
+        "name": "Tomáš Vilímek",
+        "person_id": null,
+        "affiliation": "historik"
+      },
+      {
+        "name": "Jan Kalous",
+        "person_id": "psp:person:6810",
+        "affiliation": "ÚDV"
+      },
+      {
+        "name": "Radek Schovánek",
+        "person_id": null,
+        "affiliation": "badatel"
+      },
+      {
+        "name": "Anna Šabatová",
+        "person_id": "psp:person:5207",
+        "affiliation": "bývalá mluvčí Charty 77"
+      },
+      {
+        "name": "Jan Litomyský",
+        "person_id": "psp:person:90",
+        "affiliation": "bývalý mluvčí Charty 77"
+      },
+      {
+        "name": "Alexandr Vondra",
+        "person_id": "psp:person:5524",
+        "affiliation": "bývalý mluvčí Charty 77"
+      },
+      {
+        "name": "Miroslav Tyl",
+        "person_id": "psp:person:279",
+        "affiliation": "bývalý mluvčí Charty 77"
+      },
+      {
+        "name": "Alice Koubová",
+        "person_id": null,
+        "affiliation": "filozofka"
+      },
+      {
+        "name": "Jarda Spurný",
+        "person_id": null,
+        "affiliation": "novinář"
+      }
+    ],
+    "parties": [
+      "Občanské fórum",
+      "KSČ"
+    ],
+    "institutions": [
+      "Charta 77",
+      "ÚSTR",
+      "ÚDV",
+      "Státní bezpečnost"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Charta 77 byla zárodkem občanské společnosti, která dnes funguje a která je v této zemi poměrně silná.",
+      "type": "paraphrase",
+      "speaker": "Jarda Spurný",
+      "affiliation": "novinář",
+      "timestamp": "1/328:07",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3385_highlight_00.jpg",
+      "context": "Role Charty 77 jako jednoho z klíčových hybatelů disentu a následného vzniku občanské společnosti v ČR je historicky uznávaným faktem. Síla občanské společnosti je subjektivní hodnocení, nicméně indexy jako např. 'Civil Society Organization Sustainability Index' (USAID) dlouhodobě řadí ČR mezi země s rozvinutým neziskovým sektorem."
+    },
+    {
+      "text": "Demokracie pro ty, kteří to s ní myslí vážně, je strašně těžká, pro ty, kteří ji chtějí jen použít jako nástroj ke svým cílům, je vlastně strašně jednoduchá.",
+      "type": "paraphrase",
+      "speaker": "Bára Štěpánová",
+      "affiliation": "občanská aktivistka",
+      "timestamp": "1/313:49",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3385_highlight_01.jpg",
+      "context": "Nelze nezávisle ověřit. Jde o hodnotový a politicko-filozofický výrok o povaze demokracie, který není založen na měřitelných datech, ale na interpretaci politického chování."
+    },
+    {
+      "text": "Vystoupením Charty si zákony přivlastnili sami utlačovaní a ukázalo se, že jsou na jejich straně.",
+      "type": "paraphrase",
+      "speaker": "Vojtěch Sedláček",
+      "affiliation": "filantrop",
+      "timestamp": "1/356:58",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3385_highlight_02.jpg",
+      "context": "Charta 77 ve svém prvním prohlášení z ledna 1977 argumentovala tím, že československé zákony (včetně Ústavy a mezinárodních paktů o lidských právech) nejsou dodržovány samotným státem. Tvrzení, že se 'zákony přivlastnili utlačovaní', je interpretací strategie disentu, který se snažil konfrontovat režim jeho vlastní legislativou."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Debata o tom, zda byla Charta připravena na převzetí moci a zda se tato příprava „zanedbala“. Politicky citlivé téma narážející na mýtus o „připraveném převratu“ vs. spontánní revoluci.",
+      "speaker": "Jarda Spurný, Saša Vondra, Anna Šabatová",
+      "affiliation": null,
+      "timestamp": "1/282:05",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3385_controversy_00.jpg",
+      "context": "Historická debata o charakteru roku 1989 (spontánní revoluce vs. řízený proces) je předmětem dlouhodobého odborného sporu. Archivní materiály a historické studie (např. Ústav pro studium totalitních režimů) potvrzují, že Charta 77 nebyla politickou stranou s ambicí převzít moc, ale hnutím za dodržování lidských práv, což vyvrací tezi o 'připraveném převratu' jako o plánované politické akci Charty."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
