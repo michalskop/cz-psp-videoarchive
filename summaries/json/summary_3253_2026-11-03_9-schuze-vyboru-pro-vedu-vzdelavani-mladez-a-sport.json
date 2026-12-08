@@ -1,0 +1,219 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-08T14:12:18",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3253",
+    "name": "9. schůze Výboru pro vědu, vzdělávání, mládež a sport",
+    "classification": "Jednání výborů",
+    "start_date": "2026-11-03T09:01",
+    "end_date": "2026-11-03T11:43",
+    "sources": [
+      "final/event_3253_2026-11-03_9-schuze-vyboru-pro-vedu-vzdelavani-mladez-a-sport.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T09:00:02",
+        "from_sec": 63
+      },
+      {
+        "part": 2,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T09:10:02"
+      },
+      {
+        "part": 3,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T09:20:02"
+      },
+      {
+        "part": 4,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T09:30:02"
+      },
+      {
+        "part": 5,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T09:40:02"
+      },
+      {
+        "part": 6,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T09:50:02"
+      },
+      {
+        "part": 7,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T10:00:02"
+      },
+      {
+        "part": 8,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T10:10:02"
+      },
+      {
+        "part": 9,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T10:20:02"
+      },
+      {
+        "part": 10,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T10:30:02"
+      },
+      {
+        "part": 11,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T10:40:02"
+      },
+      {
+        "part": 12,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T10:50:02"
+      },
+      {
+        "part": 13,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T11:00:02"
+      },
+      {
+        "part": 14,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T11:10:02"
+      },
+      {
+        "part": 15,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T11:20:02"
+      },
+      {
+        "part": 16,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T11:30:02"
+      },
+      {
+        "part": 17,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5719",
+        "playback_start": "2026-11-03T11:40:02"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 17,
+    "parts_total": 17,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Hlavním účelem jednání bylo projednání návrhů rozpočtových kapitol na rok 2027 pro resorty spadající do působnosti výboru, konkrétně Ministerstvo školství, mládeže a tělovýchovy (MŠMT), Akademii věd ČR, Grantovou agenturu ČR, Technologickou agenturu ČR a Národní sportovní agenturu.\n\nJednání se zaměřilo na analýzu výdajů, investičních priorit a dopadů demografického vývoje na vzdělávací systém. Členové výboru diskutovali o naplňování vládních priorit, financování vysokých škol, podpoře vědy a výzkumu a o problematice financování sportu.",
+    "main_points": [
+      "**Robert Plaga (MŠMT)** — Představil rozpočet kapitoly 333 (292,1 mld. Kč). Zdůraznil pokrytí mandatorních výdajů a demografický nárůst. `[1/04:22]`",
+      "**Jan Berky (poslanec)** — Kritizoval nedostatečné navýšení rozpočtu mimo mandatorní výdaje. `[2/02:54]`",
+      "**Petr Fiala (poslanec)** — Vyjádřil znepokojení nad poklesem prostředků pro vysoké školy. `[3/04:02]`",
+      "**Radomír Pánek (AV ČR)** — Varoval před reálným poklesem rozpočtu Akademie věd. `[9/00:00]`",
+      "**Milan Jirsa (GA ČR)** — Ocenil navýšení rozpočtu pro projekty Junior Star. `[11/00:00]`",
+      "**Petr Sklenička (TA ČR)** — Upozornil na výpadek evropských prostředků. `[12/00:00]`",
+      "**Karel Kovář (NSA)** — Představil rozpočet zaměřený na regionální infrastrukturu. `[13/06:14]`"
+    ],
+    "outcome": "Výbor přijal usnesení k rozpočtovým kapitolám MŠMT, Grantové agentury, Technologické agentury a Národní sportovní agentury. U Akademie věd ČR výbor nezaujal k rozpočtu formální stanovisko. Výbor dále schválil udělení záštity nad konferencí Building Smart International Summit Prague 2027 a uspořádání semináře o celoživotním učení. Jednomyslně bylo přijato usnesení vyjadřující nesouhlas s účastí ruské hokejové reprezentace na MS 2027.",
+    "notes": "Přepis obsahuje četné chyby v diakritice, useknutá slova a opakující se automatické fráze, které byly pro účely shrnutí ignorovány."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Robert Plaga",
+        "person_id": "psp:person:6549",
+        "affiliation": "MŠMT"
+      },
+      {
+        "name": "Jan Berky",
+        "person_id": "psp:person:6722",
+        "affiliation": "Poslanecká sněmovna"
+      },
+      {
+        "name": "Petr Fiala",
+        "person_id": "psp:person:5536",
+        "affiliation": "Poslanecká sněmovna"
+      },
+      {
+        "name": "Radomír Pánek",
+        "person_id": null,
+        "affiliation": "Akademie věd ČR"
+      },
+      {
+        "name": "Milan Jirsa",
+        "person_id": null,
+        "affiliation": "Grantová agentura ČR"
+      },
+      {
+        "name": "Petr Sklenička",
+        "person_id": null,
+        "affiliation": "Technologická agentura ČR"
+      },
+      {
+        "name": "Karel Kovář",
+        "person_id": "psp:person:5471",
+        "affiliation": "Národní sportovní agentura"
+      }
+    ],
+    "parties": [
+      "ANO",
+      "ODS",
+      "Piráti",
+      "SPD"
+    ],
+    "institutions": [
+      "MŠMT",
+      "AV ČR",
+      "GA ČR",
+      "TA ČR",
+      "NSA"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Celkové výdaje kapitoly 333 jsou ve výši 292,1 miliardy korun, což je oproti roku 2026 nárůst o 8,1 miliardy.",
+      "type": "paraphrase",
+      "speaker": "Robert Plaga",
+      "affiliation": "MŠMT",
+      "timestamp": "1/05:20",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3253_highlight_00.jpg",
+      "context": "Údaj lze ověřit v návrhu zákona o státním rozpočtu ČR na rok 2025 (kapitola 333 – Ministerstvo školství, mládeže a tělovýchovy). Porovnání s rokem 2026 je v kontextu rozpočtového výhledu možné, nicméně přesnost částky závisí na aktuální verzi rozpočtové dokumentace předložené MF ČR."
+    },
+    {
+      "text": "V reálných cenách se nyní nacházíme hluboce pod rozpočtem roku 2010.",
+      "type": "citation",
+      "speaker": "Radomír Pánek",
+      "affiliation": "Akademie věd ČR",
+      "timestamp": "9/06:35",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3253_highlight_01.jpg",
+      "context": "Tvrzení vyžaduje očištění nominálních výdajů o inflaci (index spotřebitelských cen) za období 2010–2024. Nelze nezávisle ověřit bez specifikace konkrétní metodiky výpočtu reálných cen a zahrnutí všech mimorozpočtových zdrojů (např. fondy EU), které se na financování vědy v čase měnily."
+    },
+    {
+      "text": "Výbor vyjadřuje zásadní nesouhlas s účastí ruské hokejové reprezentace na mistrovství světa v ledním hokeji v roce 2027.",
+      "type": "citation",
+      "speaker": "Matěj Ondřej Havel",
+      "affiliation": "Poslanecká sněmovna",
+      "timestamp": "17/02:07",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3253_highlight_02.jpg",
+      "context": "Jedná se o politické vyjádření postoje výboru, nikoliv o právně závazný dokument pro Mezinárodní hokejovou federaci (IIHF), která o účasti týmů na MS rozhoduje. Aktuální účast ruských reprezentantů v soutěžích IIHF je pozastavena z důvodu ruské invaze na Ukrajinu."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Návrh usnesení k zákazu účasti ruské hokejové reprezentace na MS 2027. Předložil poslanec Havel. Politicky citlivé téma v kontextu mezinárodní izolace Ruska.",
+      "speaker": "Matěj Ondřej Havel",
+      "affiliation": "Poslanecká sněmovna",
+      "timestamp": "17/00:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3253_controversy_00.jpg",
+      "context": "Usnesení Poslanecké sněmovny jsou politickými deklaracemi, které nemají přímou právní sílu vůči mezinárodním sportovním asociacím. Jde o projev zahraničněpolitické orientace ČR v souladu s politikou izolace Ruska v mezinárodních strukturách."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
