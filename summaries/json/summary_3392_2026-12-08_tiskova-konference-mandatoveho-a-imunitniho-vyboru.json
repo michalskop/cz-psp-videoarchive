@@ -1,0 +1,106 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-08T19:07:11",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3392",
+    "name": "Tisková konference mandátového a imunitního výboru",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-08T12:49",
+    "end_date": "2026-12-08T13:09",
+    "sources": [
+      "final/event_3392_2026-12-08_tiskova-konference-mandatoveho-a-imunitniho-vyboru.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5897",
+        "playback_start": "2026-12-08T12:49:48",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Jednání Mandátového a imunitního výboru (MIV) se zaměřilo na dvě disciplinární kauzy poslanců. Cílem tiskové konference bylo informovat veřejnost o procesním stavu těchto řízení, přičemž výbor zdůraznil, že konkrétní detaily výslechů podléhají neveřejnému režimu.\n\nPrvním bodem bylo disciplinární řízení s poslancem Ševčíkem kvůli jeho výrokům vůči poslankyni Šebelové. Druhým bodem byl návrh na zahájení disciplinárního řízení vůči poslankyni Janě Černochové v souvislosti s jejími výroky na adresu ochranné služby a přirovnáním postupu k „gestapu“.",
+    "main_points": [
+      "**Helena Válková (ANO)** — Potvrdila přerušení řízení s poslancem Ševčíkem do 26. ledna, aby mohla být vyslechnuta i navrhovatelka (poslankyně Šebelová). Zpravodajem kauzy byl určen Karel Haas. U kauzy Jany Černochové výbor konstatoval, že výroky byly „krajně nevhodné a dehonestující“, ale podmínky pro zahájení disciplinárního řízení nebyly naplněny. `[1/00:01]`",
+      "**Michal Zuna (TOP 09)** — Upřesnil, že v kauze Ševčík nebylo o ukončení řízení hlasováno. U kauzy Černochové vysvětlil, že výrok „styďte se“ směrovaný na ochrannou službu nesplňuje zákonné podmínky § 13 odst. 2 jednacího řádu, neboť ochranná služba není zákonem zmocněna k účasti na jednání sněmovny. `[1/04:03]`",
+      "**Kauza Ševčík:** Poslanec Ševčík trvá na tom, že jeho výrok nebyl mířen na poslankyni Šebelovou. Výbor ocenil jeho věcný a konstruktivní přístup při výslechu.",
+      "**Kauza Černochová:** Hlasování o zahájení řízení proběhlo tajně a návrh nebyl přijat. Zuna vnímal výrok „nechovejme se jako gestapo“ jako apelační (k zklidnění debaty), nikoliv jako urážku."
+    ],
+    "outcome": "V kauze poslance Ševčíka bylo jednání přerušeno do 26. ledna 2027. V kauze poslankyně Černochové bylo rozhodnuto, že se disciplinární řízení nezahajuje, přestože výbor výroky označil za krajně nevhodné. Výbor zdůraznil, že v případě uložení disciplinárního opatření (např. srážka z platu) má poslanec právo odvolat se k plénu sněmovny.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Helena Válková",
+        "person_id": "psp:person:6168",
+        "affiliation": "ANO"
+      },
+      {
+        "name": "Michal Zuna",
+        "person_id": "psp:person:6796",
+        "affiliation": "TOP 09"
+      }
+    ],
+    "parties": [
+      "ANO",
+      "TOP 09"
+    ],
+    "institutions": [
+      "Mandátový a imunitní výbor",
+      "Poslanecká sněmovna"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Mandátový imunitní výbor se usnesl, že projev poslankyně Jany Černochové dne 23. října 2026 byl krajně nevhodný a dehonestující, nicméně podmínky pro zavedení disciplinárního řízení nejsou naplněny.",
+      "type": "paraphrase",
+      "speaker": "Helena Válková",
+      "affiliation": "ANO",
+      "timestamp": "1/03:42",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3392_highlight_00.jpg",
+      "context": "Jednání Mandátového a imunitního výboru jsou neveřejná, pokud výbor nerozhodne jinak. Závěry výboru ohledně disciplinárních řízení se řídí zákonem č. 90/1995 Sb., o jednacím řádu Poslanecké sněmovny, a rozhodnutí o tom, zda jsou naplněny podmínky pro řízení, je v kompetenci členů výboru."
+    },
+    {
+      "text": "Pokud bych já osobně na plénu řekl slova, která by druhá strana vnímala jako dehonestující, neměl bych problém se omluvit a celý případ uzavřít.",
+      "type": "paraphrase",
+      "speaker": "Michal Zuna",
+      "affiliation": "TOP 09",
+      "timestamp": "1/14:55",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3392_highlight_01.jpg",
+      "context": "Toto je subjektivní vyjádření osobního postoje a morálního nastavení řečníka. Nelze nezávisle ověřit, zda by dotyčný v reálné situaci skutečně takto postupoval."
+    },
+    {
+      "text": "V momentě, kdy disciplinární řízení bude ukončeno a bylo by uloženo nějaké disciplinární opatření, tak to není ještě pravomocné, protože poslanec má možnost se odvolat k plénu.",
+      "type": "citation",
+      "speaker": "Helena Válková",
+      "affiliation": "ANO",
+      "timestamp": "1/18:49",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3392_highlight_02.jpg",
+      "context": "Tvrzení je v souladu s § 10 zákona č. 90/1995 Sb., o jednacím řádu Poslanecké sněmovny. Poslanec, kterému bylo uloženo disciplinární opatření, má právo podat proti rozhodnutí výboru námitky, o kterých následně rozhoduje plénum Poslanecké sněmovny."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Michal Zuna (TOP 09) uvedl, že pokud by výrok zněl „nechovejte se jako gestapo“, hlasoval by pro zahájení disciplinárního řízení, zatímco tvar „nechovejme se“ vnímá jako apelační. Je to kontroverzní, protože jde o subjektivní interpretaci gramatického tvaru slovesa, která přímo ovlivnila rozhodnutí o nezahájení disciplinárního řízení.",
+      "speaker": "Michal Zuna",
+      "affiliation": "TOP 09",
+      "timestamp": "1/08:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3392_controversy_00.jpg",
+      "context": "Rozlišení mezi „nechovejte se“ (přímé oslovení/obvinění) a „nechovejme se“ (zahrnutí mluvčího do výzvy) je běžným předmětem lingvistické interpretace v politické rétorice. Rozhodování o disciplinárním řízení je politickým aktem členů výboru, kteří při posuzování výroku zohledňují i jeho kontext a záměr."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}
