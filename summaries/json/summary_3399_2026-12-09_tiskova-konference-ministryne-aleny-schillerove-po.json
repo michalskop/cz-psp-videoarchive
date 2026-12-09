@@ -1,0 +1,100 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-09T19:02:23",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3399",
+    "name": "Tisková konference ministryně Aleny Schillerové po projednání bodu 3",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-09T16:07",
+    "end_date": "2026-12-09T16:14",
+    "sources": [
+      "final/event_3399_2026-12-09_tiskova-konference-ministryne-aleny-schillerove-po.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5904",
+        "playback_start": "2026-12-09T16:07:33",
+        "from_sec": 4
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference ministryně financí Aleny Schillerové se konala u příležitosti schválení vládního návrhu zákona o tzv. „Lepším penzijku“ v Poslanecké sněmovně. Cílem jednání bylo informovat veřejnost o klíčových změnách v penzijním spoření, které mají za úkol zefektivnit dlouhodobé zhodnocování úspor občanů.\n\nMezi hlavní pilíře reformy patří výrazné snížení poplatků, zvýšení státních příspěvků pro mladé střadatele a zavedení flexibilnějších podmínek pro výběr prostředků. Ministryně rovněž představila plány na další rozvoj penzijního systému, včetně úvah o zavedení systému automatického zapojení (autoenrollment), a informovala o novém daňovém odpočtu na hypotéky pro mladé lidi do 36 let.",
+    "main_points": [
+      "**Alena Schillerová (Ministerstvo financí)** — Snížení poplatků na čtvrtinu, zdvojnásobení státních příspěvků na 680 Kč pro mladé do 30 let, možnost výběru až třetiny úspor pro lidi do 36 let a zavedení strategie životního cyklu. `[1/00:04]`",
+      "**Alena Schillerová (Ministerstvo financí)** — Zavedení nového daňového odpočtu na hypotéky pro mladé do 36 let (50 % zaplacených úroků, max. 50 000 Kč). `[1/04:00]`",
+      "**Alena Schillerová (Ministerstvo financí)** — Plán na vytvoření pracovní skupiny pro „autoenrollment“ (automatické založení penzijka s možností opt-outu), vyžadující politickou shodu. `[1/02:04]`",
+      "**Legislativní proces** — Účinnost zákona posunuta na 1. dubna 2027; očekává se projednání v Senátu do konce roku. `[1/06:06]`"
+    ],
+    "outcome": "Poslanecká sněmovna schválila návrh „Lepšího penzijka“ ve třetím čtení. Zákon nyní směřuje do Senátu. Většina změn (včetně strategie životního cyklu) nabude účinnosti 1. dubna 2027. Ministryně Schillerová zdůraznila, že pro budoucí reformy, jako je automatické zapojení do systému, bude nutná široká politická shoda.",
+    "notes": "Přepis obsahuje drobné chyby v diakritice a useknutá slova, která však nebrání pochopení obsahu. Část dotazu novinářky z České televize je v přepisu označena jako nesrozumitelná, ale z kontextu odpovědi ministryně je zřejmé, na co se dotazovala."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Alena Schillerová",
+        "person_id": "psp:person:6545",
+        "affiliation": "Ministerstvo financí"
+      }
+    ],
+    "parties": [],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Senát",
+      "Ministerstvo financí",
+      "Česká televize"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Nehorázně vysokých poplatků, které při dlouhodobém spoření ukously až polovinu úspor, už jsme si užili dost.",
+      "type": "paraphrase",
+      "speaker": "Alena Schillerová",
+      "affiliation": "Ministerstvo financí",
+      "timestamp": "1/00:52",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3399_highlight_00.jpg",
+      "context": "Poplatková struktura penzijního připojištění byla v minulosti kritizována za vysokou nákladovost vzhledem k nízkým výnosům. Podle dat ČNB a MF ČR skutečně u některých produktů poplatky za správu a zhodnocení v dlouhodobém horizontu výrazně snižovaly reálný výnos, tvrzení o „polovině úspor“ je však závislé na konkrétním typu fondu a délce spoření."
+    },
+    {
+      "text": "Průměrný klient si díky Lepšímu penzijku naspoří na důchod nejméně o milion korun více.",
+      "type": "citation",
+      "speaker": "Alena Schillerová",
+      "affiliation": "Ministerstvo financí",
+      "timestamp": "1/02:41",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3399_highlight_01.jpg",
+      "context": "Toto tvrzení je spekulativní a závisí na řadě proměnných, jako je výše měsíčního příspěvku, doba spoření, výnosnost investiční strategie a inflace. Nelze nezávisle ověřit jako plošný fakt, neboť jde o marketingový odhad budoucího vývoje trhu."
+    },
+    {
+      "text": "Výdaje státního rozpočtu vzrostou pouze o zhruba jednu miliardu korun vynaloženou na zdvojnásobené státní příspěvky pro mladé lidi.",
+      "type": "citation",
+      "speaker": "Alena Schillerová",
+      "affiliation": "Ministerstvo financí",
+      "timestamp": "1/02:04",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3399_highlight_02.jpg",
+      "context": "Odhad dopadů na státní rozpočet vychází z aktuálních propočtů MF ČR k navrhované reformě. Částka 1 miliarda korun je plánovaným nákladem na zvýšenou státní podporu, nicméně konečná suma bude záviset na reálném počtu účastníků a jejich příspěvcích."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kdo:** Alena Schillerová (Ministerstvo financí)\n**Co:** Návrh na zavedení systému „autoenrollment“ (automatické založení penzijka každému, kdo jej aktivně neodmítne).\n**Proč je to kontroverzní:** Jde o zásah do osobní svobody rozhodování, kdy stát předpokládá pasivní souhlas občana s finančním produktem. Vyžaduje to vysokou míru politického konsenzu, protože opozice může takový krok vnímat jako nátlakový.\n**Čas:** 1/02:04",
+      "speaker": "Alena Schillerová",
+      "affiliation": "Ministerstvo financí",
+      "timestamp": "1/02:04",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3399_controversy_00.jpg",
+      "context": "Princip „autoenrollment“ (automatické zapojení) je v zahraničí (např. Velká Británie) využíván ke zvýšení participace na důchodovém spoření. Politická kontroverze spočívá v debatě mezi paternalistickým přístupem státu a principem dobrovolnosti, což je otázka politické ideologie, nikoliv faktického ověření."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}

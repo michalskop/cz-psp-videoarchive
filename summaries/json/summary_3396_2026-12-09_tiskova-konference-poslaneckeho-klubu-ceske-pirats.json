@@ -1,0 +1,115 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-09T19:01:30",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3396",
+    "name": "Tisková konference poslaneckého klubu České pirátské strany",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-09T09:21",
+    "end_date": "2026-12-09T09:40",
+    "sources": [
+      "final/event_3396_2026-12-09_tiskova-konference-poslaneckeho-klubu-ceske-pirats.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5894",
+        "playback_start": "2026-12-09T09:21:28"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference Pirátské strany se konala v den mimořádné schůze Poslanecké sněmovny (9. prosince 2026). Hlavním účelem bylo představení postojů Pirátů k projednávaným vládním návrhům, konkrétně k novele zákoníku práce, reformě penzijních fondů a změnám v podpoře v nezaměstnanosti.\n\nPiráti ostře kritizovali vládní politiku v oblasti sociálních věcí, zejména kroky ministra práce a sociálních věcí Mariana Juchelky, jehož vyzvali k rezignaci. Zároveň prezentovali vlastní alternativní vize pro Česko, včetně hospodářské strategie představené iniciativě Milion chvilek a bezpečnostního projektu „jsmeREADY.cz“.",
+    "main_points": [
+      "**Hana Ančincová (Piráti)** — Kritizovala vládní přístup k platformové práci a navrhla jednorázový státní příspěvek 20 000 Kč pro děti do 30 let na penzijní připojištění. `[1/01:00]`",
+      "**Katerina Demetrashvili (Piráti)** — Informovala o setkání s iniciativou Milion chvilek a prezentaci pirátské hospodářské strategie. `[1/04:01]`",
+      "**Ivan Bartoš (Piráti)** — Kritizoval vyřazení bodu o bezpečnosti dodavatelských řetězců pro armádu z programu výboru a představil projekt „jsmeREADY.cz“. `[1/06:01]`",
+      "**Barbora Pipášová (Piráti)** — Kritizovala netransparentní regulaci kratomu ministerstvem zdravotnictví a zdůraznila potřebu prevence. `[1/12:07]`",
+      "**Olga Richterová (Piráti)** — Označila vládní škrty v podpoře v nezaměstnanosti za „politický zločin“ a vyzvala ministra Juchelku k rezignaci. `[1/14:00]`"
+    ],
+    "outcome": "Jednání nevedlo k žádnému formálnímu závěru, neboť šlo o tiskovou konferenci opoziční strany. Dominujícím postojem Pirátů je ostrá kritika vládních „tupých účetních škrtů“ a personální nedůvěra vůči ministrovi Juchelkovi. Piráti deklarovali, že budou v parlamentu prosazovat vlastní pozměňovací návrhy a nadále spolupracovat s občanskou společností.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Hana Ančincová",
+        "person_id": "psp:person:6986",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Katerina Demetrashvili",
+        "person_id": "psp:person:6999",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Ivan Bartoš",
+        "person_id": "psp:person:6433",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Barbora Pipášová",
+        "person_id": "psp:person:7035",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Olga Richterová",
+        "person_id": "psp:person:6473",
+        "affiliation": "Piráti"
+      }
+    ],
+    "parties": [
+      "Česká pirátská strana",
+      "ANO",
+      "Milion chvilek pro demokracii"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "MPSV",
+      "Ministerstvo zdravotnictví",
+      "Nejvyšší kontrolní úřad"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Vláda rozdá více než šest miliard na jednorázové 2 000 Kč pro seniory, ale my jsme navrhli tyto peníze použít do sociálních služeb, aby mohli senioři využívat více péče doma.",
+      "type": "paraphrase",
+      "speaker": "Hana Ančincová",
+      "affiliation": "Piráti",
+      "timestamp": "1/01:30",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3396_highlight_00.jpg",
+      "context": "Jednorázový příspěvek 2 000 Kč (tzv. rouškovné) byl vyplacen v roce 2020 na základě zákona č. 300/2020 Sb. Celkové náklady na toto opatření činily přibližně 5,8 miliardy Kč. Návrh na přesun těchto prostředků do sociálních služeb byl politickou alternativou opozice, nikoliv vládním záměrem."
+    },
+    {
+      "text": "Vláda Andreje Babiše sebere lidem až 10 000 Kč měsíčně na penězích, které si oni sami předplatili jako pojistku pro případ výpovědi z práce.",
+      "type": "paraphrase",
+      "speaker": "Olga Richterová",
+      "affiliation": "Piráti",
+      "timestamp": "1/16:04",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3396_highlight_01.jpg",
+      "context": "Tvrzení se pravděpodobně vztahuje ke změnám v systému podpory v nezaměstnanosti nebo úpravám odvodů, které ovlivňují čistý příjem. Částka 10 000 Kč měsíčně je však nadsazeným odhadem, který neodpovídá plošnému dopadu žádné konkrétní legislativní změny v oblasti pojištění v nezaměstnanosti."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kdo:** Ivan Bartoš (Piráti)\n**Co:** Obvinil poslance Jindřicha Rajchla z vyřazení důležitého bodu o bezpečnosti dodavatelů armády z programu výboru.\n**Proč:** Jde o politicky citlivé téma, neboť se týká obranyschopnosti státu a údajného ignorování bezpečnostních rizik vládní koalicí.\n**Čas:** 1/07:00",
+      "speaker": "Ivan Bartoš",
+      "affiliation": "Piráti",
+      "timestamp": "1/07:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3396_controversy_00.jpg",
+      "context": "Nelze nezávisle ověřit. Zápisy z jednání výborů Poslanecké sněmovny jsou veřejně dostupné, avšak konkrétní motivace a procesní kroky jednotlivých poslanců při sestavování programu výboru jsou předmětem politické interpretace a nejsou vždy detailně zdokumentovány v oficiálních přepisech."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

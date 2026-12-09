@@ -1,0 +1,131 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-09T19:00:54",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3397",
+    "name": "Tisková konference poslaneckého klubu TOP 09",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-09T09:41",
+    "end_date": "2026-12-09T09:59",
+    "sources": [
+      "final/event_3397_2026-12-09_tiskova-konference-poslaneckeho-klubu-top-09.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5895",
+        "playback_start": "2026-12-09T09:41:48"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference poslaneckého klubu TOP 09 se konala před mimořádnou schůzí Poslanecké sněmovny. Hlavním cílem bylo vyjádřit kritický postoj opoziční strany k současnému vládnímu působení kabinetu Andreje Babiše. Představitelé TOP 09 se zaměřili na kritiku personálních čistek ve státní správě a kulturních institucích, nekoncepční legislativní procesy v oblasti zákoníku práce a penzijního spoření a celkové směřování země, které podle nich připomíná „únos státu“ a autoritářské tendence typu Viktora Orbána.",
+    "main_points": [
+      "**Matěj Ondřej Havel (TOP 09)** — Kritizoval ministra Klempíře za „politické kádrování“ a odvolávání odborníků (např. Eduard Stehlík z Památníku Lidice, Alicja Knastová z Národní galerie). Vyzval Andreje Babiše k odvolání ministra Klempíře. Varoval před ohrožením nezávislosti veřejnoprávních médií a oslabováním státní služby. `[1/00:45]`",
+      "**Jan Jakob (TOP 09)** — Vyjádřil zklamání nad promarněnou šancí na širokou dohodu o novele penzijního spoření. Kritizoval ministryni Schillerovou za odmítání opozičních pozměňovacích návrhů. TOP 09 novelu podpoří, ale předložila návrhy na lepší informovanost klientů. `[1/03:22]`",
+      "**Michal Zuna (TOP 09)** — Představil pozměňovací návrh k novele penzijního spoření, který by umožnil spořit v rámci dlouhodobého investičního produktu přímo do spotového bitcoinu, čímž by se využila implementace evropského nařízení MiCA. `[1/05:30]`",
+      "**Zdeňka Blišťanová (TOP 09)** — Kritizovala legislativní chaos a nekoncepčnost vládní novely zákoníku práce. Upozornila na nejistotu pro firmy a zaměstnance způsobenou neustálými změnami v návrzích. TOP 09 proto novelu nepodpoří. `[1/06:45]`",
+      "**Vlastimil Válek (TOP 09)** — Kritizoval vládní návrh na zvýšení platových tarifů, který umožňuje zaměstnavatelům financovat toto zvýšení z dosavadních osobních příplatků zaměstnanců, což v praxi znamená nulový nárůst příjmů pro kvalitní pracovníky. `[1/10:15]`"
+    ],
+    "outcome": "Jednání bylo tiskovou konferencí, nikoliv hlasováním. Konsenzem klubu TOP 09 je odmítnutí vládní novely zákoníku práce kvůli její nekoncepčnosti a podpora novely penzijního spoření (při současné kritice vládního přístupu). Strana se jasně vymezila proti politice vlády, kterou označila za ohrožení demokracie a „únos státu“ ve prospěch premiéra.",
+    "notes": "Přepis obsahuje drobné chyby v diakritice a občasné useknutí slov, které však nebrání pochopení obsahu."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Matěj Ondřej Havel",
+        "person_id": "psp:person:6754",
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "Jan Jakob",
+        "person_id": "psp:person:6687",
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "Michal Zuna",
+        "person_id": "psp:person:6796",
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "Zdeňka Blišťanová",
+        "person_id": "psp:person:6992",
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "Vlastimil Válek",
+        "person_id": "psp:person:6482",
+        "affiliation": "TOP 09"
+      }
+    ],
+    "parties": [
+      "TOP 09",
+      "ANO"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Památník Lidice",
+      "Národní galerie",
+      "Česká národní banka"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Ministr, který vyhazuje lidi z práce za jejich názory, nemá v demokratickém státě, v demokratickém zřízení prostě ve vládě vůbec co dělat.",
+      "type": "citation",
+      "speaker": "Matěj Ondřej Havel",
+      "affiliation": "TOP 09",
+      "timestamp": "1/00:36",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3397_highlight_00.jpg",
+      "context": "Jde o politické hodnocení a interpretaci personálních kroků člena vlády. Zda konkrétní výpověď souvisí s názory, nebo s jinými zákonnými důvody (např. ztráta důvěry či manažerské pochybení), je předmětem právních sporů a nelze to paušálně ověřit bez znalosti konkrétního případu."
+    },
+    {
+      "text": "Vláda dnes hospodaří na dluh a účet nechává právě těm, kdo si mají na stáří víc šetřit.",
+      "type": "citation",
+      "speaker": "Jan Jakob",
+      "affiliation": "TOP 09",
+      "timestamp": "1/05:20",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3397_highlight_01.jpg",
+      "context": "Státní rozpočet ČR je dlouhodobě deficitní, což potvrzují data Ministerstva financí ČR. Tvrzení o přenosu dluhu na budoucí generace je standardní ekonomický argument o udržitelnosti veřejných financí, který reflektuje debatu o důchodové reformě."
+    },
+    {
+      "text": "Zvýšení platového tarifu neznamená zvýšení platu, znamená to srovnání rozdílů, těm, kteří mají vysoké osobní hodnocení ho sebereme a zvýšíme těm, které nemají žádné.",
+      "type": "citation",
+      "speaker": "Vlastimil Válek",
+      "affiliation": "TOP 09",
+      "timestamp": "1/13:44",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3397_highlight_02.jpg",
+      "context": "Platové tarify jsou pevně stanoveny nařízením vlády, zatímco osobní příplatek je nenároková složka platu. Pokud dojde k plošnému navýšení tarifů při zachování stejného objemu prostředků na platy, dochází k tzv. 'rozpuštění' pohyblivých složek, což je běžný administrativní postup v rámci státní správy."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Matěj Ondřej Havel (TOP 09) označil vládní kroky za „únos státu“ a přirovnal je k praktikám před rokem 1989 a k politice Viktora Orbána v Maďarsku.",
+      "speaker": "Matěj Ondřej Havel",
+      "affiliation": "TOP 09",
+      "timestamp": "1/01:30",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3397_controversy_00.jpg",
+      "context": "Jedná se o subjektivní politickou rétoriku a přirovnání. Srovnání s praktikami před rokem 1989 nebo s maďarským politickým modelem jsou hodnotové soudy, které nelze fakticky verifikovat jako objektivní pravdivostní tvrzení."
+    },
+    {
+      "statement": "Vlastimil Válek (TOP 09) uvedl, že ministr zdravotnictví nevěděl o vládním návrhu na zákaz kratomu, který za jeho zády připravili úředníci.",
+      "speaker": "Vlastimil Válek",
+      "affiliation": "TOP 09",
+      "timestamp": "1/10:30",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3397_controversy_01.jpg",
+      "context": "Nelze nezávisle ověřit. Interní procesy přípravy legislativy na ministerstvech nejsou veřejně dostupné a tvrzení o tom, co ministr věděl či nevěděl, je v rovině zákulisních informací."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}
