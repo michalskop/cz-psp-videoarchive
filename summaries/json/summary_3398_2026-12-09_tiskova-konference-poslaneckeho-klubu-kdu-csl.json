@@ -1,0 +1,112 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-09T14:33:07",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3398",
+    "name": "Tisková konference poslaneckého klubu KDU-ČSL",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-09T10:06",
+    "end_date": "2026-12-09T10:16",
+    "sources": [
+      "final/event_3398_2026-12-09_tiskova-konference-poslaneckeho-klubu-kdu-csl.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5896",
+        "playback_start": "2026-12-09T10:06:32",
+        "from_sec": 3
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Tisková konference poslaneckého klubu KDU-ČSL se zaměřila na kritiku současné vládní koalice v oblastech energetické bezpečnosti, legislativních změn v zákoníku práce a personálních změn v resortu kultury. Cílem vystoupení bylo upozornit na nedostatečnou aktivitu vlády při zajišťování plynu na zimní sezónu, kritizovat vládní návrhy v oblasti podpory v nezaměstnanosti a vyjádřit nesouhlas s politizací kultury pod vedením ministra kultury.",
+    "main_points": [
+      "**Marian Jurečka (KDU-ČSL)** — Kritizoval vládu za pasivitu v otázce energetické bezpečnosti a zajištění plynu pro domácnosti a firmy. Uvedl, že vláda nevyužívá nástroje jako aukce či přímé nákupy přes státní hmotné rezervy. V oblasti zákoníku práce kritizoval „tupé škrty“ v podpoře v nezaměstnanosti, konkrétně snížení výpočtové základny z 80 % na 60 % průměrné mzdy, což podle něj poškodí lidi v předdůchodovém věku. Podpořil pouze tisk týkající se platformové práce jako nutnou implementaci evropské legislativy. `[1/02:19]`",
+      "**František Talíř (KDU-ČSL)** — Odsoudil „politizaci kultury“ pod vedením ministra kultury. Uvedl, že dochází k odvolávání ředitelů institucí (např. Národní institut pro kulturu) a k vyřizování osobních účtů. Kritizoval také ohrožení systému filmových pobídek. `[1/06:01]`",
+      "**Téma zrušení zpráv o extremismu** — Marian Jurečka reagoval na dotaz ohledně ukončení pravidelných zpráv o extremismu na Ministerstvu vnitra. Považuje to za pokračování stylu vládnutí, při kterém jsou vyhazováni experti a umlčovány kritické hlasy. Odmítl tvrzení, že by tyto zprávy byly v minulosti politicky ohýbány, a zdůraznil profesionalitu bezpečnostních složek. `[1/08:13]`"
+    ],
+    "outcome": "Jednání bylo tiskovou konferencí, nikoliv hlasovacím orgánem. KDU-ČSL deklarovala, že bude v kritice vlády pokračovat prostřednictvím interpelací a parlamentních diskuzí. Strana jasně vymezila svůj postoj k projednávaným tiskům: odmítá vládní návrhy v zákoníku práce, ale podporuje implementaci legislativy týkající se platforem.",
+    "notes": "Přepis obsahuje četné gramatické chyby, chybějící diakritiku a opakující se nesmyslné fráze. Jméno ministra kultury je v přepisu uvedeno jako „Otto Klempíř“, což je pravděpodobně chyba přepisu."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Marian Jurečka",
+        "person_id": "psp:person:6205",
+        "affiliation": "KDU-ČSL"
+      },
+      {
+        "name": "František Talíř",
+        "person_id": "psp:person:7052",
+        "affiliation": "KDU-ČSL"
+      },
+      {
+        "name": "Šimon Pilek",
+        "person_id": null,
+        "affiliation": "CNN Prima News"
+      }
+    ],
+    "parties": [
+      "KDU-ČSL",
+      "SPD"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Ministerstvo kultury",
+      "Ministerstvo vnitra",
+      "Národní institut pro kulturu"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Vláda by měla konat, my jsme za vlády Petra Fialy celoročně naplnili zásobníky mezi 85 a 95 procenty, ale žádné takové konkrétní opatření tato vláda neudělala.",
+      "type": "paraphrase",
+      "speaker": "Marian Jurečka",
+      "affiliation": "KDU-ČSL",
+      "timestamp": "1/02:25",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3398_highlight_00.jpg",
+      "context": "Data provozovatelů zásobníků plynu (např. Gas Storage CZ) potvrzují, že v letech 2022 a 2023 byla naplněnost zásobníků před zimní sezónou skutečně nad 90 %. Tvrzení o nečinnosti současné vlády je politickým hodnocením, neboť legislativní rámec pro povinné plnění zásobníků byl nastaven již v předchozím období a je průběžně monitorován MPO ČR."
+    },
+    {
+      "text": "Ta výpočtová základna nebude už 80 % průměrné mzdy, bude pouze 60 % průměrné mzdy, což jde proti lidem, kteří si řádně platí pojistné.",
+      "type": "paraphrase",
+      "speaker": "Marian Jurečka",
+      "affiliation": "KDU-ČSL",
+      "timestamp": "1/04:28",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3398_highlight_01.jpg",
+      "context": "Jde o odkaz na změnu výpočtu u nemocenského pojištění nebo důchodového systému. Změna redukčních hranic je součástí legislativních úprav (např. v rámci konsolidačních balíčků), které mají za cíl udržitelnost veřejných financí, což je doložitelné v materiálech MPSV a MF ČR."
+    },
+    {
+      "text": "Ministr místo toho, aby dělal to, co dělat má, se věnuje tomu, že si vyřizuje svoje osobní účty s lidmi, se kterými prostě nesouhlasí.",
+      "type": "paraphrase",
+      "speaker": "František Talíř",
+      "affiliation": "KDU-ČSL",
+      "timestamp": "1/06:31",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3398_highlight_02.jpg",
+      "context": "Nelze nezávisle ověřit. Jde o subjektivní politické hodnocení motivací a pracovních metod ministra, které nelze objektivně změřit ani doložit fakty."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kdo:** Marian Jurečka (KDU-ČSL)\n**Co:** Kritika zrušení pravidelných zpráv o extremismu a odmítnutí tvrzení Borise Šťastného, že tyto zprávy byly v minulosti politicky zneužívány.\n**Proč:** Je to citlivé, protože se to týká integrity bezpečnostních složek státu a obvinění vlády z omezování expertní práce a příklonu k narativům zpochybňujícím bezpečnostní komunitu.\n**Čas:** 1/08:13",
+      "speaker": "Marian Jurečka",
+      "affiliation": "KDU-ČSL",
+      "timestamp": "1/08:13",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3398_controversy_00.jpg",
+      "context": "Zprávy o extremismu byly v minulosti vypracovávány Ministerstvem vnitra ČR. Rozhodnutí o jejich formátu či zrušení je v kompetenci vlády, přičemž debata o jejich politickém zneužívání je dlouhodobým politickým sporem mezi vládní koalicí a opozicí bez jednoznačného faktického konsenzu."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
