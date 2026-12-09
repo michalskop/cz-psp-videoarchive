@@ -1,0 +1,121 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-09T02:42:41",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3387",
+    "name": "Budoucnost elektroaut. Čínské elektromobily útočí. Má český/evropský autoprůmysl ještě šanci?",
+    "classification": "Kulatý stůl",
+    "start_date": "2026-12-08T14:36",
+    "end_date": "2026-12-08T16:32",
+    "sources": [
+      "final/event_3387_2026-12-08_budoucnost-elektroaut-cinske-elektromobily-utoci-m.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5885",
+        "playback_start": "2026-12-08T14:35:56",
+        "from_sec": 3
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání se zaměřilo na otázku přežití českého a evropského automobilového průmyslu v kontextu tzv. „druhého čínského šoku“. Cílem bylo analyzovat rizika spojená s čínskými elektromobily a propojenými vozidly, a to nejen z pohledu kybernetické bezpečnosti, ale i z hlediska energetické stability, strategické odolnosti státu a ekonomické závislosti.\n\nDiskuse reflektovala rostoucí dominanci Číny v technologicky vyspělých odvětvích, která jsou klíčová pro prosperitu evropských ekonomik. Účastníci se shodli, že čínské technologie představují specifické riziko kvůli právnímu prostředí v Číně, které nařizuje firmám spolupracovat se zpravodajskými službami, a kvůli masivní státní podpoře, která narušuje férovou hospodářskou soutěž.",
+    "main_points": [
+      "**Michal Timm (Synopsys)** — Upozornil na rizika propojených automobilů jako senzorů sbírajících data a varoval před „zadními vrátky“ v softwaru. `[1/04:19]`",
+      "**Tomáš Krejčí (NÚKIB)** — Varoval před rizikem vzdáleného převzetí řízení vozidel a zdůraznil nutnost informovaného rozhodování při nákupu technologií. `[1/24:11]`",
+      "**Erika Langerová (expertka)** — Představila riziko destabilizace elektroenergetické soustavy skrze masivní zapojení čínských elektromobilů a solárních střídačů. `[1/44:01]`",
+      "**Šárka Zamikalová (ČVUT)** — Zdůraznila nutnost analýzy rizik v kritické infrastruktuře a potřebu klást důraz na bezpečnost v zadávací dokumentaci veřejných zakázek. `[1/66:09]`",
+      "**Oldřich Brůža (Vatý)** — Nabídl pragmatičtější pohled s důrazem na technickou mitigaci rizik pomocí lokálního softwaru a cloudu. `[1/80:02]`",
+      "**Helena Langšádlová (poslankyně)** — Varovala před ekonomickou válkou vedenou skrze masivní čínské dotace a politickými dopady zániku evropského průmyslu. `[1/110:11]`"
+    ],
+    "outcome": "Jednání nevedlo k přijetí formálního usnesení, ale k širokému konsenzu o nutnosti:\n* Sjednotit národní pozici ČR vůči čínským technologiím.\n* Zpřísnit bezpečnostní kritéria ve veřejných zakázkách (důraz na kvalitu a bezpečnost, nikoliv pouze na cenu).\n* Vytvořit samostatnou pracovní skupinu pro řešení systémových rizik v energetice a dopravě.\n* Zvýšit odolnost kritické infrastruktury vůči kybernetickým a fyzickým hrozbám spojeným s čínskými dodavateli.",
+    "notes": "Přepis obsahuje drobné chyby v diakritice a občasné výpadky textu způsobené technickou kvalitou záznamu. Prezentace řečníků nebyly vizuálně dostupné."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Michal Timm",
+        "person_id": null,
+        "affiliation": "Synopsys"
+      },
+      {
+        "name": "Tomáš Krejčí",
+        "person_id": null,
+        "affiliation": "NÚKIB"
+      },
+      {
+        "name": "Erika Langerová",
+        "person_id": null,
+        "affiliation": null
+      },
+      {
+        "name": "Šárka Zamikalová",
+        "person_id": null,
+        "affiliation": "ČVUT"
+      },
+      {
+        "name": "Oldřich Brůža",
+        "person_id": "psp:person:809",
+        "affiliation": "Vatý"
+      },
+      {
+        "name": "Helena Langšádlová",
+        "person_id": "psp:person:5943",
+        "affiliation": "Poslanecká sněmovna"
+      }
+    ],
+    "parties": [
+      "AFD"
+    ],
+    "institutions": [
+      "NÚKIB",
+      "ČVUT",
+      "Synopsys",
+      "Evropská komise",
+      "ČEPS"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Čína investuje a dotuje své firmy průměrně osminásobně více, než je průměr zemí OECD, což je naprosto vědomá ekonomická válka.",
+      "type": "paraphrase",
+      "speaker": "Helena Langšádlová",
+      "affiliation": "Poslanecká sněmovna",
+      "timestamp": "1/88:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3387_highlight_00.jpg",
+      "context": "Míra čínských průmyslových dotací je předmětem mnoha studií (např. CSIS nebo OECD). Ačkoliv je Čína dlouhodobě kritizována za netransparentní a masivní státní podporu, konkrétní násobek 'osminásobek' nelze paušálně potvrdit jako oficiální statistiku OECD, neboť metodiky výpočtu dotací se mezi zeměmi výrazně liší."
+    },
+    {
+      "text": "Většina čínských elektromobilů je v pohodě, ale problém je v tom, kam odcházejí data a kdo má k těmto systémům vzdálený přístup.",
+      "type": "paraphrase",
+      "speaker": "Tomáš Krejčí",
+      "affiliation": "NÚKIB",
+      "timestamp": "1/74:45",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3387_highlight_01.jpg",
+      "context": "Moderní elektromobily fungují jako komplexní počítačové systémy sbírající velké množství telemetrických dat. Obavy z kybernetické bezpečnosti, vzdáleného přístupu a možného zneužití dat čínskými výrobci jsou v souladu s varováními NÚKIB a zpravodajských služeb ohledně rizikovosti technologií z autoritářských režimů."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Erika Langerová označila čínské elektromobily a solární střídače za výrazně zvýšené riziko pro energetickou bezpečnost státu, které je v podstatě nemožné plně mitigovat, pokud je firmware „black boxem“.",
+      "speaker": "Erika Langerová",
+      "affiliation": null,
+      "timestamp": "1/54:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3387_controversy_00.jpg",
+      "context": "Argument o 'black boxu' (neprůhledném softwaru) je v kybernetické bezpečnosti standardním rizikovým faktorem. Pokud výrobce neumožňuje audit zdrojového kódu, je nezávislé ověření bezpečnosti firmwaru skutečně technicky velmi obtížné, což potvrzují expertní analýzy kritické infrastruktury."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
