@@ -1,0 +1,123 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-09T14:12:48",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3393",
+    "name": "Tisková konference poslaneckého klubu ODS",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-09T08:20",
+    "end_date": "2026-12-09T08:38",
+    "sources": [
+      "final/event_3393_2026-12-09_tiskova-konference-poslaneckeho-klubu-ods.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5891",
+        "playback_start": "2026-12-09T08:20:12",
+        "from_sec": 2
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "mixed",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference poslaneckého klubu ODS se konala 9. prosince 2026 před mimořádnou schůzí Poslanecké sněmovny. Hlavním cílem bylo zhodnocení jednoho roku působení vlády premiéra Andreje Babiše, kterou zástupci ODS kritizovali za odklon od liberální ekonomiky a demokracie směrem k „státnímu socialismu“.\n\nKromě celkového politického hodnocení se řečníci zaměřili na konkrétní legislativní body nadcházející schůze, mezi které patřily úpravy zákoníku práce, implementace platformové práce a návrh „Lepší penzijko“. ODS rovněž vyjádřila nesouhlas s kroky ministerstva kultury v oblasti audiovize, zrušením zpráv o extremismu a záměrem plošného zákazu kratomu.",
+    "main_points": [
+      "**Martin Kupka (ODS)** — Kritizoval rok vlády Andreje Babiše jako období „salámové metody“ rozvratu liberální ekonomiky. Uvedl, že stát se snaží více regulovat, přerozdělovat a zadlužovat (např. státní banka, sektorové daně, zásahy do ČNB). ODS prosazuje svobodnou tržní ekonomiku a odpovědnost. `[1/02:05]`",
+      "**Jiří Havránek (ODS)** — Věnoval se legislativě na plénu. Odmítl vládní návrh na změnu zákoníku práce (včetně snížení podpory v nezaměstnanosti), protože postrádá data a je výsledkem ústupků hnutí ANO vůči SPD. K „lepšímu penzijku“ vznesl tři výhrady: riziko oligopolizace trhu, nedostatečné investice do alternativních fondů a potřebu zaměřit se na výnosy fondů namísto státních příspěvků. `[1/06:03]`",
+      "**Martin Baxa (ODS)** — Kritizoval postup ministerstva kultury pod vedením Oty Klempíře v oblasti audiovize. Upozornil, že nejistota ohledně filmových pobídek a rozpočtu Státního fondu audiovize vede k odlivu zahraničních produkcí z ČR, což poškozuje českou ekonomiku. `[1/10:02]`",
+      "**Tematické body:**\n* **Zpráva o extremismu:** ODS vnímá zrušení pravidelné zprávy ministerstva vnitra o extremismu jako problém, který snižuje odolnost společnosti a informovanost veřejnosti. `[1/14:00]`\n* **Zákaz kratomu:** ODS se staví proti plošnému zákazu kratomu, který navrhuje ministr Adam Vojtěch. Argumentuje, že plošné zákazy jsou populistické a vytlačují látky na černý trh, kde mohou napáchat větší škody. `[1/16:01]`"
+    ],
+    "outcome": "Jednání bylo tiskovou konferencí, nikoliv hlasováním, proto nebylo přijato formální usnesení. ODS jasně deklarovala svůj postoj k nadcházejícím bodům schůze:\n* **Zákoník práce:** ODS návrh nepodpoří.\n* **Platformová práce:** ODS je připravena hlasovat pro (implementace EU směrnice).\n* **Penzijní reforma:** ODS podmiňuje svůj souhlas přijetím pozměňovacích návrhů, jinak se zdrží nebo bude hlasovat proti.",
+    "notes": "Přepis obsahuje občasné chyby v diakritice a drobné stylistické nedokonalosti způsobené automatickým přepisem, které však neměly vliv na srozumitelnost obsahu."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Martin Kupka",
+        "person_id": "psp:person:6538",
+        "affiliation": "ODS"
+      },
+      {
+        "name": "Jiří Havránek",
+        "person_id": "psp:person:6755",
+        "affiliation": "ODS"
+      },
+      {
+        "name": "Martin Baxa",
+        "person_id": "psp:person:6435",
+        "affiliation": "ODS"
+      }
+    ],
+    "parties": [
+      "ODS",
+      "ANO",
+      "SPD"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Ministerstvo kultury",
+      "Ministerstvo vnitra",
+      "Česká národní banka"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Zažíváme Babišův obrat od kapitalisty ke státnímu socialistovi, kde vedle rozvratu liberální demokracie dochází postupně i k rozvratu liberální ekonomiky.",
+      "type": "paraphrase",
+      "speaker": "Martin Kupka",
+      "affiliation": "ODS",
+      "timestamp": "1/00:35",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3393_highlight_00.jpg",
+      "context": "Jde o subjektivní politické hodnocení a interpretaci ekonomického směřování opozičního lídra. Pojmy jako „státní socialista“ či „rozvrat liberální ekonomiky“ jsou politické nálepky, které nelze objektivně faktograficky ověřit."
+    },
+    {
+      "text": "Snížení podpory v nezaměstnanosti, které bylo nastaveno za vlády Petra Fialy, je nesystémové, nevychází z dat a je to čistě politika podle toho, jak zrovna fouká vítr od Strakovy akademie.",
+      "type": "citation",
+      "speaker": "Jiří Havránek",
+      "affiliation": "ODS",
+      "timestamp": "1/06:37",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3393_highlight_01.jpg",
+      "context": "Tvrzení je vnitřně rozporné, neboť Jiří Havránek (ODS) kritizuje opatření přijaté vládou, jejíž je sám součástí. Změny v podpoře v nezaměstnanosti jsou součástí vládních legislativních úprav, jejichž dopady jsou předmětem odborných diskusí mezi MPSV a ekonomickými experty."
+    },
+    {
+      "text": "Pokud by zůstalo to nižší procento investic do alternativních fondů, znamená to, že do české ekonomiky nedopluje dalších 180 milionů pro začátek každý rok.",
+      "type": "citation",
+      "speaker": "Jiří Havránek",
+      "affiliation": "ODS",
+      "timestamp": "1/08:51",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3393_highlight_02.jpg",
+      "context": "Nelze nezávisle ověřit bez znalosti konkrétního legislativního návrhu a metodiky výpočtu. Částka 180 milionů představuje odhadovaný dopad změny parametrů investičních fondů, který závisí na predikovaném objemu kapitálu a chování investorů."
+    },
+    {
+      "text": "Každá změna v tom, co teď funguje v systému filmových pobídek, přinese jenom větší problémy a odliv zahraničních producentských společností.",
+      "type": "paraphrase",
+      "speaker": "Martin Baxa",
+      "affiliation": "ODS",
+      "timestamp": "1/12:19",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3393_highlight_03.jpg",
+      "context": "Jde o predikci budoucího vývoje trhu. Efektivita systému filmových pobídek (spravovaných Státním fondem kinematografie) je dlouhodobě diskutována; dopad změn na odliv produkcí je expertním odhadem, nikoliv ověřitelným faktem."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "* **Kdo:** Martin Kupka (ODS)\n* **Co:** Označil Andreje Babiše za „Orbána z Wishe“ (prostřednictvím citace Jiřího Havránka) a kritizoval vládní zásahy do České národní banky jako „naprosto nepřijatelné“.\n* **Proč:** Jde o silnou politickou kritiku premiéra a zpochybnění nezávislosti institucí, což je v parlamentní kultuře velmi citlivé téma.\n* **Čas:** 1/06:03",
+      "speaker": "Martin Kupka",
+      "affiliation": "ODS",
+      "timestamp": "1/06:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3393_controversy_00.jpg",
+      "context": "Označení „Orbán z Wishe“ je politická metafora. Kritika zásahů do ČNB se vztahuje k ústavnímu postavení banky, jejíž nezávislost je garantována Ústavou ČR a zákonem č. 6/1993 Sb., o České národní bance; konkrétní politické výroky o „zásazích“ jsou předmětem politického střetu."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}
