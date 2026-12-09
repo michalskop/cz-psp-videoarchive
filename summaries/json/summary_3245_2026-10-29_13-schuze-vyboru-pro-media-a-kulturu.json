@@ -1,0 +1,358 @@
+{
+  "schema_version": "2",
+  "event": {
+    "id": "3245",
+    "name": "13. schůze Výboru pro média a kulturu",
+    "classification": "Jednání výborů",
+    "start_date": "2026-10-29T14:00",
+    "end_date": "2026-10-29T21:29",
+    "sources": [
+      "final/event_3245_2026-10-29_13-schuze-vyboru-pro-media-a-kulturu.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T13:50:04",
+        "from_sec": 596
+      },
+      {
+        "part": 2,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T14:00:04"
+      },
+      {
+        "part": 3,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T14:10:04"
+      },
+      {
+        "part": 4,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T14:20:04"
+      },
+      {
+        "part": 5,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T14:30:04"
+      },
+      {
+        "part": 6,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T14:40:04"
+      },
+      {
+        "part": 7,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T14:50:04"
+      },
+      {
+        "part": 8,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T15:00:04"
+      },
+      {
+        "part": 9,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T15:10:04"
+      },
+      {
+        "part": 10,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T15:20:04"
+      },
+      {
+        "part": 11,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T15:30:04"
+      },
+      {
+        "part": 12,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T15:40:04"
+      },
+      {
+        "part": 13,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T15:50:04"
+      },
+      {
+        "part": 14,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T16:00:04"
+      },
+      {
+        "part": 15,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T16:10:04"
+      },
+      {
+        "part": 16,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T16:20:04"
+      },
+      {
+        "part": 17,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T16:30:04"
+      },
+      {
+        "part": 18,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T16:40:04"
+      },
+      {
+        "part": 19,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T16:50:04"
+      },
+      {
+        "part": 20,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T17:00:04"
+      },
+      {
+        "part": 21,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T17:10:04"
+      },
+      {
+        "part": 22,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T17:20:04"
+      },
+      {
+        "part": 23,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T17:30:04"
+      },
+      {
+        "part": 24,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T17:40:04"
+      },
+      {
+        "part": 25,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T17:50:04"
+      },
+      {
+        "part": 26,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T18:00:04"
+      },
+      {
+        "part": 27,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T18:10:04"
+      },
+      {
+        "part": 28,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T18:20:04"
+      },
+      {
+        "part": 29,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T18:30:04"
+      },
+      {
+        "part": 30,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T18:40:04"
+      },
+      {
+        "part": 31,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T18:50:04"
+      },
+      {
+        "part": 32,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T19:00:04"
+      },
+      {
+        "part": 33,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T19:10:04"
+      },
+      {
+        "part": 34,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T19:20:04"
+      },
+      {
+        "part": 35,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T19:30:04"
+      },
+      {
+        "part": 36,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T19:40:04"
+      },
+      {
+        "part": 37,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T19:50:04"
+      },
+      {
+        "part": 38,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T20:00:04"
+      },
+      {
+        "part": 39,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T20:10:04"
+      },
+      {
+        "part": 40,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T20:20:04"
+      },
+      {
+        "part": 41,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T20:30:04"
+      },
+      {
+        "part": 42,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T20:40:04"
+      },
+      {
+        "part": 43,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T20:50:04"
+      },
+      {
+        "part": 44,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T21:00:04"
+      },
+      {
+        "part": 45,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T21:10:04"
+      },
+      {
+        "part": 46,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5710",
+        "playback_start": "2026-10-29T21:20:04"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 46,
+    "parts_total": 46,
+    "source": "mixed",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání výboru se zaměřilo na projednávání rozpočtových kapitol pro rok 2027 v resortu kultury a na vládní novelu zákona o financování médií veřejné služby (sněmovní tisk 231), která navrhuje zrušení koncesionářských poplatků a přechod na financování ze státního rozpočtu.\n\nCílem bylo projednat legislativní a rozpočtové návrhy, vyslechnout stanoviska zástupců médií a umožnit veřejnou diskuzi o dopadech změn na nezávislost institucí.",
+    "main_points": [
+      "**Ota Klempíř (Ministr kultury)** — Obhajoval přechod na financování ze státního rozpočtu jako moderní evropský krok. `[4/08:24]`",
+      "**Barbara Rázga (Poslankyně, zpravodajka)** — Přednesla zprávu k rozpočtu MK ČR na rok 2027. `[5/06:02]`",
+      "**Martin Baxa (Poslanec)** — Kritizoval rozpočet MK ČR a označil novelu financování za ohrožení nezávislosti médií. `[6/02:18]`",
+      "**Andrej Babka (Poslanec)** — Podpořil vládní návrh, argumentoval neefektivitou výběru poplatků. `[8/06:07]`",
+      "**Hynek Chudárek (Ředitel ČT)** — Varoval před podfinancováním instituce v případě schválení návrhu. `[23/06:07]`",
+      "**René Zavoral (Ředitel ČRo)** — Vyjádřil zásadní nesouhlas s novelou a varoval před politickým tlakem. `[23/00:00]`",
+      "**David Smoljak (Senátor)** — Upozornil na rozpor novely s EMFA. `[28/00:00]`",
+      "**Hana Marvanová (Senátorka)** — Zdůraznila, že nezávislost médií byla postavena na oddělení od státního rozpočtu. `[28/04:01]`"
+    ],
+    "outcome": "Výbor doporučil ke schválení rozpočty MK ČR, Státního fondu kultury a RRTV. Projednávání novely financování médií (tisk 231) bylo přerušeno s nastaveným harmonogramem projednávání. Protinávrh opozice na stažení novely nebyl přijat.",
+    "notes": "Přepis obsahuje četné technické chyby, opakující se fráze a useknutá slova. Obsah byl rekonstruován na základě srozumitelných pasáží."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Ota Klempíř",
+        "person_id": "psp:person:7010",
+        "affiliation": "Ministerstvo kultury"
+      },
+      {
+        "name": "Barbara Rázga",
+        "person_id": "psp:person:7038",
+        "affiliation": "Poslanecká sněmovna"
+      },
+      {
+        "name": "Martin Baxa",
+        "person_id": "psp:person:6435",
+        "affiliation": "Poslanecká sněmovna"
+      },
+      {
+        "name": "Andrej Babka",
+        "person_id": "psp:person:6623",
+        "affiliation": "Poslanecká sněmovna"
+      },
+      {
+        "name": "Hynek Chudárek",
+        "person_id": null,
+        "affiliation": "Česká televize"
+      },
+      {
+        "name": "René Zavoral",
+        "person_id": null,
+        "affiliation": "Český rozhlas"
+      },
+      {
+        "name": "David Smoljak",
+        "person_id": "psp:person:6632",
+        "affiliation": "Senát"
+      },
+      {
+        "name": "Hana Marvanová",
+        "person_id": null,
+        "affiliation": "Senát"
+      }
+    ],
+    "parties": [
+      "ODS",
+      "ANO",
+      "Piráti"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Ministerstvo kultury",
+      "Česká televize",
+      "Český rozhlas"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Zrušení poplatků a přesun financování pod státní rozpočet je v rozporu s Evropským aktem o svobodě médií (EMFA).",
+      "type": "paraphrase",
+      "speaker": "Pavel Salaj",
+      "affiliation": "Reportéři bez hranic",
+      "timestamp": "35/00:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3245_highlight_00.jpg",
+      "context": "Evropský akt o svobodě médií (EMFA) klade důraz na nezávislost veřejnoprávních médií a jejich stabilní financování. Přímé financování ze státního rozpočtu je vnímáno jako rizikové z hlediska politického vlivu, nicméně EMFA explicitně nezakazuje žádný konkrétní model financování, pokud jsou zajištěny záruky redakční nezávislosti."
+    },
+    {
+      "text": "Pokud by byla částka tak, jak je navržena, nic z toho, co máme v memorandech, nemůže platit.",
+      "type": "citation",
+      "speaker": "Hynek Chudárek",
+      "affiliation": "Česká televize",
+      "timestamp": "23/08:15",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3245_highlight_01.jpg",
+      "context": "Tvrzení se týká ekonomické udržitelnosti veřejnoprávních médií při změně výše koncesionářských poplatků. Zda navržená částka pokryje závazky definované v memorandech, závisí na konkrétních výpočtech provozních nákladů a inflačních doložek, které jsou předmětem aktuálních vyjednávání mezi médii a zákonodárci."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Způsob projednání novely financování médií (hlasování v 4:36 ráno) byl kritizován jako 'noční blitzkrieg' a urážka demokracie.",
+      "speaker": "Opoziční poslanci",
+      "affiliation": null,
+      "timestamp": "12/06:06",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3245_controversy_00.jpg",
+      "context": "Hlasování v brzkých ranních hodinách je v Poslanecké sněmovně legální procesní postup, který se v minulosti již opakovaně vyskytl. Označení za 'noční blitzkrieg' je politickou interpretací opozice, nikoliv právní kategorií; fakticky jde o využití možnosti prodlouženého jednání sněmovny."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "poor",
+    "unintelligible_parts": true
+  },
+  "model_hint": "gemini-3.1-flash-lite",
+  "created_at": "2026-12-09T19:40:14"
+}
