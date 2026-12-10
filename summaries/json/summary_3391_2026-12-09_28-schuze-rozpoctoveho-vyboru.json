@@ -1,0 +1,131 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-10T02:28:26",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3391",
+    "name": "28. schůze Rozpočtového výboru",
+    "classification": "Jednání výborů",
+    "start_date": "2026-12-09T07:30",
+    "end_date": "2026-12-09T08:47",
+    "sources": [
+      "final/event_3391_2026-12-09_28-schuze-rozpoctoveho-vyboru.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5890",
+        "playback_start": "2026-12-09T07:29:57",
+        "from_sec": 3
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání 28. schůze Rozpočtového výboru bylo zaměřeno na projednání několika vládních návrhů zákonů v rámci garančního výboru, konkrétně sněmovních tisků č. 114, 218, 279 a 98. Cílem bylo zaujmout stanoviska k pozměňovacím a jiným návrhům podaným ve druhém čtení a připravit podklady pro třetí čtení v Poslanecké sněmovně.\n\nKromě legislativních tisků se výbor zabýval také schvalováním úprav platových řádů Národního bezpečnostního úřadu (NBÚ) a Nejvyššího kontrolního úřadu (NKÚ), které reagují na probíhající reformu odměňování ve státní správě. Závěr schůze byl věnován organizačním záležitostem, včetně plánování budoucích jednání a mezinárodních konferencí.",
+    "main_points": [
+      "**Neidentifikovaný řečník (předsedající)** — Zahájil schůzi, provedl hlasování o ověřovatelích a programu schůze. [1/00:03]",
+      "**Stanislav Kouba (Ministerstvo financí)** — Vyjadřoval se k technickým detailům pozměňovacích návrhů (např. k tisku 114 a 279), korigoval stanoviska ministerstva a vysvětloval implementační lhůty. [1/04:05]",
+      "**Jana Můrová (zpravodajka)** — Představovala procedury hlasování a jednotlivé pozměňovací návrhy k projednávaným tiskům. [1/04:05]",
+      "**Patrik Pařil (zpravodaj)** — Představoval pozměňovací návrhy k tisku 279 (zákon o účetnictví), obhajoval potřebu včasného navýšení hranic pro odpisování majetku. [1/26:05]",
+      "**Jana Filipovičová (poslankyně)** — Předkládala pozměňovací návrhy, dotazovala se na soulad transpozičních novel s daňovými balíčky. [1/18:10]",
+      "**Pavel Dvořák (NBÚ)** — Prezentoval návrh na úpravu platového řádu NBÚ v souvislosti s reformou odměňování. [1/46:06]",
+      "**Věra Kovářová (zpravodajka)** — Předkládala spravodajské zprávy k platovým řádům NBÚ a NKÚ. [1/48:15]",
+      "**Miloslav Kala (prezident NKÚ)** — Informoval o úpravě platového řádu NKÚ a avizoval potřebu přesunu prostředků z provozních výdajů do platů. [1/54:07]"
+    ],
+    "outcome": "Výbor přijal usnesení ke všem projednávaným sněmovním tiskům (114, 218, 279, 98), přičemž u většiny pozměňovacích návrhů následoval doporučení zpravodajů a Ministerstva financí. Byly schváleny nové platové řády pro NBÚ a NKÚ, které nabudou účinnosti v návaznosti na novelu zákoníku práce. Ohledně příští schůze (29. schůze) bylo dohodnuto, že se uskuteční příští týden (16. prosince).",
+    "notes": "Přepis obsahuje četné technické chyby (chybějící diakritika, useknutá slova, opakující se fráze). Části textu jsou nesrozumitelné, ale klíčové body lze z kontextu rekonstruovat."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Stanislav Kouba",
+        "person_id": "psp:person:2427",
+        "affiliation": "Ministerstvo financí"
+      },
+      {
+        "name": "Jana Můrová",
+        "person_id": "psp:person:7025",
+        "affiliation": null
+      },
+      {
+        "name": "Patrik Pařil",
+        "person_id": "psp:person:7031",
+        "affiliation": null
+      },
+      {
+        "name": "Jana Filipovičová",
+        "person_id": "psp:person:7004",
+        "affiliation": null
+      },
+      {
+        "name": "Pavel Dvořák",
+        "person_id": "psp:person:5546",
+        "affiliation": "NBÚ"
+      },
+      {
+        "name": "Věra Kovářová",
+        "person_id": "psp:person:6214",
+        "affiliation": null
+      },
+      {
+        "name": "Miloslav Kala",
+        "person_id": "psp:person:5298",
+        "affiliation": "NKÚ"
+      },
+      {
+        "name": "Vojtěch Munzar",
+        "person_id": "psp:person:6486",
+        "affiliation": null
+      }
+    ],
+    "parties": [],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Rozpočtový výbor",
+      "Ministerstvo financí",
+      "Národní bezpečnostní úřad",
+      "Nejvyšší kontrolní úřad"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Cílem úprav platového řádu je zlepšení platových podmínek zaměstnanců NBU tak, aby výše platových tarifů odpovídala nové koncepční úpravě.",
+      "type": "paraphrase",
+      "speaker": "Pavel Dvořák",
+      "affiliation": "NBÚ",
+      "timestamp": "1/47:01",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3391_highlight_00.jpg",
+      "context": "Platové tarify státních zaměstnanců se řídí zákonem č. 262/2006 Sb. (zákoník práce) a příslušnými nařízeními vlády. Úprava platového řádu v rámci NBÚ je v souladu s kompetencemi úřadu v rámci rozpočtové kapitoly, cílem je obvykle sladění s novými systemizačními požadavky."
+    },
+    {
+      "text": "Přesné finanční dopady bude podle důvodové zprávy možné vyčíslit až po nabytí účinnosti příslušné právní úpravy a provedení individuálních přepočtů platu zaměstnanců.",
+      "type": "paraphrase",
+      "speaker": "Věra Kovářová",
+      "affiliation": null,
+      "timestamp": "1/59:24",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3391_highlight_01.jpg",
+      "context": "Tvrzení odpovídá standardní legislativní praxi, kdy přesné dopady na státní rozpočet závisejí na konkrétním zařazení zaměstnanců do platových tříd a stupňů po nabytí účinnosti předpisu. Důvodové zprávy k zákonům často obsahují pouze kvalifikované odhady, nikoliv finální částky."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kontroverzní téma:** Automatické zkracování lhůt pro projednávání zákonů.\n- **Kdo:** Vojtěch Munzar (poslanec).\n- **Co:** Kritizoval praxi automatického zkracování lhůt, což vede k časovému tlaku a znemožňuje řádnou práci výborů.\n- **Proč:** Omezuje prostor pro analýzu návrhů a vytváří administrativní past.\n- **Čas:** 1/70:23",
+      "speaker": "Vojtěch Munzar",
+      "affiliation": null,
+      "timestamp": "1/70:23",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3391_controversy_00.jpg",
+      "context": "Zkracování lhůt pro projednávání zákonů (např. zkrácení lhůty mezi prvním a druhým čtením) je v Poslanecké sněmovně upraveno Jednacím řádem (zákon č. 90/1995 Sb.). Kritika poslance Munzara reflektuje dlouhodobou politickou debatu o kvalitě legislativního procesu, kdy časté využívání zkrácených lhůt omezuje prostor pro připomínkování a odbornou oponenturu ve výborech."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
