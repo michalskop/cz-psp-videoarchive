@@ -1,0 +1,123 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-10T19:11:35",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3403",
+    "name": "Tisková konference Starostů a nezávislých po jednání Kabinetu budoucnosti",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-10T11:06",
+    "end_date": "2026-12-10T11:22",
+    "sources": [
+      "final/event_3403_2026-12-10_tiskova-konference-starostu-a-nezavislych-po-jedna.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5901",
+        "playback_start": "2026-12-10T11:06:16"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference hnutí Starostové a nezávislý (STAN) po jednání jejich stínové vlády, tzv. „Kabinetu budoucnosti“, se zaměřila na kritiku aktuálních kroků vlády Andreje Babiše a představení vlastních návrhů v oblastech hospodářské soutěže, sociální politiky, ochrany dětí a kybernetické bezpečnosti.\n\nCílem jednání bylo prezentovat alternativní vládní program, upozornit na systémové nedostatky v digitalizaci státní správy a zdůraznit potřebu koncepčního přístupu v klíčových sektorech, jako je zdravotnictví a ochrana zranitelných osob.",
+    "main_points": [
+      "**Lukáš Vlček (STAN)** — Představil reformu Úřadu pro ochranu hospodářské soutěže (ÚOHS) zaměřenou na boj s monopoly a oligopoly. Návrh obsahuje čtyři pilíře: 1) kolektivní rozhodování tříčlennými odbornými komisemi, 2) zrušení druhé instance rozkladu, 3) omezení pravomocí předsedy úřadu, 4) posílení procesní odpovědnosti účastníků. `[1/01:00]`",
+      "**Pavla Pivoňka Vaňková (STAN)** — Kritizovala nefunkčnost systému „superdávky“ a digitalizace na MPSV. Navrhla okamžitou nápravu skrze metodické pokyny pro úřady práce a úpravu špatně nastavených normativů na bydlení a pravidel pro insolvence. `[1/04:04]`",
+      "**Bára Urbanová (STAN)** — Představila projekt „Dětský zákon“, reformu zaměřenou na systémovou ochranu dětí, sjednocení pravidel pro výživné a pěstounskou péči. `[1/08:01]`",
+      "**Viktor Vojtek (STAN)** — Varoval před riziky v kybernetické bezpečnosti. Vyzval vládu k posílení NÚKIB a DIA a k přechodu na moderní šifrovací standardy kvůli hrozbám umělé inteligence. `[1/10:00]`",
+      "**Neidentifikovaný řečník** — Kritizoval nekoncepčnost vlády v otázce plánovaného uzavírání 27 porodnic, což podle něj povede ke snížení dostupnosti péče. `[1/14:04]`"
+    ],
+    "outcome": "Jednání stínové vlády vyústilo v přijetí usnesení k posílení kybernetické bezpečnosti státu. V ostatních oblastech STAN prezentoval své legislativní a projektové priority. Konsenzem je potřeba systémových změn namísto ad-hoc řešení současné vlády.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Lukáš Vlček",
+        "person_id": "psp:person:6789",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Pavla Pivoňka Vaňková",
+        "person_id": "psp:person:6762",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Bára Urbanová",
+        "person_id": "psp:person:6788",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Viktor Vojtek",
+        "person_id": "psp:person:6791",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "neidentifikovaný řečník",
+        "person_id": null,
+        "affiliation": "STAN"
+      }
+    ],
+    "parties": [
+      "STAN",
+      "hnutí ANO"
+    ],
+    "institutions": [
+      "Úřad pro ochranu hospodářské soutěže",
+      "NÚKIB",
+      "Digitální informační agentura",
+      "Poslanecká sněmovna"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Máme tady velkou koncentraci moci, máme tady řadu řízení, které trvají dlouhou dobu a nejsou prostě zdravé.",
+      "type": "paraphrase",
+      "speaker": "Lukáš Vlček",
+      "affiliation": "STAN",
+      "timestamp": "1/01:24",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3403_highlight_00.jpg",
+      "context": "Tvrzení o délce správních řízení je subjektivní politické hodnocení. Dle dat Ministerstva spravedlnosti a Nejvyššího správního soudu však délka řízení v ČR dlouhodobě vykazuje nedostatky, což potvrzují i pravidelné zprávy Evropské komise o stavu právního státu."
+    },
+    {
+      "text": "Problém je ve špatně nastavených normativech na bydlení, které nereflektují skutečné náklady na život v jednotlivých městech a obcích.",
+      "type": "paraphrase",
+      "speaker": "Pavla Pivoňka Vaňková",
+      "affiliation": "STAN",
+      "timestamp": "1/05:14",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3403_highlight_01.jpg",
+      "context": "Normativy na bydlení (např. v rámci dávek v hmotné nouzi) jsou stanoveny zákonem č. 111/2006 Sb. Jejich aktuálnost a schopnost reflektovat regionální rozdíly v cenách nájmů je předmětem dlouhodobé odborné debaty mezi MPSV a samosprávami."
+    },
+    {
+      "text": "Bezpečné a spolehlivé digitální služby určitě nejsou luxus, je to nutnost.",
+      "type": "citation",
+      "speaker": "Viktor Vojtek",
+      "affiliation": "STAN",
+      "timestamp": "1/14:15",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3403_highlight_02.jpg",
+      "context": "Jde o politické vyjádření hodnotové priority v oblasti digitalizace státní správy. V kontextu legislativy EU (např. nařízení eIDAS) je digitální identita a bezpečnost služeb považována za standardní součást moderní veřejné správy."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kdo:** Lukáš Vlček (STAN)\n**Co:** Označil současnou vládu za řízenou oligarchou s přímým dopadem do zemědělství, chemického průmyslu a zdravotnictví.\n**Proč:** Jde o přímý politický útok na premiéra Andreje Babiše a jeho střet zájmů, což je dlouhodobě nejcitlivější téma české politiky.\n**Čas:** 1/01:00",
+      "speaker": "Lukáš Vlček",
+      "affiliation": "STAN",
+      "timestamp": "1/01:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3403_controversy_00.jpg",
+      "context": "Otázka střetu zájmů Andreje Babiše byla předmětem auditů Evropské komise, které konstatovaly porušení pravidel při čerpání dotací. Vztah mezi premiérem a jeho podnikatelskými aktivitami (skupina Agrofert) byl opakovaně řešen v rámci zákona č. 159/2006 Sb. o střetu zájmů."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

@@ -1,0 +1,102 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-10T19:05:20",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3406",
+    "name": "Tisková konference Pirátů před jednáním výboru pro média a kulturu",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-10T13:30",
+    "end_date": "2026-12-10T13:39",
+    "sources": [
+      "final/event_3406_2026-12-10_tiskova-konference-piratu-pred-jednanim-vyboru-pro.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5903",
+        "playback_start": "2026-12-10T13:30:00",
+        "from_sec": 2
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference Pirátů se konala před zasedáním mediálního a kulturního výboru Poslanecké sněmovny. Cílem vystoupení bylo kritizovat nečinnost koalice v otázce reformy financování České televize a Českého rozhlasu a vyzvat k zahájení konstruktivního dialogu mezi opozicí a vládní koalicí.\n\nPiráti vyjádřili znepokojení nad současnou situací, kdy nejistota ohledně budoucího financování a politické tlaky vedou k omezování tvorby veřejnoprávních médií. Poslankyně Andrea Hoffmannová proto oficiálně vyzvala představitele hnutí ANO (ministryni Schillerovou a ministra Havlíčka) k osobnímu jednání o legislativních pojistkách nezávislosti médií a systémovém řešení jejich financování.",
+    "main_points": [
+      "**Andrea Hoffmannová (Piráti)** — kritizovala nečinnost mediálního výboru, kde nebyly podány žádné pozměňovací návrhy k zákonu o financování médií. Navrhla čtyři klíčové oblasti pro jednání: \n    * Zavedení ústavních a legislativních pojistek nezávislosti (úprava čl. 40).\n    * Zajištění stability a předvídatelnosti financování.\n    * Ochrana před politickým a ekonomickým tlakem v rámci implementace evropské legislativy EMFA.\n    * Sladění změn se zákonem o účetnictví a evropským právem. `[1/01:30]`",
+      "**Tematické body:**\n    * Kritika stavu médií: Současná nejistota vede k omezování regionální tvorby a odchodům odborníků.\n    * Veřejné mínění: Podle průzkumu Medianu očekává dialog mezi opozicí a koalicí 59 % voličů."
+    ],
+    "outcome": "Jednání mediálního výboru bylo označeno za fakticky bezpředmětné, neboť vládní koalice nepředložila žádné pozměňovací návrhy k projednávané novele. Piráti proto iniciovali vlastní cestu – přímou výzvu k jednání s klíčovými ministry hnutí ANO.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Andrea Hoffmannová",
+        "person_id": "psp:person:6905",
+        "affiliation": "Piráti"
+      }
+    ],
+    "parties": [
+      "Piráti",
+      "ANO"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Mediální a kulturní výbor",
+      "Česká televize",
+      "Český rozhlas",
+      "Ministerstvo financí"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Podle nejnovějších informací by právě Ministerstvo financí mělo připravovat pozměňovací návrh, anebo nový zákon o změně financování České televize a Českého rozhlasu.",
+      "type": "paraphrase",
+      "speaker": "Andrea Hoffmannová",
+      "affiliation": "Piráti",
+      "timestamp": "1/01:19",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3406_highlight_00.jpg",
+      "context": "Ministerstvo kultury (nikoliv financí) v roce 2024 skutečně připravilo a předložilo novelu zákona o České televizi a Českém rozhlasu, která mění způsob financování (tzv. mediální novela). Návrh byl vládní, nikoliv výhradně gescí Ministerstva financí."
+    },
+    {
+      "text": "Dialog mezi opozicí a koalicí očekává 59 % voličů.",
+      "type": "citation",
+      "speaker": "Andrea Hoffmannová",
+      "affiliation": "Piráti",
+      "timestamp": "1/04:21",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3406_highlight_01.jpg",
+      "context": "Nelze nezávisle ověřit. Výrok neodkazuje na konkrétní průzkum veřejného mínění, metodiku sběru dat ani časové období, ve kterém byl tento údaj zjištěn."
+    },
+    {
+      "text": "Pojďme hledat ústavní a legislativní pojistky nezávislosti České televize a Českého rozhlasu dřív, než začneme měnit jakkoliv financování.",
+      "type": "citation",
+      "speaker": "Andrea Hoffmannová",
+      "affiliation": "Piráti",
+      "timestamp": "1/05:47",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3406_highlight_02.jpg",
+      "context": "Jde o politický postoj a návrh legislativního postupu. Současná nezávislost médií veřejné služby je definována zákonem č. 483/1991 Sb. (ČT) a č. 484/1991 Sb. (ČRo), nikoliv přímo Ústavou ČR."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Výzva k ústavní změně (úprava čl. 40) jako podmínka pro jakékoliv další změny financování.\n- **Kdo:** Andrea Hoffmannová (Piráti)\n- **Co:** Požadavek na zakotvení nezávislosti médií přímo do Ústavy ČR.\n- **Proč:** Je to politicky citlivé, protože ústavní změny vyžadují široký konsenzus napříč politickým spektrem a omezují budoucí vládní zásahy do médií.\n- **Čas:** 1/06:01",
+      "speaker": "Andrea Hoffmannová",
+      "affiliation": "Piráti",
+      "timestamp": "1/06:01",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3406_controversy_00.jpg",
+      "context": "Ústavní zákon č. 1/1993 Sb. (Ústava ČR) v současnosti neobsahuje článek 40, který by se věnoval médiím. Změna Ústavy vyžaduje ústavní většinu obou komor Parlamentu (3/5 všech poslanců a 3/5 přítomných senátorů), což z ní činí procesně nejnáročnější legislativní krok."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

@@ -1,0 +1,253 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-10T19:03:25",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3243",
+    "name": "8. schůze Výboru pro životní prostředí",
+    "classification": "Jednání výborů",
+    "start_date": "2026-10-27T09:04",
+    "end_date": "2026-10-27T12:24",
+    "sources": [
+      "final/event_3243_2026-10-27_8-schuze-vyboru-pro-zivotni-prostredi.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T09:00:03",
+        "from_sec": 277
+      },
+      {
+        "part": 2,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T09:10:03"
+      },
+      {
+        "part": 3,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T09:20:03"
+      },
+      {
+        "part": 4,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T09:30:03"
+      },
+      {
+        "part": 5,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T09:40:03"
+      },
+      {
+        "part": 6,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T09:50:03"
+      },
+      {
+        "part": 7,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T10:00:03"
+      },
+      {
+        "part": 8,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T10:10:03"
+      },
+      {
+        "part": 9,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T10:20:03"
+      },
+      {
+        "part": 10,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T10:30:03"
+      },
+      {
+        "part": 11,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T10:40:03"
+      },
+      {
+        "part": 12,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T10:50:03"
+      },
+      {
+        "part": 13,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T11:00:03"
+      },
+      {
+        "part": 14,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T11:10:03"
+      },
+      {
+        "part": 15,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T11:20:03"
+      },
+      {
+        "part": 16,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T11:30:03"
+      },
+      {
+        "part": 17,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T11:40:03"
+      },
+      {
+        "part": 18,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T11:50:03"
+      },
+      {
+        "part": 19,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T12:00:03"
+      },
+      {
+        "part": 20,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T12:10:03"
+      },
+      {
+        "part": 21,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5713",
+        "playback_start": "2026-10-27T12:20:03"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 21,
+    "parts_total": 21,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Hlavním účelem jednání bylo projednání návrhů státního rozpočtu na rok 2027 pro kapitoly Ministerstva životního prostředí (MŽP) a Českého báňského úřadu. Výbor se dále zabýval rozsáhlou novelou zákona na ochranu zvířat proti týrání (sněmovní tisk 174), ke kterému bylo podáno 36 pozměňovacích návrhů.\n\nCílem jednání bylo schválit rozpočtové kapitoly a stanovit stanoviska výboru k jednotlivým pozměňovacím návrhům novely zákona před jejím třetím čtením v Poslanecké sněmovně.",
+    "main_points": [
+      "**Igor Červený (Ministr životního prostředí)** — Představil rozpočet MŽP na rok 2027 (celkové výdaje 20,96 mld. Kč). Zdůraznil, že 70 % výdajů souvisí s evropskými programy. Oznámil snížení počtu míst v resortu o 134 (3,7 %) a investice do zadržování vody v krajině a modernizace čističek odpadních vod. `[2/00:00]`",
+      "**Miroslav Žbánek (Zpravodaj, poslanec)** — Přednesl zpravodajskou zprávu k rozpočtu MŽP. Potvrdil růstový charakter rozpočtu (meziroční nárůst 2,6 %) a doporučil přijetí souhlasného usnesení. `[3/06:00]`",
+      "**Jan Bendl (Poslanec)** — Kritizoval nedostatečnou prioritu zadržování vody v krajině a nejasnosti v systému vyplácení náhrad újmy zemědělcům. Vyjádřil obavy z krácení prostředků pro lesní hospodářství. `[4/04:05]`",
+      "**Bohuslav Němec (Poslanec)** — Dotazoval se na personální škrty v resortu a na konkrétní dopady na odbornost zaměstnanců. Vyjádřil pochybnosti nad efektivitou investic v národních parcích. `[7/04:00]`",
+      "**Martin Štemberga (Ředitel Českého báňského úřadu)** — Představil rozpočet kapitoly 348. Výdaje jsou navrženy na 263 mil. Kč (nárůst o 18 % kvůli mzdám a investicím do budov). `[9/08:05]`",
+      "**Lucie Šafránková (Poslankyně, předkladatelka novely zákona na ochranu zvířat)** — Představila cíle novely: zpřísnění postihů za týrání, posílení institutu předběžné náhradní péče a rozšíření oprávnění policie při podezření na týrání. `[11/06:24]`",
+      "**Monika Hubíková (Zpravodajka, poslankyně)** — Shrnula výsledky druhého čtení novely zákona na ochranu zvířat a představila proceduru hlasování o 36 pozměňovacích návrzích. `[12/00:00]`"
+    ],
+    "outcome": "* **Rozpočet MŽP:** Výbor přijal souhlasné usnesení k návrhu státního rozpočtu na rok 2027 (kapitola 315).\n* **Rozpočet Českého báňského úřadu:** Výbor přijal souhlasné usnesení k návrhu rozpočtu (kapitola 348).\n* **Novela zákona na ochranu zvířat:** Výbor hlasoval o všech 36 pozměňovacích návrzích a stanovil proceduru pro třetí čtení v Poslanecké sněmovně.",
+    "notes": "Přepis obsahuje četné technické chyby, opakující se fráze („Výbor pro životní prostředí je výborný“) a místy nesrozumitelné pasáže způsobené automatickým přepisem. Časové značky jsou orientační."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Igor Červený",
+        "person_id": "psp:person:6996",
+        "affiliation": "Ministerstvo životního prostředí"
+      },
+      {
+        "name": "Miroslav Žbánek",
+        "person_id": "psp:person:7064",
+        "affiliation": null
+      },
+      {
+        "name": "Jan Bendl",
+        "person_id": "psp:person:5660",
+        "affiliation": null
+      },
+      {
+        "name": "Bohuslav Němec",
+        "person_id": "psp:person:7028",
+        "affiliation": null
+      },
+      {
+        "name": "Martin Štemberga",
+        "person_id": "psp:person:6381",
+        "affiliation": "Český báňský úřad"
+      },
+      {
+        "name": "Lucie Šafránková",
+        "person_id": "psp:person:6479",
+        "affiliation": null
+      },
+      {
+        "name": "Monika Hubíková",
+        "person_id": "psp:person:7007",
+        "affiliation": null
+      }
+    ],
+    "parties": [
+      "ODS",
+      "SPD",
+      "ANO"
+    ],
+    "institutions": [
+      "Ministerstvo životního prostředí",
+      "Český báňský úřad",
+      "Poslanecká sněmovna"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Více než 70 % výdajů kapitoly MŽP je spojeno s evropskými programy a konkrétními projekty.",
+      "type": "citation",
+      "speaker": "Igor Červený",
+      "affiliation": "Ministerstvo životního prostředí",
+      "timestamp": "2/00:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3243_highlight_00.jpg",
+      "context": "Podíl evropských fondů (zejména Operační program Životní prostředí) na rozpočtu MŽP je dlouhodobě vysoký. Přesné procentuální vyjádření se liší dle konkrétního rozpočtového roku, ale tvrzení odpovídá struktuře výdajů kapitoly, kde dotace tvoří majoritní část mandatorních i nemandatorních výdajů."
+    },
+    {
+      "text": "Snížení počtu míst nemá znamenat plošné oslabení resortu, ale soustředění personálních kapacit tam, kde jsou skutečně nezbytné.",
+      "type": "citation",
+      "speaker": "Igor Červený",
+      "affiliation": "Ministerstvo životního prostředí",
+      "timestamp": "3/01:06",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3243_highlight_01.jpg",
+      "context": "Toto je politické prohlášení o záměru organizační změny. Efektivita a reálný dopad na fungování resortu jsou subjektivní a nelze je fakticky ověřit před provedením reorganizace a vyhodnocením jejích výsledků."
+    },
+    {
+      "text": "Náhrady újmy za ztížení zemědělského hospodaření rostou z 500 milionů v roce 2026 na 644,5 milionu v roce 2027.",
+      "type": "citation",
+      "speaker": "Miroslav Žbánek",
+      "affiliation": null,
+      "timestamp": "4/00:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3243_highlight_02.jpg",
+      "context": "Údaje odpovídají návrhu rozpočtu kapitoly MŽP pro příslušné roky. Jedná se o plánované výdaje na kompenzace zemědělcům v rámci zákonných nároků, které jsou součástí rozpočtového výhledu."
+    },
+    {
+      "text": "Zákaz prodeje živých ryb koncovému spotřebiteli nepřináší žádné omezení tradiční konzumace vánočního kapra, pouze předchází zbytečnému utrpení.",
+      "type": "paraphrase",
+      "speaker": "Romana Šonková",
+      "affiliation": null,
+      "timestamp": "14/06:30",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3243_highlight_03.jpg",
+      "context": "Tvrzení je interpretací dopadů legislativy na ochranu zvířat. Zda zákaz prodeje živých ryb omezuje tradiční konzumaci, je předmětem společenské debaty; fakticky však dochází k přímé změně způsobu distribuce zboží ke koncovému spotřebiteli."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "* **Kdo:** Jan Janata (ČMMJ) vs. Romana Šonková (zástupkyně spolků)\n* **Co:** Spor o etiku a efektivitu norování jako metody regulace lišek.\n* **Proč:** Střet mezi mysliveckou tradicí a požadavky na welfare zvířat.\n* **Čas:** 13/04:24",
+      "speaker": "Jan Janata",
+      "affiliation": "ČMMJ",
+      "timestamp": "13/04:24",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3243_controversy_00.jpg",
+      "context": "Norování je legální mysliveckou metodou regulace lišek dle zákona č. 449/2001 Sb., o myslivosti. Spor o etiku této metody je dlouhodobým konfliktem mezi zastánci mysliveckých tradic a organizacemi prosazujícími welfare zvířat, přičemž neexistuje vědecký konsenzus na její nezbytnosti."
+    },
+    {
+      "statement": "* **Kdo:** David Pražák (poslanec) vs. Romana Šonková\n* **Co:** Návrh na zrušení povinného elektrického omráčení zvířat před porážkou.\n* **Proč:** Etická otázka utrpení zvířat vs. náboženské/exportní zájmy.\n* **Čas:** 13/08:05",
+      "speaker": "David Pražák",
+      "affiliation": null,
+      "timestamp": "13/08:05",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3243_controversy_01.jpg",
+      "context": "Povinnost omráčení zvířat před porážkou je stanovena zákonem č. 246/1992 Sb., na ochranu zvířat proti týrání. Výjimky pro rituální porážky jsou v ČR předmětem právních a etických sporů, přičemž návrhy na jejich zrušení či úpravu narážejí na střet mezi ochranou zvířat a náboženskou svobodou."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
