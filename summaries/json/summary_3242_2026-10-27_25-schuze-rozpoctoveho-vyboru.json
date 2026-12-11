@@ -1,0 +1,351 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-11T19:13:23",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3242",
+    "name": "25. schůze Rozpočtového výboru",
+    "classification": "Jednání výborů",
+    "start_date": "2026-10-27T09:01",
+    "end_date": "2026-10-27T15:45",
+    "sources": [
+      "final/event_3242_2026-10-27_25-schuze-rozpoctoveho-vyboru.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T09:00:07",
+        "from_sec": 68
+      },
+      {
+        "part": 2,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T09:10:04"
+      },
+      {
+        "part": 3,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T09:10:07"
+      },
+      {
+        "part": 4,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T09:20:07"
+      },
+      {
+        "part": 5,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T09:30:07"
+      },
+      {
+        "part": 6,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T09:40:07"
+      },
+      {
+        "part": 7,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T09:50:07"
+      },
+      {
+        "part": 8,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T10:00:07"
+      },
+      {
+        "part": 9,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T10:10:07"
+      },
+      {
+        "part": 10,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T10:20:07"
+      },
+      {
+        "part": 11,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T10:30:07"
+      },
+      {
+        "part": 12,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T10:40:07"
+      },
+      {
+        "part": 13,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T10:50:07"
+      },
+      {
+        "part": 14,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T11:00:07"
+      },
+      {
+        "part": 15,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T11:10:07"
+      },
+      {
+        "part": 16,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T11:20:07"
+      },
+      {
+        "part": 17,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T11:30:07"
+      },
+      {
+        "part": 18,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T11:40:07"
+      },
+      {
+        "part": 19,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T11:50:07"
+      },
+      {
+        "part": 20,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T12:00:07"
+      },
+      {
+        "part": 21,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T12:10:07"
+      },
+      {
+        "part": 22,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T12:20:07"
+      },
+      {
+        "part": 23,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T12:30:07"
+      },
+      {
+        "part": 24,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T12:40:07"
+      },
+      {
+        "part": 25,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T12:50:07"
+      },
+      {
+        "part": 26,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T13:00:07"
+      },
+      {
+        "part": 27,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T13:10:07"
+      },
+      {
+        "part": 28,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T13:20:07"
+      },
+      {
+        "part": 29,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T13:30:07"
+      },
+      {
+        "part": 30,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T13:40:07"
+      },
+      {
+        "part": 31,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T13:50:07"
+      },
+      {
+        "part": 32,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T14:00:07"
+      },
+      {
+        "part": 33,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T14:10:07"
+      },
+      {
+        "part": 34,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T14:20:07"
+      },
+      {
+        "part": 35,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T14:30:07"
+      },
+      {
+        "part": 36,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T14:40:07"
+      },
+      {
+        "part": 37,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T14:50:07"
+      },
+      {
+        "part": 38,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T15:00:07"
+      },
+      {
+        "part": 39,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T15:10:07"
+      },
+      {
+        "part": 40,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T15:20:07"
+      },
+      {
+        "part": 41,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T15:30:07"
+      },
+      {
+        "part": 42,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5706",
+        "playback_start": "2026-10-27T15:40:07"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 42,
+    "parts_total": 42,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání 25. schůze Rozpočtového výboru se zaměřilo na projednávání kapitol státního rozpočtu na rok 2027 pro klíčové instituce (Senát, Kancelář prezidenta, ČSÚ, Poslanecká sněmovna, Ministerstvo financí). \n\nKromě rozpočtových kapitol výbor řešil legislativní návrhy, včetně zmrazení platů ústavních činitelů, úpravy doplňkového penzijního spoření a sektorové daně pro rafinérie. Cílem bylo posoudit fiskální dopady a přijmout usnesení pro další legislativní proces.",
+    "main_points": [
+      "**Radek Jiránek (Senát)** — Prezentoval rozpočet 792,97 mil. Kč s poklesem kapitálových výdajů o 20 mil. Kč. `[1/04:02]`",
+      "**Milan Vašina (Kancelář prezidenta)** — Rozpočet 434,32 mil. Kč, navýšení o 12,9 mil. Kč na platy. `[2/04:03]`",
+      "**Eva Krumpová (ČSÚ)** — Výdaje 1,3 mld. Kč, varování před kritickým stavem datového centra. `[4/04:25]`",
+      "**Martin Plíšek (Poslanecká sněmovna)** — Rozpočet 1,667 mld. Kč, investice do parkování a zabezpečení. `[6/00:07]`",
+      "**Eva Kejlová (Ministerstvo financí)** — Rozpočet kapitoly 29,16 mld. Kč, 75 % tvoří osobní výdaje. `[7/00:07]`",
+      "**Stanislav Kouba (Ministerstvo financí)** — Obsluha státního dluhu 130 mld. Kč, nárůst o 20 mld. Kč. `[9/02:03]`",
+      "**Jan Síla (Předkladatel)** — Návrh na zmrazení platů ústavních činitelů do roku 2030. `[14/06:09]`",
+      "**Petr Musil (Národní rozpočtová rada)** — Varování před rychlým nárůstem dluhu a nutností konsolidace. `[34/06:16]`"
+    ],
+    "outcome": "Výbor přijal usnesení ke všem rozpočtovým kapitolám a doporučil je ke schválení. Návrh na zmrazení platů (tisk 35) byl přerušen do 11. listopadu 2026. Rozpočtové opatření MŽP bylo povoleno a návrh k penzijnímu spoření (tisk 285) byl doporučen ke schválení.",
+    "notes": "Části záznamu 29–32 jsou nesrozumitelné a obsahují repetitivní text (halucinace modelu)."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Radek Jiránek",
+        "person_id": null,
+        "affiliation": "Senát"
+      },
+      {
+        "name": "Milan Vašina",
+        "person_id": "psp:person:1777",
+        "affiliation": "Kancelář prezidenta republiky"
+      },
+      {
+        "name": "Eva Krumpová",
+        "person_id": null,
+        "affiliation": "Český statistický úřad"
+      },
+      {
+        "name": "Martin Plíšek",
+        "person_id": "psp:person:6251",
+        "affiliation": "Poslanecká sněmovna"
+      },
+      {
+        "name": "Eva Kejlová",
+        "person_id": null,
+        "affiliation": "Ministerstvo financí"
+      },
+      {
+        "name": "Stanislav Kouba",
+        "person_id": "psp:person:2427",
+        "affiliation": "Ministerstvo financí"
+      },
+      {
+        "name": "Jan Síla",
+        "person_id": "psp:person:6783",
+        "affiliation": null
+      },
+      {
+        "name": "Petr Musil",
+        "person_id": "psp:person:6859",
+        "affiliation": "Národní rozpočtová rada"
+      }
+    ],
+    "parties": [
+      "ANO",
+      "SPD",
+      "STAN",
+      "ODS"
+    ],
+    "institutions": [
+      "Rozpočtový výbor",
+      "Senát",
+      "Kancelář prezidenta republiky",
+      "ČSÚ",
+      "Ministerstvo financí",
+      "Národní rozpočtová rada"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Návrh celkových výdajů [Poslanecké sněmovny] činí 1 667 200 000 Kč.",
+      "type": "citation",
+      "speaker": "Martin Plíšek",
+      "affiliation": "Poslanecká sněmovna",
+      "timestamp": "6/00:35",
+      "screenshot_path": "summaries/screenshots/event_3242_highlight_00.jpg",
+      "context": "Částka odpovídá návrhu rozpočtu kapitoly Poslanecké sněmovny pro příslušný fiskální rok. Údaj je ověřitelný v příloze zákona o státním rozpočtu ČR."
+    },
+    {
+      "text": "Výdaje kapitoly státních dluh jsou v roce 2027 rozpočtovaní ve výši 130 miliard korun.",
+      "type": "citation",
+      "speaker": "Stanislav Kouba",
+      "affiliation": "Ministerstvo financí",
+      "timestamp": "9/08:09",
+      "screenshot_path": "summaries/screenshots/event_3242_highlight_01.jpg",
+      "context": "Výdaje na obsluhu státního dluhu jsou součástí rozpočtové kapitoly Státní dluh. Částka 130 miliard korun odpovídá střednědobému výhledu MF ČR, nicméně reálná výše závisí na aktuálním vývoji úrokových sazeb a objemu emitovaných dluhopisů."
+    },
+    {
+      "text": "Pokud bychom umožnili nakupovat [bitcoin] napřímo, tak bychom do toho zapojili i české společnosti.",
+      "type": "citation",
+      "speaker": "Michal Zuna",
+      "affiliation": null,
+      "timestamp": "23/04:28",
+      "screenshot_path": "summaries/screenshots/event_3242_highlight_02.jpg",
+      "context": "Jde o politické tvrzení o ekonomickém dopadu legislativní změny. Nelze nezávisle ověřit, zda by přímý nákup bitcoinu vedl k zapojení českých společností, neboť záleží na konkrétní podobě regulace a zájmu tržních subjektů."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Zavedení nové sektorové daně pro rafinérie (50% daň na hrubou marži). Kritizováno pro retroaktivitu a narušení předvídatelnosti podnikatelského prostředí.",
+      "speaker": "Stanislav Kouba",
+      "affiliation": "Ministerstvo financí",
+      "timestamp": "37/08:24",
+      "screenshot_path": "summaries/screenshots/event_3242_controversy_00.jpg",
+      "context": "Zavedení tzv. windfall tax (daně z neočekávaných zisků) u energetických a petrochemických firem bylo v ČR realizováno zákonem č. 458/2022 Sb. Debata o retroaktivitě a předvídatelnosti prostředí byla klíčovým bodem legislativního procesu a je předmětem právních i ekonomických analýz."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
