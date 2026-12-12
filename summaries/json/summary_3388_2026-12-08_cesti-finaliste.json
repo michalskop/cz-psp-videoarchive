@@ -1,0 +1,133 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-12T19:43:53",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3388",
+    "name": "Čeští finalisté",
+    "classification": "Seminář",
+    "start_date": "2026-12-08T17:37",
+    "end_date": "2026-12-08T19:40",
+    "sources": [
+      "final/event_3388_2026-12-08_cesti-finaliste.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5886",
+        "playback_start": "2026-12-08T17:37:16",
+        "from_sec": 4
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Seminář se zaměřil na problematiku českých výrobních firem, které autoři označují jako „finalisty“ – tedy podniky s vlastními finálními výrobky, vývojem a přímým kontaktem se zákazníkem. Cílem bylo upozornit na strukturální problémy české ekonomiky, která je podle řečníků příliš závislá na zahraničním kapitálu a subdodavatelském modelu.\n\nÚčastníci představili tzv. „Desatero Svatopluku“, soubor opatření pro posílení ekonomické suverenity ČR. Diskuse se věnovala nutnosti podpory domácího kapitálu, revizi energetické politiky, snižování administrativní zátěže a nutnosti změny hospodářské strategie státu směrem k podpoře firem s vysokou přidanou hodnotou.",
+    "main_points": [
+      "**Tomáš Doležal (poslanec)** — Iniciátor akce, zdůraznil potřebu boje proti nevhodným regulacím EU a podporu českých podnikatelů. `[1/00:04]`",
+      "**Jan Sechter (náměstek MPO)** — Upozornil na rizika přeregulovanosti EU a nutnost kultivovat schopnost vyrábět. `[1/02:04]`",
+      "**Ilona Švihlíková (Svatopluk)** — Představila „Desatero Svatopluku“. Varovala před odlivem zisků a závislostí na zahraničních vládách. `[1/09:00]`",
+      "**Martin Pecina (Vácelo Group)** — Definoval českou firmu jako subjekt s českým vlastníkem. Navrhl revizi těžebních limitů a návrat strategických aktiv pod kontrolu státu. `[1/25:08]`",
+      "**Ladislav Werner (Soma)** — Kritizoval „subdodavatelský model“ ČR, který vede k nízkým mzdám a úpadku školství. `[1/47:15]`",
+      "**Vít Panocha (Vřídlo)** — Představil družstevní model jako stabilní formu podnikání a zdůraznil význam zaměstnávání osob se zdravotním postižením. `[1/72:04]`",
+      "**Zástupce Pekarství Sázavan** — Prezentoval úspěch rodinné firmy, která sází na vlastní síť prodejen a regionální podporu. `[1/90:00]`"
+    ],
+    "outcome": "Jednání vyústilo v konsenzus o nutnosti prosazovat „český národní zájem“ v hospodářské politice. Účastníci se shodli na potřebě systémové podpory firem s vlastním finálním výrobkem a na nutnosti pokračovat v tlaku na vládu a zákonodárce prostřednictvím „Desatera Svatopluku“.",
+    "notes": "Přepis obsahuje opakující se halucinace (např. „Představující se na vývoji“), které byly pro účely shrnutí ignorovány."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Tomáš Doležal",
+        "person_id": "psp:person:7001",
+        "affiliation": "Poslanecká sněmovna"
+      },
+      {
+        "name": "Jan Sechter",
+        "person_id": null,
+        "affiliation": "Ministerstvo průmyslu a obchodu"
+      },
+      {
+        "name": "Ilona Švihlíková",
+        "person_id": null,
+        "affiliation": "Spolek Svatopluk"
+      },
+      {
+        "name": "Martin Pecina",
+        "person_id": "psp:person:5183",
+        "affiliation": "Vácelo Group"
+      },
+      {
+        "name": "Ladislav Werner",
+        "person_id": "psp:person:1319",
+        "affiliation": "Soma"
+      },
+      {
+        "name": "Vít Panocha",
+        "person_id": null,
+        "affiliation": "Vřídlo"
+      },
+      {
+        "name": "Zástupce Pekarství Sázavan",
+        "person_id": null,
+        "affiliation": "Pekarství Sázavan"
+      }
+    ],
+    "parties": [
+      "Svatopluk"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Ministerstvo průmyslu a obchodu"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "My jsme odstoková ekonomika a děláme příliš málo na to, abychom tu hodnotu, která je u nás vytvořena, zadrželi.",
+      "type": "paraphrase",
+      "speaker": "Ilona Švihlíková",
+      "affiliation": "Spolek Svatopluk",
+      "timestamp": "1/15:07",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3388_highlight_00.jpg",
+      "context": "Tvrzení o „odtokové ekonomice“ je interpretací ekonomického modelu ČR, kde vysoký podíl zisků zahraničních firem odtéká formou dividend do zahraničí. Podle dat ČNB a ČSÚ skutečně ČR vykazuje dlouhodobě vysoký odliv prvotních důchodů, což je předmětem odborné debaty o přidané hodnotě české ekonomiky."
+    },
+    {
+      "text": "Když začneme těžit na severu Čech litium a budeme vyvážet rudu, tak jsme šílenci.",
+      "type": "citation",
+      "speaker": "Martin Pecina",
+      "affiliation": "Vácelo Group",
+      "timestamp": "1/39:17",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3388_highlight_01.jpg",
+      "context": "Těžba lithia na Cínovci je v plánu jako hlubinná těžba, nikoliv povrchová. Strategie státu (MPO ČR) počítá s podporou zpracování lithia v ČR (např. výroba baterií), aby se předešlo pouhému vývozu suroviny, což je v souladu s vládní surovinovou politikou."
+    },
+    {
+      "text": "Česká republika je země tisíců subdodavatelů, málo vzdělanou pracovní sílu, proto potřebujete nekvalifikovaná pracovní místa.",
+      "type": "citation",
+      "speaker": "Ladislav Werner",
+      "affiliation": "Soma",
+      "timestamp": "1/56:23",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3388_highlight_02.jpg",
+      "context": "Tvrzení o „málo vzdělané pracovní síle“ je v rozporu s daty Eurostatu a OECD, které ČR dlouhodobě řadí mezi země s jednou z nejnižších měr nezaměstnanosti a vysokým podílem obyvatel se středoškolským vzděláním. Struktura ekonomiky je sice silně orientována na subdodavatelské řetězce, ale podíl nekvalifikovaných míst je limitován nedostatkem pracovních sil na trhu práce."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kontroverzní návrh:** Martin Pecina navrhl prolomení těžebních limitů uhlí a revizi chráněných ložiskových území. Jde o politicky citlivé téma střetu mezi energetickou bezpečností a ekologickými závazky.",
+      "speaker": "Martin Pecina",
+      "affiliation": "Vácelo Group",
+      "timestamp": "1/38:05",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3388_controversy_00.jpg",
+      "context": "Prolomení těžebních limitů je dlouhodobě politicky kontroverzní téma; limity byly naposledy částečně prolomeny v dole Bílina v roce 2015. Aktuální vládní politika (Státní energetická koncepce) se však spíše zaměřuje na útlum uhlí a přechod k nízkoemisním zdrojům, což je v přímém rozporu s návrhem na rozšiřování těžby."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
