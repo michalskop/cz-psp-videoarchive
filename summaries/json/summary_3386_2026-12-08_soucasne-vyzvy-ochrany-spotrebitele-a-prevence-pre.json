@@ -1,0 +1,127 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-12T03:01:16",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3386",
+    "name": "Současné výzvy ochrany spotřebitele a prevence předlužení",
+    "classification": "Kulatý stůl",
+    "start_date": "2026-12-08T14:00",
+    "end_date": "2026-12-08T17:00",
+    "sources": [
+      "final/event_3386_2026-12-08_soucasne-vyzvy-ochrany-spotrebitele-a-prevence-pre.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5884",
+        "playback_start": "2026-12-08T14:00:48",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání kulatého stolu se zaměřilo na aktuální výzvy v oblasti ochrany spotřebitele, prevence předlužení a řešení dluhových pastí. Cílem bylo zmapovat současnou praxi občanských poraden, identifikovat systémové nedostatky v legislativě i v chování tržních subjektů (včetně nekalých obchodních praktik) a diskutovat o možnostech efektivnější pomoci lidem v dluhové spirále.\n\nSeminář sloužil jako platforma pro výměnu zkušeností mezi odborníky z praxe, zástupci dozorových orgánů a insolvenčními správci, s důrazem na potřebu včasného záchytu problémů a zvyšování finanční gramotnosti občanů.",
+    "main_points": [
+      "**Eva Dekrova (Poslankyně)** — Zdůraznila potřebu vyvážené regulace spotřebitelských úvěrů a upozornila na rizika šedé zóny. `[1/02:09]`",
+      "**Karel Křivánek (Asociace občanských poraden)** — Prezentoval rekordní statistiky dluhové problematiky (přes 34 tisíc dotazů) a identifikoval hlavní spouštěče dluhů. `[1/08:22]`",
+      "**Petra Skuhrová (Občanská poradna Společnou cestou)** — Zaměřila se na ochranu spotřebitele jako slabší strany a roli mimosoudního řešení sporů. `[1/30:00]`",
+      "**Magistr Tichota (Česká obchodní inspekce)** — Varoval před „temnými vzorci“ (dark patterns) v e-shopech a klamavými slevovými akcemi. `[1/58:05]`",
+      "**Ondřej Zelenka (Sdružení obrany spotřebitelů)** — Kritizoval informační přehlcenost a zneužívání umělé inteligence v právních sporech. `[1/96:09]`",
+      "**Marian Tomko (Insolvenční správce)** — Poukázal na disproporci mezi počtem lidí v exekuci a insolvenci a kritizoval predátorské úrokové sazby nebankovních subjektů. `[1/126:02]`"
+    ],
+    "outcome": "Jednání nevedlo k formálnímu hlasování, ale potvrdilo konsenzus v následujících bodech:\n* Je nutná lepší informovanost dlužníků o reálných dopadech insolvence a exekuce.\n* Stávající systém srážek při více exekucích je pro dlužníky demotivační a neefektivní; je žádoucí jeho sjednocení.\n* Je třeba posílit kontrolu nebankovních poskytovatelů úvěrů, kteří zneužívají tíživou situaci klientů.\n* Prevence a včasný záchyt jsou klíčové pro zabránění propadu do neřešitelné dluhové spirály.",
+    "notes": "Přepis obsahuje místy nesrozumitelné pasáže způsobené automatickým přepisem. Diskuse o osobách omezených ve svéprávnosti nebyla uspokojivě vyřešena."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Eva Dekrova",
+        "person_id": null,
+        "affiliation": "Poslanecká sněmovna"
+      },
+      {
+        "name": "Karel Křivánek",
+        "person_id": null,
+        "affiliation": "Asociace občanských poraden"
+      },
+      {
+        "name": "Petra Skuhrová",
+        "person_id": null,
+        "affiliation": "Občanská poradna Společnou cestou"
+      },
+      {
+        "name": "Magistr Tichota",
+        "person_id": null,
+        "affiliation": "Česká obchodní inspekce"
+      },
+      {
+        "name": "Ondřej Zelenka",
+        "person_id": null,
+        "affiliation": "Sdružení obrany spotřebitelů"
+      },
+      {
+        "name": "Marian Tomko",
+        "person_id": "psp:person:6440",
+        "affiliation": "Insolvenční správce"
+      }
+    ],
+    "parties": [],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Asociace občanských poraden",
+      "Česká obchodní inspekce",
+      "Sdružení obrany spotřebitelů"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Za prvních 9 měsíců roku 2026 jsme řešili 34 550 dotazů na dluhovou problematiku, z čehož více než polovinu tvořila insolvenční řízení.",
+      "type": "paraphrase",
+      "speaker": "Karel Křivánek",
+      "affiliation": "Asociace občanských poraden",
+      "timestamp": "1/09:22",
+      "screenshot_path": "summaries/screenshots/event_3386_highlight_00.jpg",
+      "context": "Nelze nezávisle ověřit. Rok 2026 je budoucí období, proto nelze pracovat s reálnými daty za prvních 9 měsíců tohoto roku."
+    },
+    {
+      "text": "V exekuci je nyní 586 000 lidí, zatímco v insolvenčním odlužení pouze 89 319, což je poměr, který není v pořádku.",
+      "type": "paraphrase",
+      "speaker": "Marian Tomko",
+      "affiliation": "Insolvenční správce",
+      "timestamp": "1/128:15",
+      "screenshot_path": "summaries/screenshots/event_3386_highlight_01.jpg",
+      "context": "Počet lidí v exekuci se podle statistik Exekutorské komory ČR dlouhodobě pohybuje kolem 600 tisíc osob. Údaj o počtu osob v insolvenčním řízení odpovídá řádově aktuálním datům z Insolvenčního rejstříku, nicméně přesná čísla se mění v čase."
+    },
+    {
+      "text": "Pokud se spotřebitelé nebudou bránit, podnikatelé nemají důvod své nekalé jednání změnit.",
+      "type": "citation",
+      "speaker": "Petra Skuhrová",
+      "affiliation": "Občanská poradna Společnou cestou",
+      "timestamp": "1/56:44",
+      "screenshot_path": "summaries/screenshots/event_3386_highlight_02.jpg",
+      "context": "Jde o subjektivní hodnotící úsudek založený na teorii tržního chování a prevence spotřebitelských sporů. Nelze fakticky ověřit jako pravdivé či nepravdivé, jde o názor na vymáhání spotřebitelských práv."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kdo:** Neidentifikovaný řečník (veřejný opatrovník).\n**Co:** Navrhoval řešení pro situace, kdy lidé s omezenou svéprávností opakovaně uzavírají nevýhodné smlouvy, aniž by obchodník věděl o jejich omezení.\n**Proč:** Je to politicky citlivé, protože naráží na střet mezi ochranou zranitelných osob a svobodou podnikání/smluvní volností.\n**Čas:** 1/150:08",
+      "speaker": "neidentifikovaný řečník",
+      "affiliation": null,
+      "timestamp": "1/150:08",
+      "screenshot_path": "summaries/screenshots/event_3386_controversy_00.jpg",
+      "context": "Problematika je upravena v občanském zákoníku (zákon č. 89/2012 Sb.), kde platí, že právní jednání osoby s omezenou svéprávností může být neplatné, pokud osoba nebyla schopna jednat samostatně. Střet mezi ochranou zranitelných osob a ochranou dobré víry obchodníka je dlouhodobým tématem právní teorie i legislativní praxe."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
