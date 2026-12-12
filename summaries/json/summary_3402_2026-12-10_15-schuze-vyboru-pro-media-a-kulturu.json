@@ -1,0 +1,106 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-12T14:44:59",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3402",
+    "name": "15. schůze Výboru pro média a kulturu",
+    "classification": "Jednání výborů",
+    "start_date": "2026-12-10T14:02",
+    "end_date": "2026-12-10T16:03",
+    "sources": [
+      "final/event_3402_2026-12-10_15-schuze-vyboru-pro-media-a-kulturu.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5900",
+        "playback_start": "2026-12-10T14:02:44"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Hlavním účelem jednání bylo projednání aktuálního stavu vládního návrhu zákona o financování veřejnoprávních médií (sněmovní tisk č. 231). Cílem bylo zhodnotit procesní postup, absenci pozměňovacích návrhů a vyjasnit roli Ministerstva kultury v probíhajících politických jednáních.\n\nJednání se neslo v duchu kritiky opozice vůči netransparentnímu procesu přípravy změn financování a absenci ministra kultury na výboru. Výbor se rovněž zabýval vyřazením bodu týkajícího se evropské legislativy a shrnutím poznatků ze zahraniční pracovní cesty do Finska.",
+    "main_points": [
+      "**Ondřej Babka (ANO)**: Navrhl vyřazení bodu č. 3 (zpráva Komise EU) z důvodu nepřítomnosti ministra. `[02:07]`",
+      "**Jiří Bubeníček (náměstek ministra kultury)**: Prezentoval vládní postoj, že cílem je zajistit nezávislost médií a stabilitu financování prostřednictvím státního rozpočtu. `[08:02]`",
+      "**Gabriela Sedláčková (ODS)**: Konstatovala absenci pozměňovacích návrhů a navrhla přerušení projednávání tisku 231. `[10:07]`",
+      "**Jan Jakob (TOP 09)**: Předložil protinávrh na stažení vládního návrhu zákona č. 231. `[20:14]`",
+      "**René Zavoral (generální ředitel ČRo)**: Kritizoval jednání „o nás bez nás“ a odmítl argumenty o nutnosti šetření v rozhlase. `[86:01]`"
+    ],
+    "outcome": "Návrh Jana Jakoba na stažení vládního tisku č. 231 nebyl přijat (6 pro, 6 proti). Návrh Gabriely Sedláčkové na přerušení projednávání tisku č. 231 v obecné rozpravě byl přijat. Výbor se dohodl na svolání ad hoc schůze po doručení komplexního pozměňovacího návrhu.",
+    "notes": "Přepis obsahuje drobné chyby v přepisu jmen a občasné opakování frází."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Ondřej Babka",
+        "person_id": "psp:person:6623",
+        "affiliation": "ANO"
+      },
+      {
+        "name": "Jiří Bubeníček",
+        "person_id": "psp:person:5338",
+        "affiliation": "Ministerstvo kultury"
+      },
+      {
+        "name": "Gabriela Sedláčková",
+        "person_id": "psp:person:7041",
+        "affiliation": "ODS"
+      },
+      {
+        "name": "Jan Jakob",
+        "person_id": "psp:person:6687",
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "René Zavoral",
+        "person_id": null,
+        "affiliation": "Český rozhlas"
+      }
+    ],
+    "parties": [
+      "ANO",
+      "ODS",
+      "TOP 09"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Ministerstvo kultury",
+      "Český rozhlas",
+      "Česká televize"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Český rozhlas není státní institucí, jeho generální ředitel není státní manažer a jeho zaměstnanci nejsou státní úředníci.",
+      "type": "paraphrase",
+      "speaker": "René Zavoral",
+      "affiliation": "Český rozhlas",
+      "timestamp": "1/91:21",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3402_highlight_00.jpg",
+      "context": "Tvrzení je fakticky správné. Český rozhlas je veřejnoprávní instituce zřízená zákonem č. 484/1991 Sb., která není organizační složkou státu, a její zaměstnanci nejsou státními úředníky ve smyslu zákona o státní službě."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Návrh na stažení vládního tisku 231 předložený Janem Jakobem (TOP 09).",
+      "speaker": "Jan Jakob",
+      "affiliation": "TOP 09",
+      "timestamp": "1/24:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3402_controversy_00.jpg",
+      "context": "Vládní tisk 231 (novela zákona o státní sociální podpoře) byl skutečně předmětem procedurálního návrhu na stažení z programu schůze. Jedná se o ověřitelný fakt z oficiálního stenografického záznamu jednání Poslanecké sněmovny."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
