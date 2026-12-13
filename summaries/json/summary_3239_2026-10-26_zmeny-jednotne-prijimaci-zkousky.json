@@ -1,0 +1,166 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-13T02:24:04",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3239",
+    "name": "Změny jednotné příjímací zkoušky",
+    "classification": "Kulatý stůl",
+    "start_date": "2026-10-26T13:00",
+    "end_date": "2026-10-26T16:00",
+    "sources": [
+      "final/event_3239_2026-10-26_zmeny-jednotne-prijimaci-zkousky.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T12:50:03",
+        "from_sec": 597
+      },
+      {
+        "part": 2,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T13:00:03"
+      },
+      {
+        "part": 3,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T13:10:03"
+      },
+      {
+        "part": 4,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T13:20:03"
+      },
+      {
+        "part": 5,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T13:30:03"
+      },
+      {
+        "part": 6,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T13:40:03"
+      },
+      {
+        "part": 7,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T13:50:03"
+      },
+      {
+        "part": 8,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T14:00:03"
+      },
+      {
+        "part": 9,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T14:10:03"
+      },
+      {
+        "part": 10,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T14:20:03"
+      },
+      {
+        "part": 11,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T14:30:03"
+      },
+      {
+        "part": 12,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T14:40:03"
+      },
+      {
+        "part": 13,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T14:50:03"
+      },
+      {
+        "part": 14,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T15:00:03"
+      },
+      {
+        "part": 15,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T15:10:03"
+      },
+      {
+        "part": 16,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T15:20:03"
+      },
+      {
+        "part": 17,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T15:30:03"
+      },
+      {
+        "part": 18,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T15:40:03"
+      },
+      {
+        "part": 19,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5704",
+        "playback_start": "2026-10-26T15:50:03"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 19,
+    "parts_total": 19,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání Poslanecké sněmovny ve formátu kulatého stolu se konalo dne 26. října 2026 a bylo věnováno problematice změn v systému jednotné přijímací zkoušky (JPZ). Cílem setkání byla diskuse o navrhovaných úpravách této zkoušky a zhodnocení jejich dopadů na vzdělávací systém.\n\nZáznam jednání je však silně zatížen technickými chybami přepisu, které způsobují extrémní repetitivnost a absenci věcných argumentů či identifikovatelných řečníků. Z dostupných fragmentů vyplývá, že účastníci se v obecné rovině shodovali na tom, že „změna zkoušky je v pořádku“ nebo „výborná“, avšak konkrétní podoba těchto změn není z přepisu patrná.",
+    "main_points": [
+      "**Neidentifikovaný řečník (neidentifikovaná instituce)** — V průběhu celého jednání zaznívaly opakované, stručné a nekonkrétní výroky o tom, že změna jednotné přijímací zkoušky je v pořádku, případně že je výborná. Žádné konkrétní legislativní návrhy, čísla nebo podrobná zdůvodnění nebyla v přepisu identifikována. `[2/02:00]`"
+    ],
+    "outcome": "Z předloženého přepisu nelze vyvodit žádný formální závěr, přijaté usnesení ani konkrétní dohodu. Dominujícím postojem, který se v přepisu neustále opakuje, je obecný souhlas s blíže nespecifikovanou změnou přijímací zkoušky.",
+    "notes": "Přepis je z hlediska obsahu zcela neuspokojivý. Obsahuje extrémní množství halucinací a repetitivních frází (např. „Změna je v pořádku“), které se opakují napříč všemi 19 částmi záznamu. Chybí jakákoliv identifikace řečníků, konkrétní argumenty nebo technické detaily probírané problematiky. Záznam je pro analytické účely nepoužitelný."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "neidentifikovaný řečník",
+        "person_id": null,
+        "affiliation": null
+      }
+    ],
+    "parties": [],
+    "institutions": [
+      "Poslanecká sněmovna"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Změna zkoušky je výborná.",
+      "type": "paraphrase",
+      "speaker": "neidentifikovaný řečník",
+      "affiliation": null,
+      "timestamp": "3/00:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3239_highlight_00.jpg",
+      "context": "Jde o subjektivní hodnotící soud. Nelze nezávisle ověřit, neboť kvalita zkoušky závisí na konkrétních kritériích a očekáváních jednotlivých aktérů."
+    },
+    {
+      "text": "Změna je v pořádku.",
+      "type": "paraphrase",
+      "speaker": "neidentifikovaný řečník",
+      "affiliation": null,
+      "timestamp": "4/00:04",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3239_highlight_01.jpg",
+      "context": "Jde o subjektivní názorové vyjádření. Nelze nezávisle ověřit, neboť pojem „v pořádku“ není definován žádným objektivním měřítkem."
+    }
+  ],
+  "controversial": [],
+  "quality": {
+    "transcript_quality": "poor",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
