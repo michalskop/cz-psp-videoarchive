@@ -1,0 +1,241 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-13T15:06:21",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3234",
+    "name": "Platformová ekonomika",
+    "classification": "Seminář",
+    "start_date": "2026-10-23T09:10",
+    "end_date": "2026-10-23T12:43",
+    "sources": [
+      "final/event_3234_2026-10-23_platformova-ekonomika.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T09:10:02",
+        "from_sec": 8
+      },
+      {
+        "part": 2,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T09:20:02"
+      },
+      {
+        "part": 3,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T09:30:02"
+      },
+      {
+        "part": 4,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T09:40:02"
+      },
+      {
+        "part": 5,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T09:50:02"
+      },
+      {
+        "part": 6,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T10:00:02"
+      },
+      {
+        "part": 7,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T10:10:02"
+      },
+      {
+        "part": 8,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T10:20:02"
+      },
+      {
+        "part": 9,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T10:30:02"
+      },
+      {
+        "part": 10,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T10:40:02"
+      },
+      {
+        "part": 11,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T10:50:02"
+      },
+      {
+        "part": 12,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T11:00:02"
+      },
+      {
+        "part": 13,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T11:10:02"
+      },
+      {
+        "part": 14,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T11:20:02"
+      },
+      {
+        "part": 15,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T11:30:02"
+      },
+      {
+        "part": 16,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T11:40:02"
+      },
+      {
+        "part": 17,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T11:50:02"
+      },
+      {
+        "part": 18,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T12:00:02"
+      },
+      {
+        "part": 19,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T12:10:02"
+      },
+      {
+        "part": 20,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T12:20:02"
+      },
+      {
+        "part": 21,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T12:30:02"
+      },
+      {
+        "part": 22,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5698",
+        "playback_start": "2026-10-23T12:40:02"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 22,
+    "parts_total": 22,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Seminář se zaměřil na kritickou analýzu legislativních změn v oblasti zákoníku práce, konkrétně na redefinici závislé práce (sněmovní tisk 301) a transpozici evropské směrnice o platformové práci. Hlavním cílem bylo upozornit na rizika spojená s legalizací tzv. švarcsystému, oslabením ochrany zaměstnanců a negativními dopady na státní rozpočet.\n\nÚčastníci, mezi nimiž byli poslanci, zástupci odborů (ČMKOS), akademici a zástupci platformových pracovníků, diskutovali o tom, jak současný vládní návrh namísto zlepšení podmínek pro pracovníky na platformách vede k plošnému oslabení pracovněprávní ochrany a přenosu rizik z firem na jednotlivce a stát.",
+    "main_points": [
+      "**Irena Ferčíková (Piráti/Zelení)** – Upozornila, že redefinice závislé práce není vynucena evropskou směrnicí. Varovala před rozpočtovým mankem v řádu stovek miliard korun. `[1/00:08]`",
+      "**Josef Středula (ČMKOS)** – Označil vládní návrh za „vědomou devastaci veřejných rozpočtů“ a cestu k legalizaci švarcsystému. `[1/08:06]`",
+      "**Barbora Millerová (ICT odbory)** – Varovala, že redefinice usnadní firmám nahrazování zaměstnanců živnostníky, což povede k vyhoření a ztrátě jistot. `[2/08:01]`",
+      "**Jonáš Kreisinger (PAG Research)** – Prezentoval data, že švarcsystém není svobodnou volbou, ale vynuceným modelem. `[4/00:08]`",
+      "**Alžběta Mangarela (Akademie věd)** – Upozornila na nedostatek dat a přenos nákladů na stát skrze sociální systém. `[12/02:00]`",
+      "**Zdeněk Kožan-Ujbauer (Asociace platformových pracovníků)** – Popsal realitu kurýrů: práce řízená algoritmem, neplacené čekání a „obchod s chudobou“ skrze flotily. `[13/00:08]`",
+      "**David Zavřel (řidič taxi)** – Představil kalkulaci výdělků řidičů, kde po odečtení nákladů zbývá minimální čistý příjem. `[15/02:02]`",
+      "**Tomáš Míngl (Asociace platformových pracovníků)** – Představil pozměňovací návrhy: společná odpovědnost platforem a flotil, zvýšení sankcí a právo na projednání algoritmických změn. `[17/04:05]`"
+    ],
+    "outcome": "Jednání vyústilo v konsenzus o nutnosti podat pozměňovací návrhy k vládnímu tisku 301. Účastníci se shodli na potřebě koordinovaného postupu mezi opozičními poslanci, odbory a asociacemi pracovníků při projednávání ve výborech. Hlavním cílem je prosadit úpravy, které zajistí vymahatelnost práv, transparentnost algoritmů a ochranu pracovníků před zneužíváním ze strany „flotil“.",
+    "notes": "Přepis obsahuje opakující se technické chyby (useknutá slova, halucinace v podobě opakujících se frází v částech 9–11), které byly pro účely shrnutí ignorovány."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Irena Ferčíková",
+        "person_id": null,
+        "affiliation": "Piráti/Zelení"
+      },
+      {
+        "name": "Josef Středula",
+        "person_id": null,
+        "affiliation": "ČMKOS"
+      },
+      {
+        "name": "Barbora Millerová",
+        "person_id": null,
+        "affiliation": "ICT odbory"
+      },
+      {
+        "name": "Jonáš Kreisinger",
+        "person_id": null,
+        "affiliation": "PAG Research"
+      },
+      {
+        "name": "Alžběta Mangarela",
+        "person_id": null,
+        "affiliation": "Akademie věd"
+      },
+      {
+        "name": "Zdeněk Kožan-Ujbauer",
+        "person_id": null,
+        "affiliation": "Asociace platformových pracovníků"
+      },
+      {
+        "name": "David Zavřel",
+        "person_id": null,
+        "affiliation": null
+      },
+      {
+        "name": "Tomáš Míngl",
+        "person_id": null,
+        "affiliation": "Asociace platformových pracovníků"
+      }
+    ],
+    "parties": [
+      "Piráti",
+      "Zelení",
+      "STAN",
+      "KDU-ČSL",
+      "TOP 09"
+    ],
+    "institutions": [
+      "ČMKOS",
+      "Akademie věd",
+      "Asociace platformových pracovníků",
+      "PAG Research"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Legalizace švarcsystému by znamenala dopad na rozpočet ve výši 1,4 bilionu korun.",
+      "type": "paraphrase",
+      "speaker": "Josef Středula",
+      "affiliation": "ČMKOS",
+      "timestamp": "2/02:01",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3234_highlight_00.jpg",
+      "context": "Částka 1,4 bilionu korun je vysoce nadhodnocená a neodpovídá žádným oficiálním analýzám MF ČR či ČSÚ. Pravděpodobně jde o chybnou interpretaci celkového objemu mezd v ekonomice nebo o rétorickou nadsázku, nikoliv o reálný fiskální dopad změny legislativy."
+    },
+    {
+      "text": "93 % pracujících na platformách jsou OSVČ, což znamená přenos rizik z firem na státní rozpočet.",
+      "type": "citation",
+      "speaker": "Alžběta Mangarela",
+      "affiliation": "Akademie věd",
+      "timestamp": "12/03:13",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3234_highlight_01.jpg",
+      "context": "Údaj o 93 % OSVČ u platforem odpovídá trendům v gig ekonomice, které mapují studie např. CERGE-EI či evropské agentury Eurofound. Přenos rizik (nemocenské, důchodové pojištění) na státní rozpočet je reálným ekonomickým jevem, neboť OSVČ odvádějí na sociálním pojištění výrazně méně než zaměstnanci."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kdo:** Josef Středula (ČMKOS)\n**Co:** Označil vládní politiku za „vědomou devastaci veřejných rozpočtů“ a „legalizaci švarcsystému“.\n**Proč:** Jde o přímou kritiku vládní koalice, která je politicky citlivá vzhledem k probíhajícímu projednávání státního rozpočtu.",
+      "speaker": "Josef Středula",
+      "affiliation": "ČMKOS",
+      "timestamp": "2/02:01",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3234_controversy_00.jpg",
+      "context": "Označení vládní politiky za „devastaci“ je politický hodnotový soud, který nelze fakticky ověřit. Tvrzení o „legalizaci švarcsystému“ je interpretací vládních kroků v oblasti flexibility trhu práce, přičemž právní definice švarcsystému (nelegální výkon závislé práce bez pracovněprávního vztahu) zůstává v zákoně č. 262/2006 Sb. (Zákoník práce) nezměněna."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
