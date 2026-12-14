@@ -1,0 +1,119 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-14T19:01:19",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3409",
+    "name": "Tisková konference Pirátů po jednání vlády",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-14T15:30",
+    "end_date": "2026-12-14T15:48",
+    "sources": [
+      "final/event_3409_2026-12-14_tiskova-konference-piratu-po-jednani-vlady.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5907",
+        "playback_start": "2026-12-14T15:30:13",
+        "from_sec": 3
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference Pirátů byla svolána jako reakce na roční bilanci vlády Andreje Babiše. Představitelé strany, předseda Zdeněk Hřib a poslankyně Eva Šrámková, podrobili vládu ostré kritice za nekompetentnost, střet zájmů premiéra, demontáž kontrolních mechanismů státu a nedostatečné řešení reálných problémů občanů.\n\nCílem konference bylo prezentovat opoziční pohled na aktuální politické kauzy, včetně problematiky regulace kratomu, plánovaných změn v síti porodnic, kybernetické bezpečnosti státu a energetických kompenzací pro průmysl. Piráti zdůraznili potřebu rozhodování založeného na datech a odborných analýzách, nikoliv na politických zadáních či osobních zájmech členů vlády.",
+    "main_points": [
+      "**Zdeněk Hřib (Pirát)** — Kritizoval vládu za nekompetentnost a střet zájmů. Upozornil na zadlužování státu, neefektivní kybernetickou bezpečnost a netransparentní výběr policejního prezidenta. [1/00:03]",
+      "**Eva Šrámková (Pirát)** — Varovala před chaotickým zákazem kratomu, který vytvoří černý trh, a kritizovala netransparentní plánování redukce porodnic bez datové podpory. [1/04:00]",
+      "**Tematické body** — Vláda čelí kritice za zneužívání výnosů z emisních povolenek pro soukromé zájmy premiéra a za absenci odborného řízení digitalizace státu."
+    ],
+    "outcome": "Jednání nemělo charakter formálního rozhodování, šlo o tiskové prohlášení opoziční strany. Konsenzem Pirátů je požadavek na transparentní vládnutí, dodržování zákonů, využívání dat při tvorbě legislativy a odmítnutí střetu zájmů premiéra. Piráti deklarovali připravenost jednat o budoucnosti veřejnoprávních médií, pokud vláda předloží konkrétní a jasný návrh.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Zdeněk Hřib",
+        "person_id": "psp:person:6552",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Eva Šrámková",
+        "person_id": "psp:person:7046",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Vojtěch Tomášek",
+        "person_id": null,
+        "affiliation": "Český rozhlas"
+      },
+      {
+        "name": "Tereza Srbecká",
+        "person_id": null,
+        "affiliation": "Česká televize"
+      }
+    ],
+    "parties": [
+      "Piráti",
+      "ANO",
+      "SPD"
+    ],
+    "institutions": [
+      "Vláda ČR",
+      "NÚKIB",
+      "Ministerstvo pro místní rozvoj",
+      "Ministerstvo zdravotnictví",
+      "Ministerstvo financí"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Tento rok byl pro Českou republiku rokem zkázy.",
+      "type": "paraphrase",
+      "speaker": "Zdeněk Hřib",
+      "affiliation": "Piráti",
+      "timestamp": "1/04:29",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3409_highlight_00.jpg",
+      "context": "Jde o subjektivní politické hodnocení, které nelze fakticky ověřit. Ekonomické ukazatele (např. HDP, inflace dle ČSÚ) vykazují smíšené výsledky, nikoliv plošný kolaps státu."
+    },
+    {
+      "text": "Když zakážete legální trh, jediný, který tu zůstane, bude trh černý.",
+      "type": "citation",
+      "speaker": "Eva Šrámková",
+      "affiliation": "Piráti",
+      "timestamp": "1/05:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3409_highlight_01.jpg",
+      "context": "Tento argument vychází z ekonomické teorie (tzv. prohibiční efekt) a je často používán v debatách o regulaci návykových látek či trhu. Empirické studie (např. v oblasti drogové politiky) potvrzují, že přísná prohibice často vede k přesunu poptávky na černý trh, ale míra tohoto efektu závisí na konkrétní komoditě a vymáhání práva."
+    },
+    {
+      "text": "Stát nedokáže adekvátně zaplatit špičkové odborníky, které by potřeboval právě například v oblasti kyberbezpečnosti.",
+      "type": "citation",
+      "speaker": "Zdeněk Hřib",
+      "affiliation": "Piráti",
+      "timestamp": "1/08:54",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3409_highlight_02.jpg",
+      "context": "Tvrzení je podloženo dlouhodobou kritikou platových tabulek ve státní správě, které nedokážou konkurovat mzdám v soukromém sektoru v IT oborech. Podle zpráv NKÚ a analýz digitální agentury DIA je nedostatek expertů v kyberbezpečnosti ve veřejném sektoru skutečně systémovým problémem."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kontroverzní návrh: Využití výnosů z emisních povolenek pro kompenzace energeticky náročným firmám**\n\n*   **Kdo:** Zdeněk Hřib (Pirát)\n*   **Co:** Označil tento krok za „kreativní účetnictví“ až „zpronevěru“ a upozornil na střet zájmů premiéra Babiše, jehož firmy budou hlavními příjemci těchto dotací.\n*   **Proč:** Jde o politicky citlivé téma, protože se dotýká přímého finančního prospěchu premiéra z vládních rozhodnutí a nakládání s evropskými prostředky.\n*   **Čas:** 1/10:02",
+      "speaker": "Zdeněk Hřib",
+      "affiliation": "Piráti",
+      "timestamp": "1/10:02",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3409_controversy_00.jpg",
+      "context": "Využití výnosů z emisních povolenek (Modernizační fond) podléhá pravidlům EU a národní legislativě. Otázka střetu zájmů premiéra byla předmětem auditů Evropské komise, které konstatovaly, že premiér měl vliv na rozhodování o dotacích pro holding Agrofert, což je v rozporu s českým zákonem o střetu zájmů (č. 159/2006 Sb.)."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}
