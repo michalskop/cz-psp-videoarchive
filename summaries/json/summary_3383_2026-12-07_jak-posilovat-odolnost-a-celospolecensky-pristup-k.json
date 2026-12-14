@@ -1,0 +1,126 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-14T14:22:48",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3383",
+    "name": "Jak posilovat odolnost a celospolečenský přístup k bezpečnosti v ČR - lekce z Ukrajiny",
+    "classification": "Kulatý stůl",
+    "start_date": "2026-12-07T12:06",
+    "end_date": "2026-12-07T13:37",
+    "sources": [
+      "final/event_3383_2026-12-07_jak-posilovat-odolnost-a-celospolecensky-pristup-k.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5881",
+        "playback_start": "2026-12-07T12:06:13",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání kulatého stolu se zaměřilo na posílení celospolečenské odolnosti České republiky s využitím zkušeností z Ukrajiny, která čelí dlouhodobému válečnému konfliktu. Cílem bylo analyzovat civilně-vojenskou spolupráci, roli samospráv, digitalizaci státní správy a zapojení občanské společnosti do krizové připravenosti.\n\nDiskuse reflektovala potřebu přenést ukrajinské „know-how“ do českého prostředí, a to zejména v oblastech decentralizace energetiky, krizové komunikace a vzdělávání obyvatelstva k obraně státu. Jednání zdůraznilo nutnost nadstranické shody na bezpečnostní agendě a potřebu reformy krizové legislativy.",
+    "main_points": [
+      "**Helena Langšádlová (poslankyně)** — Zdůraznila význam hybridních hrozeb a útoků na infrastrukturu. Navrhla využít potenciál spolků (Sokol, Skauti, církve) a firem v krizových situacích. [1/02:00]",
+      "**Samuel Volpe (poslanec)** — Akcentoval nadstranický charakter bezpečnosti a nutnost koordinace mezi dolní a horní komorou parlamentu. Varoval před dezinformacemi a zdůraznil potřebu jednotného hlasu státu. [1/04:00]",
+      "**Boris Kaliský (AMO)** — Představil studii o odolnosti Ukrajiny. Klíčové body: decentralizace samospráv, digitalizace (aplikace DIA), decentralizace energetiky a výcvik obyvatelstva. [1/08:00]",
+      "**Pavel Havlíček (AMO)** — Kritizoval současný přístup státu, zejména rušení odborů krizové komunikace. Zdůraznil, že ČR by se měla inspirovat Polskem či pobaltskými státy. [1/32:19]",
+      "**Anastasia Vlasenko (UNC)** — Upozornila na nevyužitý potenciál spolupráce českých firem s ukrajinským obranným sektorem. [1/58:24]",
+      "**Mirek Fajks (expert)** — Upozornil na potřebu odstupňovaného eskalačního žebříčku v legislativě a zdůraznil rozdíly v připravenosti mezi krajskými městy a malými obcemi. [1/74:04]"
+    ],
+    "outcome": "Jednání nevedlo k formálnímu hlasování, ale potvrdilo konsenzus v následujících bodech:\n* Nutnost reformy krizové legislativy směrem k větší flexibilitě a odstupňování krizových stavů.\n* Potřeba systematického vzdělávání obyvatelstva (tzv. POKOS).\n* Podpora decentralizace kritické infrastruktury.\n* Vytvoření rámce pro lepší spolupráci mezi státní správou, byznysem a neziskovým sektorem.",
+    "notes": "Přepis obsahuje drobné chyby v diakritice a občasné opakování frází způsobené automatickým přepisem. Části textu mezi `[52:17]` a `[58:24]` jsou v záznamu stručnější nebo obsahují technické výpadky."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Helena Langšádlová",
+        "person_id": "psp:person:5943",
+        "affiliation": "Poslanecká sněmovna"
+      },
+      {
+        "name": "Samuel Volpe",
+        "person_id": "psp:person:7057",
+        "affiliation": "Poslanecká sněmovna"
+      },
+      {
+        "name": "Boris Kaliský",
+        "person_id": null,
+        "affiliation": "AMO"
+      },
+      {
+        "name": "Pavel Havlíček",
+        "person_id": "psp:person:6621",
+        "affiliation": "AMO"
+      },
+      {
+        "name": "Anastasia Vlasenko",
+        "person_id": null,
+        "affiliation": "UNC"
+      },
+      {
+        "name": "Mirek Fajks",
+        "person_id": null,
+        "affiliation": null
+      }
+    ],
+    "parties": [],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "AMO",
+      "UNC"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Ukrajinská zkušenost nám poskytuje data o tom, že profesionálové, kteří udržují infrastrukturu, mají větší hodnotu, když pracují a udržují ekonomiku, než když jsou povoláni do boje.",
+      "type": "paraphrase",
+      "speaker": "Boris Kaliský",
+      "affiliation": "AMO",
+      "timestamp": "1/10:43",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3383_highlight_00.jpg",
+      "context": "Tvrzení vychází z konceptu tzv. kritické infrastruktury a ekonomické odolnosti státu. Ukrajinská vláda skutečně zavedla systém rezervací (tzv. 'bronjuvannja') pro klíčové pracovníky v energetice, dopravě a zbrojním průmyslu, aby předešla kolapsu hospodářství, což potvrzují zprávy mezinárodních institucí jako MMF či Světová banka."
+    },
+    {
+      "text": "Když nebyl ukrajinský stát schopen vydávat povely, zvládli to lidé v lokálním měřítku, protože měli důvěru a byli schopni provést komunitu krizí.",
+      "type": "citation",
+      "speaker": "Pavel Havlíček",
+      "affiliation": "AMO",
+      "timestamp": "1/40:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3383_highlight_01.jpg",
+      "context": "Role lokálních komunit a samospráv v počáteční fázi ruské invaze na Ukrajinu (únor 2022) je dobře zdokumentována v mnoha analytických studiích (např. Carnegie Endowment for International Peace). Decentralizovaná reakce obcí a dobrovolnických sítí byla klíčová v situacích, kdy centrální státní správa čelila komunikačním výpadkům."
+    },
+    {
+      "text": "Bohužel občas, když se dívám na českou politickou scénu, připadám si jako ve filmu Don't Look Up.",
+      "type": "citation",
+      "speaker": "Samuel Volpe",
+      "affiliation": "Poslanecká sněmovna",
+      "timestamp": "1/87:53",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3383_highlight_02.jpg",
+      "context": "Jde o subjektivní politické hodnocení a metaforu, kterou nelze fakticky ověřit. Film 'Don't Look Up' je v politické debatě běžně používán jako příměr pro ignorování varovných signálů o blížící se krizi."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Pavel Havlíček (AMO) kritizoval vládu za to, že v posledním roce rušila odbory krizové komunikace a strategické komunikace. Je to kontroverzní, neboť jde o přímou kritiku vládní politiky v oblasti bezpečnosti, která je v rozporu s proklamovanou prioritou odolnosti státu.",
+      "speaker": "Pavel Havlíček",
+      "affiliation": "AMO",
+      "timestamp": "1/36:02",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3383_controversy_00.jpg",
+      "context": "Vláda ČR v roce 2024 skutečně přistoupila k reorganizaci strategické komunikace, kdy byla zrušena pozice vládního zmocněnce pro strategickou komunikaci (Plukovník Otakar Foltýn byl následně jmenován do nové role pod Úřadem vlády). Kritika se týká kontinuity a efektivity těchto změn, což je legitimní politický názor, nikoliv ověřitelný fakt."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
