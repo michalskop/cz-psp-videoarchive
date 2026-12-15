@@ -1,0 +1,70 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-15T14:20:27",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3418",
+    "name": "Tisková konference poslaneckého klubu ANO",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-15T13:41",
+    "end_date": "2026-12-15T14:20",
+    "sources": [
+      "final/event_3418_2026-12-15_tiskova-konference-poslaneckeho-klubu-ano.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5917",
+        "playback_start": "2026-12-15T13:41:34",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání bylo svoláno jako tisková konference poslaneckého klubu hnutí ANO. Hlavním účelem bylo informovat o organizačních záležitostech poslaneckého klubu, konkrétně o omluvenkách poslanců z jednání Poslanecké sněmovny z důvodů zdravotních či pracovních, a o procedurálních náležitostech týkajících se schvalování pořadu schůze.\n\nZáznam obsahuje administrativní výčet omluv jednotlivých poslanců a odkazuje na jednací řád Poslanecké sněmovny (konkrétně paragraf 54), který upravuje pravidla pro projednávání pořadu schůze.",
+    "main_points": [
+      "**Neidentifikovaný řečník (předsedající/zástupce klubu ANO)** — Přednesl seznam omluvenek poslanců z jednání: Adam Kolář (zdravotní/pracovní), Vítězslav (zdravotní), Fabišantlík (pracovní), Mentalu (pracovní), Krásová (zdravotní), Polaká-Rovec (pracovní), Borys (do 14:30), poslové (do 16:00). `[1/00:01]`",
+      "**Neidentifikovaný řečník (předsedající/zástupce klubu ANO)** — Upozornil na procedurální pravidla dle paragrafu 54 jednacího řádu, která se týkají rozhodování o pořadu schůze a vystupování poslanců před přerušením schůze. `[1/16:05]`"
+    ],
+    "outcome": "Formální výsledek jednání nebyl stanoven, neboť se jednalo o tiskovou konferenci informativního charakteru. Dominujícím postojem byla snaha o řádné omluvení nepřítomnosti členů klubu a dodržení procedurálních pravidel při zahájení schůze Poslanecké sněmovny.",
+    "notes": "Přepis záznamu je velmi nekvalitní, obsahuje četné halucinace (opakující se fráze o „tiskové konferenci klubu ANO“, nesmyslné odkazy na webové stránky, chybná jména a opakující se útržky vět). Části textu jsou nesrozumitelné a pravděpodobně došlo k chybné interpretaci řeči modelem."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "neidentifikovaný řečník",
+        "person_id": null,
+        "affiliation": "ANO"
+      }
+    ],
+    "parties": [
+      "ANO"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Podle paragrafu 54 je poslanec důvod jako na dojící přátel, rozhodne si povídat pouze o pořadu.",
+      "type": "paraphrase",
+      "speaker": "neidentifikovaný řečník",
+      "affiliation": "ANO",
+      "timestamp": "1/17:30",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3418_highlight_00.jpg",
+      "context": "Výrok je nesrozumitelný a pravděpodobně obsahuje chybu v přepisu (tzv. halluciantion/typo). Jednací řád Poslanecké sněmovny (zákon č. 90/1995 Sb.) v § 54 upravuje pouze otázky spojené s rozpravou, nikoliv však v kontextu „dojících přátel“; tvrzení je fakticky irelevantní a nelze jej v této podobě ověřit."
+    }
+  ],
+  "controversial": [],
+  "quality": {
+    "transcript_quality": "poor",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
