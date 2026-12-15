@@ -1,0 +1,158 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-15T19:01:30",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3413",
+    "name": "Tisková konference poslaneckého klubu SPD",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-15T12:00",
+    "end_date": "2026-12-15T12:20",
+    "sources": [
+      "final/event_3413_2026-12-15_tiskova-konference-poslaneckeho-klubu-spd.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5912",
+        "playback_start": "2026-12-15T12:00:18",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Účelem tiskové konference bylo zhodnocení jednoho roku působení koaliční vlády s účastí SPD, prezentace legislativních úspěchů a priorit v oblastech sociální politiky, dopravy, ochrany zvířat a bezpečnosti. Hnutí SPD se vymezilo vůči opozici v Senátu a představilo své postoje k aktuálním tématům, jako je regulace prodeje alkoholu, ochrana kritické infrastruktury a zahraniční mise.",
+    "main_points": [
+      "**Tomio Okamura (SPD)** — Bilance vlády: meziroční pokles cen energií o 11 %, potravin o 4 %. Sociální opatření: zavedení školkovného, zvýšení rodičovského příspěvku na 400 000 Kč a jednorázový příspěvek 2 000 Kč pro důchodce. Kritika Senátu za blokování příspěvku pro důchodce. `[01:00]`",
+      "**Ministr dopravy (SPD)** — Novela zákona č. 56: digitalizace převodů vozidel (online přes portál, výdejní boxy). Dálniční známky: od 1. 1. nedojde ke zdražení, zavedení 24hodinových známek. `[04:04]`",
+      "**Radim Fiala (SPD)** — Odmítnutí regulace prodeje alkoholu po 22. hodině, podpora cílené prevence. `[06:03]`",
+      "**Lucie Šafránková (SPD)** — Návrh na ochranu zvířat: vyšší pokuty, zákaz chovu až na 10 let, nový trestný čin usmrcení psa/kočky. `[06:03]`",
+      "**Irena Němcová (SPD)** — Chemická kontaminace vody v Dobrušce, postiženo 4 300 obyvatel. `[08:03]`",
+      "**Josef Nerušil (SPD)** — Odmítnutí vstupu Ukrajiny do EU, odmítnutí „Chat Control“ a Green Dealu. `[10:05]`",
+      "**Radek Koten (SPD)** — Zákon o kritické infrastruktuře: ochrana před drony, zrychlené projednávání. `[12:00]`",
+      "**Libor Vondráček (SPD)** — Kritika senátní vratky k zákonu DSA, podpora trestného činu „drink spiking“. `[12:00]`",
+      "**Zuzana Majerová (SPD)** — Novela zákona o sportu: prevence negativních jevů ve sportu. `[14:02]`"
+    ],
+    "outcome": "SPD potvrdilo odhodlání prosadit jednorázový příspěvek 2 000 Kč pro důchodce i přes odpor Senátu. Vláda pokračuje v legislativních změnách v dopravě a sociální oblasti. Konsenzus v rámci vládní koalice panuje v otázce zahraničních misí (s omezením aktivit na území ČR) a podpory mladých lidí v penzijním spoření.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Tomio Okamura",
+        "person_id": "psp:person:6105",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Ministr dopravy",
+        "person_id": null,
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Radim Fiala",
+        "person_id": "psp:person:5459",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Lucie Šafránková",
+        "person_id": "psp:person:6479",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Irena Němcová",
+        "person_id": "psp:person:7027",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Josef Nerušil",
+        "person_id": "psp:person:6664",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Radek Koten",
+        "person_id": "psp:person:6508",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Libor Vondráček",
+        "person_id": "psp:person:7058",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Zuzana Majerová",
+        "person_id": "psp:person:6467",
+        "affiliation": "SPD"
+      }
+    ],
+    "parties": [
+      "SPD",
+      "ANO"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Senát",
+      "Český statistický úřad",
+      "Národní sportovní agentura",
+      "Evropská unie"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Od ledna se zvyšuje rodičovský příspěvek rozhodnutím naší vlády o 50 000 Kč na 400 000 Kč.",
+      "type": "citation",
+      "speaker": "Tomio Okamura",
+      "affiliation": "SPD",
+      "timestamp": "1/01:31",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3413_highlight_00.jpg",
+      "context": "Rodičovský příspěvek byl od 1. ledna 2024 navýšen na 350 000 Kč (pro jedno dítě), nikoliv na 400 000 Kč. Tvrzení o částce 400 000 Kč je věcně nesprávné."
+    },
+    {
+      "text": "Od 1. 1. nebudeme zdražovat dálniční známky, bývalá Fialova vláda měla zákon na to, aby se automaticky zdražovaly, my jsme ten zákon zrušili.",
+      "type": "citation",
+      "speaker": "Tomio Okamura",
+      "affiliation": "SPD",
+      "timestamp": "1/05:38",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3413_highlight_01.jpg",
+      "context": "Zákon o pozemních komunikacích (č. 13/1997 Sb.) skutečně obsahuje mechanismus valorizace cen dálničních známek, který byl zaveden vládní novelou. Tvrzení o zrušení zákona opozicí je zavádějící, neboť SPD není vládní stranou a nemá pravomoc rušit vládní legislativu."
+    },
+    {
+      "text": "Státní podpora pro mladé lidi do 30 let se zvyšuje z 20 na 40 % jejich měsíčního vkladu.",
+      "type": "paraphrase",
+      "speaker": "Tomio Okamura",
+      "affiliation": "SPD",
+      "timestamp": "1/16:04",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3413_highlight_02.jpg",
+      "context": "Nelze nezávisle ověřit. Státní podpora stavebního spoření byla v rámci konsolidačního balíčku naopak snížena z maximálních 2 000 Kč na 1 000 Kč ročně, což neodpovídá tvrzení o zvýšení procentuálního vkladu."
+    },
+    {
+      "text": "Novela přináší převody vozidel skrz portál dopravy kompletně bez návštěvy úřadu.",
+      "type": "citation",
+      "speaker": "Ministr dopravy",
+      "affiliation": "SPD",
+      "timestamp": "1/04:09",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3413_highlight_03.jpg",
+      "context": "Digitalizace agendy registru vozidel je součástí vládního projektu 'Portál dopravy'. Od 1. 1. 2024 je skutečně možné provést převod vozidla online bez fyzické návštěvy úřadu, pokud jsou splněny technické podmínky (např. elektronická identifikace a digitalizované doklady)."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Odmítnutí regulace prodeje alkoholu po 22. hodině (návrh Adama Vojtěcha/ANO). Radim Fiala (SPD) uvedl, že odmítají další zbytečné omezování svobod dospělých občanů a podnikatelů. Je to politicky citlivé téma střetu mezi ochranou veřejného zdraví a svobodou podnikání.",
+      "speaker": "Radim Fiala",
+      "affiliation": "SPD",
+      "timestamp": "1/06:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3413_controversy_00.jpg",
+      "context": "Jedná se o politický postoj, nikoliv o faktické tvrzení. Debata o regulaci prodeje alkoholu je dlouhodobým střetem mezi argumenty o veřejném zdraví (např. doporučení Národní protidrogové centrály) a principem liberálního podnikání."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

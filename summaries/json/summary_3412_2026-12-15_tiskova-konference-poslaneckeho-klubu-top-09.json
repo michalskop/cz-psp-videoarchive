@@ -1,0 +1,105 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-15T19:02:10",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3412",
+    "name": "Tisková konference poslaneckého klubu TOP 09",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-15T11:19",
+    "end_date": "2026-12-15T11:39",
+    "sources": [
+      "final/event_3412_2026-12-15_tiskova-konference-poslaneckeho-klubu-top-09.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5911",
+        "playback_start": "2026-12-15T11:19:54",
+        "from_sec": 2
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference poslaneckého klubu TOP 09 se konala dne 15. prosince 2026 před jednáním Poslanecké sněmovny. Hlavním účelem bylo zhodnocení prvního roku fungování vlády Andreje Babiše, kterou zástupci TOP 09 označili za nejhorší v historii samostatné České republiky.\n\nPředstavitelé strany kritizovali vládu za kumulaci kauz, personální čistky, neúspěšné plnění slibů a ohrožování bezpečnosti státu. Zvláštní pozornost byla věnována aktuálním kybernetickým útokům na systémy ministerstva vnitra a kritice vládního přístupu k NÚKIB.",
+    "main_points": [
+      "**Matěj Ondřej Havel (TOP 09)** — Kritizoval rok vládnutí Andreje Babiše, chaos a střet zájmů. Upozornil na kybernetický útok a faktické snižování rozpočtu NÚKIBu o 82,2 mil. Kč. Oznámil snahu o znovuzavedení lustračních osvědčení pro členy vlády. `[1/02:03]`",
+      "**Michal Zuna (TOP 09)** — Kritizoval vládní záměr snížit počet vojáků na východním křídle NATO a omezit výcvik ukrajinských vojáků. Označil SPD za „ruskou pátou kolonu“. `[1/06:03]`",
+      "**Martin Leška (TOP 09)** — Vyzval ministra kultury Otu Klempíře k rezignaci kvůli personálním čistkám a snížení rozpočtu kultury o 20 %. `[1/10:00]`"
+    ],
+    "outcome": "Jednání Poslanecké sněmovny bude pokračovat do pátku 18. prosince 2026. TOP 09 se hodlá postavit proti vládnímu návrhu na snížení počtu vojáků v zahraničních misích a bude prosazovat pozměňovací návrhy. Strana deklarovala plnou podporu řediteli NÚKIBu panu Kintrovi.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Matěj Ondřej Havel",
+        "person_id": "psp:person:6754",
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "Michal Zuna",
+        "person_id": "psp:person:6796",
+        "affiliation": "TOP 09"
+      },
+      {
+        "name": "Martin Leška",
+        "person_id": "psp:person:4074",
+        "affiliation": "TOP 09"
+      }
+    ],
+    "parties": [
+      "TOP 09",
+      "ANO",
+      "SPD",
+      "Motoristé"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "NÚKIB",
+      "Ministerstvo vnitra",
+      "NATO"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Vláda NÚKIBu reálně bere 82 200 000 Kč z rozpočtu, to není navýšení, to je snižování rozpočtu v době, kdy čelíme kybernetickým útokům.",
+      "type": "paraphrase",
+      "speaker": "Matěj Ondřej Havel",
+      "affiliation": "TOP 09",
+      "timestamp": "1/02:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3412_highlight_00.jpg",
+      "context": "Návrh rozpočtu NÚKIB na rok 2025 skutečně počítá s poklesem výdajů oproti roku 2024, což je vládním materiálem doložitelný fakt. Zda jde o „brání peněz“ nebo úsporné opatření v rámci konsolidačního balíčku, je předmětem politické interpretace priorit státu v oblasti kybernetické bezpečnosti."
+    },
+    {
+      "text": "Petice „Stojíme za kulturou“ má 18 000 podpisů a výzva „Oto, zabal to!“ má 91 000 podpisů, což je padesátinásobek hlasů, které pan Klempíř dostal ve volbách.",
+      "type": "citation",
+      "speaker": "Martin Leška",
+      "affiliation": "TOP 09",
+      "timestamp": "1/11:54",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3412_highlight_01.jpg",
+      "context": "Počty podpisů pod peticemi jsou veřejně dohledatelné údaje, které lze ověřit na příslušných petičních portálech. Tvrzení o „padesátinásobku“ je matematicky ověřitelné porovnáním s počtem preferenčních hlasů získaných konkrétním kandidátem v posledních volbách, kterých se účastnil."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kdo:** Michal Zuna (TOP 09)\n**Co:** Označil hnutí SPD za „ruskou pátou kolonu ve vládě Andreje Babiše“.\n**Proč:** Jde o ostrý politický útok na koaličního partnera vlády v kontextu bezpečnostní politiky, což je vysoce citlivé téma.\n**Čas:** 1/06:03",
+      "speaker": "Michal Zuna",
+      "affiliation": "TOP 09",
+      "timestamp": "1/06:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3412_controversy_00.jpg",
+      "context": "Označení politické strany za „ruskou pátou kolonu“ je subjektivní politické hodnocení a hodnotový úsudek, nikoliv faktické tvrzení, které lze objektivně potvrdit či vyvrátit. Nelze nezávisle ověřit jako fakt, jde o rétorickou figuru v rámci politického boje."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}
