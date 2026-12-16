@@ -1,0 +1,122 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-16T02:43:00",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3408",
+    "name": "Odborný kulatý stůl k aktuálním otázkám agrese a šikany žáků a studentů ve školách",
+    "classification": "Seminář",
+    "start_date": "2026-12-14T15:06",
+    "end_date": "2026-12-14T17:30",
+    "sources": [
+      "final/event_3408_2026-12-14_odborny-kulaty-stul-k-aktualnim-otazkam-agrese-a-s.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5906",
+        "playback_start": "2026-12-14T15:06:38",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "mixed",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání kulatého stolu se zaměřilo na problematiku agrese a šikany žáků a studentů ve školách. Cílem setkání bylo definovat klíčové problémy v oblasti legislativy a aplikační praxe, které přispívají k neefektivnímu řešení šikany, a zahájit proces vedoucí k legislativním změnám.\n\nSetkání iniciovala poslankyně Válková s cílem vytvořit pracovní platformu bez přítomnosti širokého spektra politiků, která by umožnila otevřenou a kritickou diskusi mezi odborníky, řediteli škol, zástupci ministerstva školství a dětským ombudsmanem. Důraz byl kladen na identifikaci konkrétních překážek, které ředitelům brání v efektivním řešení agresivního chování, a na hledání shody nad legislativními úpravami, které by školám poskytly větší oporu.",
+    "main_points": [
+      "**Helena Válková (Poslankyně)** — Organizátorka, zdůrazňuje potřebu legislativních změn a kritizuje současný stav, kdy je šikana často zametána pod koberec. `[1/02:03]`",
+      "**Martin Beneš (Dětský ombudsman)** — Upozorňuje, že šikana není novým tématem, ale společnost je na ni citlivější. Varuje před mediální stigmatizací dětí. Prosazuje posílení školních poradenských pracovišť. `[1/08:13]`",
+      "**Michaela Šťastná (MŠMT)** — Uvádí, že ministerstvo problém vnímá jako meziresortní a přiznává, že současná právní úprava neposkytuje školám rychlá řešení. `[1/12:12]`",
+      "**Ředitelé škol (Přibyl, Čápová, Špitová, Kinderman, Dragounová, Darfl, Dalacký)** — Shodují se na nárůstu agrese a kyberšikany, kritizují nedostatek financí na odborné pracovníky a neefektivitu správního řádu při řešení problémových žáků. `[1/18:00]`",
+      "**Dr. Michal Kolář (Odborník)** — Klíčovým nedostatkem je absence celoškolních programů a nedostatečné vzdělávání pedagogů. Kritizuje správní řízení jako nesmyslné. `[1/44:29]`",
+      "**František Tomášek (Emeritní ředitel)** — Poukazuje na závažný problém šikany učitelů ze strany rodičů a žáků. `[1/48:21]`"
+    ],
+    "outcome": "Nebyla přijata formální usnesení, ale došlo ke konsenzu v potřebě legislativní revize (zejména ve vztahu ke správnímu řádu a ochraně pedagogů). Účastníci se dohodli na zaslání konkrétních návrhů opatření do února 2027. Cílem je připravit podklady pro legislativní změny, které by měly být předloženy v Poslanecké sněmovně v průběhu roku 2027.",
+    "notes": "Přepis obsahuje četné chyby v diakritice a useknutá slova, nicméně věcný obsah diskuse je z kontextu zřetelný."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Helena Válková",
+        "person_id": "psp:person:6168",
+        "affiliation": "Poslanecká sněmovna"
+      },
+      {
+        "name": "Martin Beneš",
+        "person_id": "psp:person:6747",
+        "affiliation": "Dětský ombudsman"
+      },
+      {
+        "name": "Michaela Šťastná",
+        "person_id": null,
+        "affiliation": "MŠMT"
+      },
+      {
+        "name": "Michal Kolář",
+        "person_id": "psp:person:2233",
+        "affiliation": "Odborník na šikanu"
+      },
+      {
+        "name": "František Tomášek",
+        "person_id": "psp:person:4229",
+        "affiliation": "Asociace základních škol"
+      }
+    ],
+    "parties": [
+      "Poslanecká sněmovna"
+    ],
+    "institutions": [
+      "MŠMT",
+      "Česká školní inspekce"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Školní šikana je hrozivá a my vidíme jenom ten vrcholek toho ledovce, tak abychom ji nějakým způsobem nezametali pod stůl.",
+      "type": "paraphrase",
+      "speaker": "Helena Válková",
+      "affiliation": "Poslanecká sněmovna",
+      "timestamp": "1/20:19",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3408_highlight_00.jpg",
+      "context": "Výrok je hodnotící a metaforický, odkazuje na fenomén tzv. 'temné číslice' kriminality a šikany. Podle dat České školní inspekce je šikana ve školách dlouhodobě sledovaným problémem, přičemž její reálný výskyt je často vyšší, než kolik případů je oficiálně nahlášeno a řešeno."
+    },
+    {
+      "text": "Dostat žáka ze školy je dnes velký problém... správní řád vám to neusnadňuje, naopak.",
+      "type": "citation",
+      "speaker": "Dalacký",
+      "affiliation": "Ředitel školy",
+      "timestamp": "1/39:15",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3408_highlight_01.jpg",
+      "context": "Vyloučení žáka ze základní školy není podle zákona č. 561/2004 Sb. (školský zákon) možné, neboť v ČR platí povinná školní docházka. Ředitel může žáka pouze podmínečně vyloučit ze střední školy, nikoliv ze základní, což v praxi omezuje možnosti řešení extrémně agresivního chování."
+    },
+    {
+      "text": "Neexistuje žádný nástroj, který by chránil učitele proti rodičům, ačkoliv to školský zákon v paragrafu 22 deklaruje.",
+      "type": "paraphrase",
+      "speaker": "Karel Darfl",
+      "affiliation": "Ředitel školy",
+      "timestamp": "1/111:51",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3408_highlight_02.jpg",
+      "context": "Paragraf 22a zákona č. 561/2004 Sb. skutečně definuje práva pedagogických pracovníků, včetně práva na zajištění podmínek pro výkon pedagogické činnosti. V praxi však ředitelé a učitelé často uvádějí, že vymahatelnost těchto práv v konfrontaci s agresivními rodiči je nízká a chybí konkrétní prováděcí mechanismy ochrany."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Možnost vyloučení žáka ze základní školy/výuky.\n- **Kdo:** Ředitelé škol (např. Dalacký) a Dr. Kolář.\n- **Co:** Požadavek na možnost efektivněji vyloučit nebo omezit docházku agresivního žáka.\n- **Proč:** Je to kontroverzní z hlediska ústavního práva na vzdělání a povinné školní docházky.\n- **Čas:** 1/96:05",
+      "speaker": "Dalacký",
+      "affiliation": "Ředitel školy",
+      "timestamp": "1/96:05",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3408_controversy_00.jpg",
+      "context": "Požadavek naráží na čl. 33 Listiny základních práv a svobod, který zaručuje právo na bezplatné základní vzdělání. Změna legislativy umožňující vyloučení žáka ze základní školy by vyžadovala zásadní úpravu zákona o povinné školní docházce a pravděpodobně by čelila ústavněprávním námitkám."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
