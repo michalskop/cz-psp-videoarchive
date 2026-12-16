@@ -1,0 +1,89 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-16T14:17:48",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3422",
+    "name": "Tisková konference na téma zjednodušení zápisů do školek a prvních tříd",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-16T14:00",
+    "end_date": "2026-12-16T15:00",
+    "sources": [
+      "final/event_3422_2026-12-16_tiskova-konference-na-tema-zjednoduseni-zapisu-do-.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5921",
+        "playback_start": "2026-12-16T13:59:58",
+        "from_sec": 2
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Tisková konference se zaměřila na představení legislativního návrhu, který má za cíl zjednodušit a zdigitalizovat proces přijímacího řízení do mateřských a základních škol (včetně přestupů na 2. stupeň). Hlavním problémem, který návrh řeší, je současná praxe podávání více přihlášek, kdy jsou děti přijaty na několik škol současně, čímž blokují místa ostatním zájemcům a způsobují administrativní komplikace obcím i ředitelům.\n\nCílem je zavést systém priorit (obdobný jako u středních škol), snížit administrativní zátěž a zajistit státu centrální přehled o plnění povinné školní docházky. Návrh je připravován v úzké součinnosti s Ministerstvem školství a má podporu napříč poslaneckými kluby.",
+    "main_points": [
+      "**Neidentifikovaný řečník (Motoristé sobě)** — Představil návrh na digitalizaci zápisů. `[1/02:03]`\n    * **Mechanismus:** Zavedení systému priorit (max. 5 škol na přihlášce), kde systém přiřadí dítě na nejpreferovanější školu, na kterou bylo přijato.\n    * **Termíny:** Slavnostní zápisy se posunou až na dobu po rozřazení žáků, aby se předešlo zklamání dětí, které by se na školu nakonec nedostaly.\n    * **Data:** Stát získá poprvé centrální přehled o dětech, které neplní povinnou školní docházku, což usnadní práci obcím s rozšířenou působností.\n    * **Technické řešení:** Využití stávajícího systému DIPSy (používaného pro střední školy).\n    * **Harmonogram:** Účinnost od školního roku 2028/2029.",
+      "**Neidentifikovaný řečník (odpovědi na dotazy)** — Potvrdil, že systém bude volitelný (možnost podat přihlášku elektronicky i papírově) a že návrh je konzultován s Ministerstvem školství a ministrem Plagou. `[1/12:01]`"
+    ],
+    "outcome": "Návrh bude předložen jako společný pozměňující návrh k zákonu o registru ve vzdělávání. Existuje politická shoda napříč poslaneckými kluby (včetně opozice). Systém by měl být plně funkční pro zápisy na školní rok 2028/2029.",
+    "notes": "Přepis obsahuje v závěrečné části (od 15:00 dále) nesrozumitelné pasáže a halucinace (opakující se nesmyslné fráze o „nemocném návrhu“ a „očkování“), které nesouvisejí s tématem tiskové konference."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "neidentifikovaný řečník",
+        "person_id": null,
+        "affiliation": "Motoristé sobě"
+      }
+    ],
+    "parties": [
+      "Motoristé sobě"
+    ],
+    "institutions": [
+      "Ministerstvo školství",
+      "Poslanecká sněmovna"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Zavádíme pravidlo maximálně pěti škol na přihlášce, které se srovnají do priority.",
+      "type": "paraphrase",
+      "speaker": "neidentifikovaný řečník",
+      "affiliation": "Motoristé sobě",
+      "timestamp": "1/04:26",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3422_highlight_00.jpg",
+      "context": "Tvrzení je pravdivé. Podle novely školského zákona (zákon č. 284/2023 Sb.) platné od roku 2024 mají uchazeči o střední vzdělávání možnost podat přihlášky až na tři školy (v případě oborů s talentovou zkouškou až na pět), přičemž pořadí škol na přihlášce určuje prioritu přijetí."
+    },
+    {
+      "text": "V rámci této digitalizace budeme mít poprvé jako stát a jako ministerstvo školství tato data za celou republiku.",
+      "type": "citation",
+      "speaker": "neidentifikovaný řečník",
+      "affiliation": "Motoristé sobě",
+      "timestamp": "1/07:49",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3422_highlight_01.jpg",
+      "context": "Tvrzení je věcně správné. Systém DIPSy (Digitální přihlašovací systém) poprvé v historii ČR centralizoval data o všech přihláškách na střední školy v reálném čase, což ministerstvu školství (MŠMT) umožňuje okamžitý přehled o naplněnosti kapacit a preferencích žáků napříč celou republikou."
+    },
+    {
+      "text": "Předpokládá se, že se systém DIPSy rozroluje i pro přihlášky do základních a mateřských škol.",
+      "type": "citation",
+      "speaker": "neidentifikovaný řečník",
+      "affiliation": "Motoristé sobě",
+      "timestamp": "1/14:30",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3422_highlight_02.jpg",
+      "context": "Tvrzení je zavádějící. Ministerstvo školství zatím oficiálně nepotvrdilo plošné rozšíření systému DIPSy pro základní a mateřské školy; tyto stupně vzdělávání spadají pod odlišnou legislativu a zřizovatelskou působnost obcí, což technickou i administrativní integraci do centrálního systému komplikuje."
+    }
+  ],
+  "controversial": [],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
