@@ -1,0 +1,132 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-16T02:02:04",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3415",
+    "name": "Tisková konference poslaneckého klubu České pirátské strany",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-15",
+    "end_date": "2026-12-15",
+    "sources": [
+      "final/event_3415_2026-12-15_tiskova-konference-poslaneckeho-klubu-ceske-pirats.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5914",
+        "playback_start": "2026-12-15T12:37:38",
+        "from_sec": 2
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference Pirátů se zaměřila na kritiku vládních kroků v oblasti legislativy, kybernetické bezpečnosti a správy státních institucí. Hlavním cílem bylo představit pirátské návrhy na úpravu trestního řízení, reformu antimonopolního úřadu, posílení ochrany zvířat a kritiku vládního přístupu k nedávnému kybernetickému útoku na ministerstvo vnitra.\n\nPiráti vyjádřili obavy z oslabování právního státu a bezpečnosti země, přičemž kritizovali premiéra Andreje Babiše za hledání „obětních beránků“ místo systémových řešení.",
+    "main_points": [
+      "**Zdeněk Hřib (předseda Pirátů)** — Navrhuje vypustit z novely trestního řízení změny, které by podle něj mohly pomoci premiéru Babišovi vyhnout se soudu v kauze Čapí hnízdo. Varuje, že tyto změny mohou zkomplikovat a prodloužit soudní procesy pro oběti trestných činů. `[1/01:15]`",
+      "**Michaela Moricová (poslankyně)** — Kritizuje premiéra Babiše za útoky na NÚKIB po kybernetickém útoku na ministerstvo vnitra. Požaduje stabilní financování kybernetické bezpečnosti a dostatek odborníků. `[1/03:15]`",
+      "**Ivan Bartoš (místopředseda klubu)** — Prosazuje reformu antimonopolního úřadu, která by zavedla rozhodování v senátech a veřejná slyšení kandidátů. Kritizuje netransparentní výběrové řízení na šéfa úřadu. `[1/05:15]`",
+      "**Jana Patková (poslankyně)** — Představila návrhy na ochranu zvířat: vyšší tresty za týrání, rozšíření ochrany na všechny obratlovce, kastrační programy pro kočky a zákaz nelegálního množení šelem. `[1/10:02]`",
+      "**Katerina Demetrashvili (poslankyně)** — Podporuje zavedení „dětského certifikátu“ pro pracovníky s dětmi a vytvoření samostatného trestného činu pro „drink spiking“. `[1/12:04]`"
+    ],
+    "outcome": "Piráti se hodlají v nadcházejících dnech ve Sněmovně soustředit na prosazení reformy antimonopolního úřadu, odmítnutí problematických změn v trestním řízení a podporu zákonů na ochranu zvířat a dětí. V otázce zahraničních misí budou požadovat operativní řešení ze strany vlády, aby nedošlo k mezinárodním komplikacím.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Zdeněk Hřib",
+        "person_id": "psp:person:6552",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Michaela Moricová",
+        "person_id": "psp:person:7024",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Ivan Bartoš",
+        "person_id": "psp:person:6433",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Jana Patková",
+        "person_id": "psp:person:7032",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Katerina Demetrashvili",
+        "person_id": "psp:person:6999",
+        "affiliation": "Piráti"
+      }
+    ],
+    "parties": [
+      "Česká pirátská strana",
+      "SPD"
+    ],
+    "institutions": [
+      "NÚKIB",
+      "Antimonopolní úřad",
+      "Poslanecká sněmovna"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Piráti chtějí, aby se lidé v naší zemi mohli spolehnout na spravedlnost, tedy, že oběti trestných činů tady nebudou čekat roky na rozsudek.",
+      "type": "citation",
+      "speaker": "Zdeněk Hřib",
+      "affiliation": "Piráti",
+      "timestamp": "1/00:34",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3415_highlight_00.jpg",
+      "context": "Délka soudních řízení je dlouhodobým problémem české justice. Podle výročních zpráv Ministerstva spravedlnosti ČR se průměrná délka řízení v trestních věcech liší podle stupně soudů, přičemž v řadě případů skutečně přesahuje jeden rok."
+    },
+    {
+      "text": "Od premiéra máme právo očekávat, že bude hledat řešení, ne domnělé viníky.",
+      "type": "citation",
+      "speaker": "Michaela Moricová",
+      "affiliation": "Piráti",
+      "timestamp": "1/03:52",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3415_highlight_01.jpg",
+      "context": "Jde o politické hodnocení stylu vládnutí a komunikace premiéra. Toto tvrzení nelze fakticky ověřit, neboť jde o subjektivní očekávání a politickou kritiku opozičního subjektu."
+    },
+    {
+      "text": "O veřejných zakázkách nebude rozhodovat jeden nejvyšší šéf, ale rozhodovat tři odborníci, tzv. senáty.",
+      "type": "citation",
+      "speaker": "Ivan Bartoš",
+      "affiliation": "Piráti",
+      "timestamp": "1/08:46",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3415_highlight_02.jpg",
+      "context": "Tento výrok odkazuje na návrh reformy zadávání veřejných zakázek. Zavedení rozhodování kolektivními orgány (senáty) namísto jednotlivců je legislativní návrh, který má sloužit jako prevence korupce, nikoliv stávající zákonný stav."
+    },
+    {
+      "text": "Kdo vědomě přejde přes odmítnutí, sahá na svobodu druhého stejně jako ten, kdo to udělá potají.",
+      "type": "citation",
+      "speaker": "Katerina Demetrashvili",
+      "affiliation": "Piráti",
+      "timestamp": "1/14:23",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3415_highlight_03.jpg",
+      "context": "Výrok se týká etické a právní definice souhlasu v kontextu sexuálního násilí. V českém právním řádu (trestní zákoník č. 40/2009 Sb.) probíhá odborná debata o redefinici znásilnění na základě modelu „ne znamená ne“ či „ano znamená ano“."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kdo:** Zdeněk Hřib (předseda Pirátů)\n**Co:** Obvinil vládu, že účelově mění pravidla trestního řízení, aby pomohla premiéru Babišovi vyhnout se soudu.\n**Proč:** Jde o přímé napadení integrity premiéra v souvislosti s jeho trestním stíháním, což je politicky vysoce citlivé téma.\n**Čas:** 1/01:15",
+      "speaker": "Zdeněk Hřib",
+      "affiliation": "Piráti",
+      "timestamp": "1/01:15",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3415_controversy_00.jpg",
+      "context": "Tvrzení o účelové změně pravidel trestního řízení je politickou interpretací legislativního procesu. V kauze Čapí hnízdo bylo trestní stíhání pravomocně zastaveno soudy, přičemž procesní pravidla se v průběhu let měnila standardním legislativním procesem v Parlamentu ČR."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

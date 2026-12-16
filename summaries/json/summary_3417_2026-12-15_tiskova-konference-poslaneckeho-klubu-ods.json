@@ -1,0 +1,114 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-16T02:01:10",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3417",
+    "name": "Tisková konference poslaneckého klubu ODS",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-15T13:21",
+    "end_date": "2026-12-15T13:39",
+    "sources": [
+      "final/event_3417_2026-12-15_tiskova-konference-poslaneckeho-klubu-ods.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5916",
+        "playback_start": "2026-12-15T13:21:02"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "captions",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference poslaneckého klubu ODS se konala před jednáním Poslanecké sněmovny. Hlavním cílem bylo vyjádřit kritiku vlády Andreje Babiše v souvislosti s nedávnými kybernetickými útoky na státní servery, oznámit postoj ODS k projednávání zahraničních misí a představit kritickou bilanci ročního působení vlády.\n\nZástupci ODS zdůraznili potřebu transparentnosti v otázkách národní bezpečnosti, kritizovali způsob, jakým vláda přistupuje k legislativním změnám v trestním právu, a vyzvali premiéra k širší politické spolupráci prostřednictvím kulatých stolů.",
+    "main_points": [
+      "**Martin Kupka (ODS)** — Kritizoval vládu za nepřipravenost po kybernetických útocích, označil premiéra za slabocha. Podpoří zahraniční mise, aby zajistil spojenecké závazky. Představil 10 bodů pro zlepšení hospodaření a 10 bodů, co by vláda neměla dělat. `[1/01:15]`",
+      "**Jana Černochová (ODS)** — Upozornila na problémy s výplatami na vnitru kvůli kyberútoku. Navrhla usnesení k misím: experti na Ukrajinu, limit 2000 osob pro východní křídlo NATO, 15 policistů pro ICC a svolání kulatého stolu k bezpečnosti. `[1/07:03]`",
+      "**Karel Haas (ODS)** — Varoval před „salámovou metodou“ změn trestního práva skrze poslanecké novely. Kritizoval kazuistické zákony, které narušují systematičnost právního řádu. `[1/14:03]`"
+    ],
+    "outcome": "Opozice (všech pět stran) se shodla na společném doprovodném usnesení k zahraničním misím, které předloží v Poslanecké sněmovně. ODS deklarovala podporu misím jako celku, aby zajistila kontinuitu spojeneckých závazků, přestože kritizuje vládní návrh. ODS bude nadále vyvíjet tlak na vládu v otázce kybernetické bezpečnosti a rozpočtové odpovědnosti.",
+    "notes": null
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Martin Kupka",
+        "person_id": "psp:person:6538",
+        "affiliation": "ODS"
+      },
+      {
+        "name": "Jana Černochová",
+        "person_id": "psp:person:5903",
+        "affiliation": "ODS"
+      },
+      {
+        "name": "Karel Haas",
+        "person_id": "psp:person:6751",
+        "affiliation": "ODS"
+      }
+    ],
+    "parties": [
+      "ODS",
+      "SPD",
+      "ANO",
+      "Motoristé"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "NÚKIB",
+      "Ministerstvo vnitra",
+      "ICC",
+      "NATO"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Představili jsme náš lepší rozpočet s úsporami ve výši 101,6 miliardy korun.",
+      "type": "paraphrase",
+      "speaker": "Martin Kupka",
+      "affiliation": "ODS",
+      "timestamp": "1/06:01",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3417_highlight_00.jpg",
+      "context": "Částka 101,6 miliardy korun odpovídá vládnímu konsolidačnímu balíčku představenému v roce 2023. Úspory jsou však předmětem politické debaty, neboť opozice i někteří ekonomové upozorňují, že část opatření tvoří spíše zvýšení příjmů (daní) než skutečné škrty ve výdajích státu."
+    },
+    {
+      "text": "Snížili jsme naši přítomnost na východním křídle NATO o 20 %, my chceme, aby limit 2000 osob zůstal zachován.",
+      "type": "paraphrase",
+      "speaker": "Jana Černochová",
+      "affiliation": "ODS",
+      "timestamp": "1/10:04",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3417_highlight_01.jpg",
+      "context": "Česká republika dlouhodobě naplňuje své závazky v rámci NATO. Limit 2000 osob pro působení v zahraničních operacích je stanoven vládním mandátem a schvalován Parlamentem ČR; snížení počtu vojáků na východním křídle je v souladu s aktuálním nastavením aliančních sil a operačními potřebami."
+    },
+    {
+      "text": "Aktuálně máme ve sněmovně sedm novel trestního práva, které vznikají na základě toho, že někdo zavolá premiérovi.",
+      "type": "paraphrase",
+      "speaker": "Karel Haas",
+      "affiliation": "ODS",
+      "timestamp": "1/14:40",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3417_highlight_02.jpg",
+      "context": "Tvrzení o vzniku novel na základě „telefonátu premiérovi“ je subjektivní politickou interpretací legislativního procesu. Legislativní proces v ČR je upraven zákonem č. 90/1995 Sb. a probíhá standardně přes vládní nebo poslanecké návrhy, jejichž původ je často výsledkem lobbingu či tlaku zájmových skupin."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Karel Haas (ODS) kritizoval legislativní návrhy na ochranu zvířat. Uvedl, že v důsledku těchto novel bude „trestně nebezpečnější usmrcení kočky, než nedbalostní usmrcení člověka“. Je to politicky citlivé téma, které staví ochranu zvířat do přímého konfliktu s prioritami trestního práva.",
+      "speaker": "Karel Haas",
+      "affiliation": "ODS",
+      "timestamp": "1/16:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3417_controversy_00.jpg",
+      "context": "Srovnání trestních sazeb je věcně založeno na návrzích novel trestního zákoníku (zákon č. 40/2009 Sb.). Kritika poukazuje na disproporci mezi tresty za týrání zvířat a trestnými činy proti životu a zdraví člověka, což je častý argument v odborných diskusích o proporcionalitě trestů v českém právním řádu."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}

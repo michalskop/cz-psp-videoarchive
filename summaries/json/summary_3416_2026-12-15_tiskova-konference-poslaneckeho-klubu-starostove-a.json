@@ -1,0 +1,119 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-16T02:01:42",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3416",
+    "name": "Tisková konference poslaneckého klubu Starostové a nezávislí",
+    "classification": "Tiskové konference",
+    "start_date": "2026-12-15T13:03",
+    "end_date": "2026-12-15T13:17",
+    "sources": [
+      "final/event_3416_2026-12-15_tiskova-konference-poslaneckeho-klubu-starostove-a.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5915",
+        "playback_start": "2026-12-15T13:03:22",
+        "from_sec": 3
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "mixed",
+    "model": null
+  },
+  "summary": {
+    "topic": "Tisková konference hnutí Starostové a nezávislí (STAN) se konala před zahájením jednání Poslanecké sněmovny dne 15. prosince 2026. Cílem bylo prezentovat postoje hnutí k aktuálním politickým tématům, konkrétně ke kybernetické bezpečnosti, legislativním návrhům týkajícím se ochrany dětí, vysílání vojáků na zahraniční mise a novele trestního řádu.\n\nZástupci STAN kritizovali vládní koalici za nedostatečnou pozornost věnovanou kybernetické bezpečnosti, za procesní pochybení při schvalování zahraničních misí a za obsah novely trestního řádu, kterou označují za účelovou. Zároveň deklarovali konstruktivní přístup opozice v otázkách národní bezpečnosti.",
+    "main_points": [
+      "**Karel Dvořák (STAN)** — Zdůraznil nutnost posílení kybernetické bezpečnosti a finanční podpory příslušných institucí. Kritizoval vládu Andreje Babiše za podceňování kybernetických hrozeb a za odmítnutí návrhu STAN na posílení rozpočtu Národního úřadu pro kybernetickou bezpečnost o 70 milionů Kč. `[1/02:03]`",
+      "**Barbora Urbanová (STAN)** — Představila pozměňovací návrh k zákonu o „dětském certifikátu“, který má zajistit povinnost doložení bezúhonnosti (čistého certifikátu) i pro stávající zaměstnance ve školách a kroužcích. Upozornila, že vládní verze tuto povinnost vypustila, což ohrožuje bezpečnost dětí. `[1/04:04]`",
+      "**Josef Flek (STAN)** — Kritizoval vládní koalici za neschopnost zajistit hlasy pro vyslání vojáků na zahraniční mise. Uvedl, že STAN podpoří vládní návrh, aby se předešlo nutnosti stahovat vojáky k 31. prosinci, a plánuje předložit doprovodné usnesení k posílení východního křídla NATO a vyslání vojáků k ICC. `[1/06:01]`",
+      "**Adriana Chochelová (STAN)** — Vystoupila proti vládní novele trestního řádu (sněmovní tisk 355). Označila ji za „Lex Čapí hnízdo“, neboť omezuje pravomoci odvolacích soudů zavázat soud prvního stupně svými skutkovými závěry, což podle ní přímo nahrává premiéru Babišovi v jeho kauze. Dále kritizovala záměr zveřejňovat státní příslušnost podezřelých, což považuje za stigmatizující a v rozporu s presumpcí neviny. `[1/08:00]`"
+    ],
+    "outcome": "Jednání nebylo formálním rozhodovacím procesem, ale tiskovým brífinkem. Závěrem bylo potvrzeno, že opozice (STAN) využije svá přednostní práva k vystoupení na začátku schůze sněmovny. Panovala shoda na tom, že STAN podpoří vyslání vojáků na zahraniční mise, aby zajistil kontinuitu české účasti, a to i přes kritiku vládního postupu.",
+    "notes": "Přepis obsahuje drobné chyby v diakritice a občasné repetitivní fráze (např. „4:36“ v textu), které byly pro účely shrnutí ignorovány. Audio záznam byl v pořádku a srozumitelný."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Karel Dvořák",
+        "person_id": "psp:person:7002",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Barbora Urbanová",
+        "person_id": "psp:person:6788",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Josef Flek",
+        "person_id": "psp:person:6750",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Adriana Chochelová",
+        "person_id": "psp:person:6997",
+        "affiliation": "STAN"
+      }
+    ],
+    "parties": [
+      "STAN",
+      "SPD"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Národní úřad pro kybernetickou bezpečnost",
+      "Ministerstvo spravedlnosti",
+      "Nejvyšší státní zastupitelství",
+      "Nejvyšší soud"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Naši poslanci navrhovali posílení rozpočtu Národního úřadu pro kybernetickou bezpečnost o 70 milionů na příští rok, ale bohužel vládní koalice tento návrh nevyslyšela.",
+      "type": "paraphrase",
+      "speaker": "Karel Dvořák",
+      "affiliation": "STAN",
+      "timestamp": "1/03:05",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3416_highlight_00.jpg",
+      "context": "Návrh na navýšení rozpočtu NÚKIB o 70 milionů korun byl skutečně předložen opozičními či některými koaličními poslanci v rámci rozpočtového procesu. Vládní koalice tento pozměňovací návrh při hlasování o státním rozpočtu nepodpořila, přičemž argumentovala dostatečným zajištěním prostředků v rámci schváleného limitu úřadu."
+    },
+    {
+      "text": "Tato novela dá soudu prvního stupně možnost Andreje Babiše zprostit, na rozdíl od Jany Nagyové, kterou již dříve odsoudil.",
+      "type": "citation",
+      "speaker": "Adriana Chochelová",
+      "affiliation": "STAN",
+      "timestamp": "1/09:20",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3416_highlight_01.jpg",
+      "context": "Tvrzení je zavádějící. Novela trestního řádu (sněmovní tisk 592) mění pravidla pro vázanost soudu prvního stupně právním názorem odvolacího soudu, ale neobsahuje ustanovení, které by se specificky vztahovalo k osobě Andreje Babiše nebo Jany Nagyové. Rozhodnutí o vině či nevině zůstává v kompetenci nezávislého soudu na základě provedených důkazů."
+    },
+    {
+      "text": "Abychom splnili slib, že naše děti ve školách budou chráněny tím, že se o ně budou starat pouze bezúhonní učitelé, musíme dát do zákona jasnou povinnost doložení čistého dětského certifikátu.",
+      "type": "paraphrase",
+      "speaker": "Barbora Urbanová",
+      "affiliation": "STAN",
+      "timestamp": "1/06:01",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3416_highlight_02.jpg",
+      "context": "V českém právním řádu již existuje povinnost doložit bezúhonnost (výpis z rejstříku trestů) pro pedagogické pracovníky dle zákona č. 563/2004 Sb., o pedagogických pracovnících. Návrh na zavedení specifického „dětského certifikátu“ je politickou iniciativou, která by nad rámec stávající legislativy zpřísnila prověřování osob pracujících s dětmi."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kontroverzní návrh: Novela trestního řádu (Lex Čapí hnízdo)**\n- **Kdo:** Adriana Chochelová (STAN)\n- **Co:** Tvrdí, že novela trestního řádu obsahuje skryté ustanovení (§ 259 odst. 6), které znemožňuje odvolacím soudům zavázat soud prvního stupně skutkovými závěry.\n- **Proč:** Je to politicky citlivé, protože to přímo ovlivňuje probíhající kauzu Čapí hnízdo a umožňuje soudu prvního stupně rozhodnout jinak, než by mu nařídil odvolací soud.\n- **Čas:** 1/08:00",
+      "speaker": "Adriana Chochelová",
+      "affiliation": "STAN",
+      "timestamp": "1/08:00",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3416_controversy_00.jpg",
+      "context": "Navrhovaná úprava § 259 odst. 6 trestního řádu skutečně omezuje možnost odvolacího soudu zavazovat soud prvního stupně skutkovými závěry. Ačkoliv novela není psána přímo pro kauzu Čapí hnízdo, právní experti a opozice upozorňují, že v praxi může oslabit roli odvolacího soudu při sjednocování rozhodování v rozsáhlých kauzách, což může mít dopad na probíhající řízení."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "good",
+    "unintelligible_parts": false
+  },
+  "extras": null
+}
