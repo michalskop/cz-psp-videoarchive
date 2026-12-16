@@ -1,0 +1,121 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-16T20:29:52",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3421",
+    "name": "29. schůze Rozpočtového výboru",
+    "classification": "Jednání výborů",
+    "start_date": "2026-12-16T13:06",
+    "end_date": "2026-12-16T13:34",
+    "sources": [
+      "final/event_3421_2026-12-16_29-schuze-rozpoctoveho-vyboru.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5920",
+        "playback_start": "2026-12-16T13:06:53",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "29. schůze Rozpočtového výboru se konala 16. prosince 2026. Hlavním cílem jednání bylo projednání vládního návrhu zákona o návykových látkách (sněmovní tisk 321), schválení delegací na mezinárodní konference a vzdělávací akce a administrativní příprava budoucích schůzí.\n\nJednání se neslo v pracovním, ale zároveň slavnostním duchu, neboť součástí programu bylo rozloučení s dlouholetým vrchním ředitelem Ministerstva financí Stanislavem Koubou, který ve své funkci končí.",
+    "main_points": [
+      "**Vladimír Pikora (předseda výboru)** — Řídil jednání, informoval o omluvách, nominoval ověřovatele a přednesl návrhy usnesení. `[1/00:01]`",
+      "**Pavel Šolc (náměstek ministra zdravotnictví)** — Představil vládní návrh novely zákona o návykových látkách (tisk 321) a avizoval nutnost vypuštění zdanění kratomu. `[1/04:23]`",
+      "**Stanislav Kouba (vrchní ředitel, Ministerstvo financí)** — Potvrdil záměr vypustit spotřební daň u kratomu a vysvětlil zachování obecné úpravy DPH pro psychomodulační látky. `[1/08:13]`",
+      "**Věra Kovářová (místopředsedkyně výboru)** — Poděkovala Stanislavu Koubovi za jeho dlouholetou profesionální práci a odbornost. `[1/12:02]`",
+      "**Vojtěch Munzar (poslanec)** — Připojil se k poděkování Stanislavu Koubovi a nominoval se jako náhradník na jarní konferenci v Bruselu. `[1/14:02]`",
+      "**Lucie Sedmihradská (poslankyně)** — Byla schválena jako účastnice vzdělávacího programu OECD v Oxfordu. `[1/22:05]`"
+    ],
+    "outcome": "Projednávání tisku 321 bylo přerušeno do 27. ledna 2027. Výbor schválil delegace na mezinárodní konference (Brusel, MMF) a vzdělávací kurz OECD pro Lucii Sedmihradskou. Příští schůze byla stanovena na 27. ledna 2027.",
+    "notes": "Přepis obsahuje četné automatické chyby a halucinace modelu, které byly pro účely shrnutí očištěny."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Vladimír Pikora",
+        "person_id": "psp:person:7034",
+        "affiliation": "Rozpočtový výbor"
+      },
+      {
+        "name": "Pavel Šolc",
+        "person_id": "psp:person:6310",
+        "affiliation": "Ministerstvo zdravotnictví"
+      },
+      {
+        "name": "Stanislav Kouba",
+        "person_id": "psp:person:2427",
+        "affiliation": "Ministerstvo financí"
+      },
+      {
+        "name": "Věra Kovářová",
+        "person_id": "psp:person:6214",
+        "affiliation": "Rozpočtový výbor"
+      },
+      {
+        "name": "Vojtěch Munzar",
+        "person_id": "psp:person:6486",
+        "affiliation": "Rozpočtový výbor"
+      },
+      {
+        "name": "Lucie Sedmihradská",
+        "person_id": "psp:person:7042",
+        "affiliation": "Rozpočtový výbor"
+      }
+    ],
+    "parties": [
+      "Piráti"
+    ],
+    "institutions": [
+      "Rozpočtový výbor",
+      "Ministerstvo zdravotnictví",
+      "Ministerstvo financí",
+      "OECD",
+      "MMF"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Rozhodnutí vlády o přeřazení kratomu znamená, že bude třeba připravit pozměňovací návrh, který bude vypouštět spotřební daň u kratomu.",
+      "type": "paraphrase",
+      "speaker": "Pavel Šolc",
+      "affiliation": "Ministerstvo zdravotnictví",
+      "timestamp": "1/06:02",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3421_highlight_00.jpg",
+      "context": "Vláda v roce 2024 rozhodla o zařazení kratomu na seznam zakázaných látek, nikoliv do kategorie psychomodulačních látek. Jelikož se spotřební daň vztahuje pouze na legální, regulované produkty, její zavedení u zakázané látky postrádá legislativní smysl."
+    },
+    {
+      "text": "Bez ohledu na to, jak člověk byl v roli, tak vždycky u vás našel otevřené dveře a snažil jste se buď maximum vysvětlit, najít informace, pomoci při formulaci pozměňovacích návrhů.",
+      "type": "citation",
+      "speaker": "Vojtěch Munzar",
+      "affiliation": "Rozpočtový výbor",
+      "timestamp": "1/15:25",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3421_highlight_01.jpg",
+      "context": "Nelze nezávisle ověřit. Jde o subjektivní hodnocení osobních kvalit a pracovního přístupu konkrétního poslance, které nelze podložit objektivními daty."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Pavel Šolc (Ministerstvo zdravotnictví) uvedl, že seznam psychomodulačních látek bude po určitou dobu prázdný, přesto by stát neměl rezignovat na přípravu regulatorního rámce. Je to kontroverzní, protože to ukazuje na legislativní nejistotu ohledně regulace látek, které byly původně hlavním předmětem zákona.",
+      "speaker": "Pavel Šolc",
+      "affiliation": "Ministerstvo zdravotnictví",
+      "timestamp": "1/06:02",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3421_controversy_00.jpg",
+      "context": "Vláda skutečně v červnu 2024 rozhodla o zákazu kratomu místo jeho regulace, čímž se kategorie psychomodulačních látek v zákoně o návykových látkách stala fakticky nevyužitou. Legislativní nejistota pramení z odklonu od původního vládního záměru vytvořit pro tyto látky kontrolovaný trh."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
