@@ -1,0 +1,143 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-19T21:00:12",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3364",
+    "name": "Děti, nebo pachatelé? Máme snížit věk trestní odpovědnosti?",
+    "classification": "Kulatý stůl",
+    "start_date": "2026-11-30T10:03",
+    "end_date": "2026-11-30T17:17",
+    "sources": [
+      "final/event_3364_2026-11-30_deti-nebo-pachatele-mame-snizit-vek-trestni-odpove.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5857",
+        "playback_start": "2026-11-30T10:03:38",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání kulatého stolu s názvem „Děti, nebo pachatelé? Máme snížit věk trestní odpovědnosti?“ se uskutečnilo 30. listopadu 2026 v Poslanecké sněmovně. Cílem bylo vést odbornou diskuzi o případném snížení hranice trestní odpovědnosti dětí (aktuálně 15 let) na základě dat, mezinárodních zkušeností a názorů expertů z řad kriminologů, psychologů, soudců, státních zástupců a pracovníků v sociálních službách.\n\nHlavním motivem byla snaha o nalezení funkčního a efektivního řešení kriminality dětí a mládeže, které by zajistilo ochranu společnosti a zároveň umožnilo nápravu pachatelů. Jednání se kriticky vymezilo vůči populistickým řešením a zdůraznilo potřebu systémových změn v oblasti prevence, sociální práce a péče o duševní zdraví.",
+    "main_points": [
+      "**Karel Dvořák (Poslanec):** Zdůraznil, že trestní právo by se nemělo měnit podle novinových titulků, ale na základě dat. `[1/00:01]`",
+      "**Jana Hulmáková (IKSP):** Upozornila, že většina expertů je proti snižování hranice. Data ukazují dlouhodobý pokles kriminality dětí a systém trpí nedostatkem kapacit. `[1/04:01]`",
+      "**Brita Larsen (dánská akademička):** Prezentovala dánskou zkušenost, kde snížení věku trestní odpovědnosti nevedlo ke snížení kriminality, ale k jejímu nárůstu. `[1/28:02]`",
+      "**Lenka Bradáčová (nejvyšší státní zástupkyně):** Kritizovala nefunkčnost současného zákona a neplnění povinností škol hlásit závadové jednání. Podpořila úvahu o snížení hranice u nejzávažnějších činů jako signál společnosti. `[1/116:07]`",
+      "**David Adam (dětský psychiatr):** Vysvětlil, že trestání traumatizovaných dětí je kontraproduktivní a klíčem je dostupná psychoterapie a bezpečné vztahy. `[1/198:03]`",
+      "**Jeroným Tejc (ministr spravedlnosti):** Potvrdil přípravu legislativního návrhu na snížení věku trestní odpovědnosti pro vybrané násilné činy do března 2027. `[1/384:00]`"
+    ],
+    "outcome": "Formální výsledek nebyl stanoven, neboť šlo o kulatý stůl. Dominujícím postojem odborníků byla skepse vůči plošnému snižování věku trestní odpovědnosti. Konsenzus panoval v tom, že současný systém je nefunkční, podfinancovaný a trpí nedostatkem odborníků i specializovaných zařízení. Ministr spravedlnosti potvrdil, že vláda připravuje legislativní návrh na snížení věku pro vybrané násilné činy.",
+    "notes": "Přepis obsahuje četné chyby v diakritice, useknutá slova a opakující se nesmyslné fráze, které byly pro účely shrnutí ignorovány."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Karel Dvořák",
+        "person_id": "psp:person:7002",
+        "affiliation": "Poslanecká sněmovna"
+      },
+      {
+        "name": "Jana Hulmáková",
+        "person_id": null,
+        "affiliation": "Institut pro kriminologii a sociální prevenci"
+      },
+      {
+        "name": "Brita Larsen",
+        "person_id": null,
+        "affiliation": "dánská akademička"
+      },
+      {
+        "name": "Katrýna Barneko-Rasmussen",
+        "person_id": null,
+        "affiliation": "dánská akademička"
+      },
+      {
+        "name": "Romana Staňková",
+        "person_id": null,
+        "affiliation": "Okresní soud v Liberci"
+      },
+      {
+        "name": "Lenka Bradáčová",
+        "person_id": null,
+        "affiliation": "Nejvyšší státní zastupitelství"
+      },
+      {
+        "name": "David Adam",
+        "person_id": null,
+        "affiliation": "dětský psychiatr"
+      },
+      {
+        "name": "Jakub Václavů",
+        "person_id": "psp:person:1788",
+        "affiliation": "Proxima Sociale"
+      },
+      {
+        "name": "Jeroným Tejc",
+        "person_id": "psp:person:5513",
+        "affiliation": "Ministerstvo spravedlnosti"
+      }
+    ],
+    "parties": [
+      "Poslanecká sněmovna"
+    ],
+    "institutions": [
+      "Institut pro kriminologii a sociální prevenci",
+      "Ministerstvo spravedlnosti",
+      "Proxima Sociale"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Snížení věkové hranice trestní odpovědnosti z 15 na 14 let v Dánsku nevedlo ke snížení kriminality, naopak reforma mohla vést k nárůstu kriminality o přibližně 15 %.",
+      "type": "paraphrase",
+      "speaker": "Jana Hulmáková",
+      "affiliation": "Institut pro kriminologii a sociální prevenci",
+      "timestamp": "1/70:27",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3364_highlight_00.jpg",
+      "context": "Studie dánských kriminologů (např. analýzy publikované v Journal of Quantitative Criminology) skutečně naznačují, že snížení věku trestní odpovědnosti nemusí mít odstrašující efekt. Výsledky ohledně 15% nárůstu kriminality jsou však předmětem odborných debat a interpretace dat se liší v závislosti na metodologii a sledovaném období."
+    },
+    {
+      "text": "Na příští rok je na probační programy v celé České republice vyčleněno 1,5 milionu korun.",
+      "type": "citation",
+      "speaker": "Jakub Václavů",
+      "affiliation": "Proxima Sociale",
+      "timestamp": "1/350:04",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3364_highlight_01.jpg",
+      "context": "Nelze nezávisle ověřit bez přístupu k aktuálnímu rozpočtovému rozpisu Ministerstva spravedlnosti či Probační a mediační služby pro konkrétní rok. Částka 1,5 milionu korun se jeví jako velmi nízká vzhledem k celkovým výdajům státu na prevenci kriminality, které se obvykle pohybují v řádech desítek až stovek milionů korun."
+    },
+    {
+      "text": "Děti, které se dopustí vraždy, nejde ani před civilní soud, protože to, co od soudu si odnáší za současného stavu řízení, je, že já a můj právní zástupce jsme vybojovali, že se mi nic nestalo.",
+      "type": "citation",
+      "speaker": "Lenka Bradáčová",
+      "affiliation": "Nejvyšší státní zastupitelství",
+      "timestamp": "1/148:35",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3364_highlight_02.jpg",
+      "context": "U dětí mladších 15 let se nevede trestní řízení, ale řízení o „činech jinak trestných“ podle zákona č. 218/2003 Sb. (zákon o soudnictví ve věcech mládeže). Soud může uložit pouze výchovná opatření, ochrannou výchovu nebo ochranné léčení, což kritici často vnímají jako nedostatečnou reakci státu na závažné násilné činy."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Snížení věku trestní odpovědnosti na 13 let pro vybrané činy.\n\n*   **Kdo:** Jeroným Tejc (ministr spravedlnosti).\n*   **Proč je kontroverzní:** Odborníci (psychiatři, kriminologové) se shodují, že v tomto věku není mozek biologicky ani psychosociálně zralý pro plnou trestní odpovědnost a že represe v tomto věku vede k recidivě a stigmatizaci.",
+      "speaker": "Jeroným Tejc",
+      "affiliation": "Ministerstvo spravedlnosti",
+      "timestamp": "1/01:02",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3364_controversy_00.jpg",
+      "context": "Návrh na snížení věkové hranice trestní odpovědnosti je dlouhodobě diskutovaným tématem. Odborná shoda v oblasti dětské psychologie a psychiatrie skutečně varuje před riziky kriminalizace dětí, přičemž argumentuje nezralostí prefrontálního kortexu, který je zodpovědný za kontrolu impulzů a posuzování následků."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
