@@ -1,0 +1,114 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-20T14:22:56",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3420",
+    "name": "15. schůze Výboru pro zdravotnictví",
+    "classification": "Jednání výborů",
+    "start_date": "2026-12-16T07:31",
+    "end_date": "2026-12-16T08:59",
+    "sources": [
+      "final/event_3420_2026-12-16_15-schuze-vyboru-pro-zdravotnictvi.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5919",
+        "playback_start": "2026-12-16T07:31:53",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Hlavním bodem jednání bylo projednání vládního návrhu zákona (sněmovní tisk č. 153), kterým se mění zákon o regulaci reklamy a zákon o zdravotnických prostředcích. Cílem novely je implementace evropských nařízení, zpřesnění pravidel pro reklamu na humánní léčivé přípravky a diagnostické prostředky a především úprava reklamy na kojeneckou výživu.\n\nJednání bylo silně ovlivněno nedávnou kauzou kontaminace kojenecké výživy (cereulid), která vyvolala debatu o nezávislosti lékařů na výrobcích umělé výživy a o nedostatečné či opožděné reakci státních orgánů a odborných společností. Výbor se zabýval řadou pozměňovacích návrhů, které se týkají jak zpřísnění regulace reklamy, tak podmínek pro vzdělávání zdravotníků a pacientské programy.",
+    "main_points": [
+      "**Eduard Muřický (MPO)** — Představil návrh, postoj ministerstva k regulaci kojenecké výživy je neutrální, varuje před plošným zákazem. `[1/04:02]`",
+      "**Zdena Němečková (ODS)** — Zpravodajka, zdůraznila potřebu vymahatelnosti práva a dozorových mechanismů. `[1/12:06]`",
+      "**Lumír Kantor (Senát)** — Varoval před kolektivní vinou pediatrů a rizikem omezení léčby metabolických poruch. `[1/16:07]`",
+      "**Tatiana Malá (ANO)** — Předkladatelka návrhu na zpřísnění regulace, cílem je eliminovat vliv marketingu na lékaře. `[1/24:07]`",
+      "**Bohumil Šťastný (poslanec)** — Kritizoval liknavost odborných společností, navrhl regulaci pacientských programů. `[1/38:23]`",
+      "**Adam Vojtěch (ministr zdravotnictví)** — Obhajoval pacientské programy jako legitimní zdroj informací pro pacienty. `[1/58:00]`"
+    ],
+    "outcome": "Výbor pro zdravotnictví přerušil projednávání vládního návrhu zákona. Další jednání je plánováno na leden 2027.",
+    "notes": "Přepis obsahuje automatické chyby a repetitivní fráze, které byly pro účely shrnutí ignorovány."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Eduard Muřický",
+        "person_id": null,
+        "affiliation": "MPO"
+      },
+      {
+        "name": "Zdena Němečková",
+        "person_id": null,
+        "affiliation": "ODS"
+      },
+      {
+        "name": "Lumír Kantor",
+        "person_id": "psp:person:6400",
+        "affiliation": "Senát"
+      },
+      {
+        "name": "Tatiana Malá",
+        "person_id": null,
+        "affiliation": "ANO"
+      },
+      {
+        "name": "Bohumil Šťastný",
+        "person_id": null,
+        "affiliation": null
+      },
+      {
+        "name": "Adam Vojtěch",
+        "person_id": "psp:person:5768",
+        "affiliation": "Ministerstvo zdravotnictví"
+      }
+    ],
+    "parties": [
+      "ANO",
+      "ODS",
+      "KDU-ČSL",
+      "Piráti"
+    ],
+    "institutions": [
+      "Výbor pro zdravotnictví",
+      "MPO",
+      "Ministerstvo zdravotnictví",
+      "Senát"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Cílem návrhu rozhodně není vést spor s pediatry, ale ochrana dětí a podpora kojení a nezávislého zdravotnictví.",
+      "type": "paraphrase",
+      "speaker": "Tatiana Malá",
+      "affiliation": "ANO",
+      "timestamp": "1/24:56",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3420_highlight_00.jpg",
+      "context": "Jde o politickou deklaraci záměru předkladatelky, kterou nelze fakticky ověřit jako pravdivou či nepravdivou. Zda návrh skutečně chrání děti nebo podporuje nezávislé zdravotnictví, je předmětem odborné a politické debaty, nikoliv objektivně měřitelný fakt."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Bohumil Šťastný** kritizoval liknavost odborných společností v kauze kontaminovaného mléka a naznačil jejich neetické propojení s výrobci. Je to kontroverzní, protože přímo napadá integritu lékařských společností. `[1/42:07]`",
+      "speaker": "Bohumil Šťastný",
+      "affiliation": null,
+      "timestamp": "1/42:07",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3420_controversy_00.jpg",
+      "context": "Tvrzení o neetickém propojení lékařských společností s výrobci mléka je subjektivním hodnocením a závažným obviněním, které není podloženo konkrétními pravomocnými rozsudky či oficiálními zprávami kontrolních orgánů. Nelze nezávisle ověřit, zda k takovému propojení v dané kauze došlo, bez předložení konkrétních důkazů či auditů."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
