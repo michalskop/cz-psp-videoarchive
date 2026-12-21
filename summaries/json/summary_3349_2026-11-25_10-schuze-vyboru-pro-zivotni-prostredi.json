@@ -1,0 +1,124 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-21T20:03:42",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3349",
+    "name": "10. schůze Výboru pro životní prostředí",
+    "classification": "Jednání výborů",
+    "start_date": "2026-11-25T07:35",
+    "end_date": "2026-11-25T10:59",
+    "sources": [
+      "final/event_3349_2026-11-25_10-schuze-vyboru-pro-zivotni-prostredi.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5839",
+        "playback_start": "2026-11-25T07:35:51",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání výboru bylo svoláno na základě domluvy mezi koaličními a opozičními poslanci s cílem projednat aktuální situaci v Krkonošském národním parku (KRNAP). Hlavními tématy byla personální politika nového vedení, hospodaření parku, kauza nesprávného účtování DPH a budoucí koncepce rozvoje parku.\n\nCílem bylo získat vysvětlení k mediálně propíraným kauzám, jako je odvolání náměstků, stávková pohotovost odborů, nákupy majetku a údajné pochybení v daňové oblasti, které může mít pro park finanční dopady v řádech desítek až stovek milionů Kč.",
+    "main_points": [
+      "**Petr Hladík (KDU-ČSL)** — Kritizoval netransparentnost při odvolávání náměstků a způsob komunikace ministerstva ohledně daňové kontroly. Zpochybnil odbornost nově vytvořené poradní platformy „Park 2030“. `[1/54:05]`",
+      "**Petr Moravec (ředitel KRNAP)** — Odmítl obvinění z politických čistek, popřel, že by obchod se dřevem přešel pod jeho kancelář, a označil obvinění z čerpání prostředků na soukromé cesty za účelová. `[1/34:06]`",
+      "**Ministr životního prostředí** — Obhajoval postup ministerstva, zdůraznil, že pochybení v DPH je neobhajitelné a že rozpočet parku je pro rok 2027 zajištěn. `[1/06:01]`",
+      "**Poslanec Bureš (ANO)** — Přednesl sérii otázek týkajících se petice občanů, koncepce řízení parku a nehospodárných nákupů. `[1/26:02]`",
+      "**Poslanec Adamec (ODS)** — Poukázal na zhoršenou komunikaci parku s obcemi a apeloval na hledání kompromisů mezi ochranou přírody a ekonomickými zájmy. `[1/146:04]`"
+    ],
+    "outcome": "Jednání nebylo formálně ukončeno hlasováním o usnesení, ale přerušením z důvodu začátku schůze Poslanecké sněmovny. Předsedkyně výboru vyzvala k zaslání zbývajících dotazů písemně a přislíbila, že otevřené otázky budou projednány na příští schůzi výboru.",
+    "notes": "Přepis obsahuje četné technické chyby, opakující se fráze („Výbor pro životní prostředí je výborný“) a místy nesrozumitelné pasáže způsobené automatickým přepisem."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Petr Hladík",
+        "person_id": "psp:person:6881",
+        "affiliation": "KDU-ČSL"
+      },
+      {
+        "name": "Petr Moravec",
+        "person_id": null,
+        "affiliation": "KRNAP"
+      },
+      {
+        "name": "Ministr životního prostředí",
+        "person_id": null,
+        "affiliation": "MŽP"
+      },
+      {
+        "name": "Poslanec Bureš",
+        "person_id": "psp:person:15",
+        "affiliation": "ANO"
+      },
+      {
+        "name": "Poslanec Adamec",
+        "person_id": "psp:person:465",
+        "affiliation": "ODS"
+      }
+    ],
+    "parties": [
+      "ANO",
+      "ODS",
+      "KDU-ČSL"
+    ],
+    "institutions": [
+      "KRNAP",
+      "MŽP",
+      "Poslanecká sněmovna"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Pokud se bavíme, že ministerstvo má zajišťovat pro národní parky finanční zdroje, tak není úplně optimální, aby hrozilo, že kdyby nám doučtuje finanční správa ty následující roky, tak v tento moment je to na dluhu přes 100 milionů Kč.",
+      "type": "paraphrase",
+      "speaker": "Ministr životního prostředí",
+      "affiliation": "MŽP",
+      "timestamp": "1/10:14",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3349_highlight_00.jpg",
+      "context": "Výrok odkazuje na probíhající daňovou kontrolu Finanční správy ČR u Správy KRNAP. Částka 100 milionů Kč představuje odhadované riziko doměřené daně a penále, které by mohlo zatížit rozpočet organizace, pokud by kontrola dopadla v neprospěch správy parku."
+    },
+    {
+      "text": "Petici za vaše odvolání odevzdalo ve sněmovně přes 16 500 občanů.",
+      "type": "citation",
+      "speaker": "Poslanec Bureš",
+      "affiliation": "ANO",
+      "timestamp": "1/26:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3349_highlight_01.jpg",
+      "context": "Počet podpisů pod peticí je ověřitelný údajem z evidence petičního výboru Poslanecké sněmovny. Pokud petice splňuje zákonné náležitosti (zákon č. 85/1990 Sb.), je údaj o počtu signatářů faktickou informací o míře veřejné mobilizace."
+    },
+    {
+      "text": "Žádný prodej dřeva pod kanceláří ředitele není ani nebude.",
+      "type": "citation",
+      "speaker": "Petr Moravec",
+      "affiliation": "KRNAP",
+      "timestamp": "1/36:42",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3349_highlight_02.jpg",
+      "context": "Toto tvrzení je subjektivním vyjádřením ředitele organizace o budoucím a současném postupu správy parku. Nelze nezávisle ověřit, zda v minulosti k prodejům docházelo, ani garantovat budoucí rozhodnutí bez auditu prodejních procesů."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Ministr životního prostředí veřejně prohlásil, že KRNAP pochybil v daňové oblasti, ačkoliv odvolací řízení nebylo ukončeno. Opozice to vnímá jako politický nátlak a podkopávání právní pozice parku.",
+      "speaker": "Ministr životního prostředí",
+      "affiliation": "MŽP",
+      "timestamp": "1/72:27",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3349_controversy_00.jpg",
+      "context": "Tvrzení o politickém nátlaku je interpretací opozice, kterou nelze fakticky potvrdit ani vyvrátit. Je však doložitelným faktem, že ministr životního prostředí veřejně komentoval probíhající daňové řízení, což je v rozporu s principem zdrženlivosti u probíhajících správních procesů."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
