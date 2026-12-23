@@ -1,0 +1,104 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-23T19:25:21",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3299",
+    "name": "Problematika otevření akcionářské struktury v rámci ST 193",
+    "classification": "Kulatý stůl",
+    "start_date": "2026-11-18T10:00",
+    "end_date": "2026-11-18T12:04",
+    "sources": [
+      "final/event_3299_2026-11-18_problematika-otevreni-akcionarske-struktury-v-ramc.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5770",
+        "playback_start": "2026-11-18T10:00:06",
+        "from_sec": 3
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání kulatého stolu se zaměřilo na jediný sporný bod novely zákona o obalech (ST 193), a to na otázku otevření akcionářské struktury společnosti EKO-KOM. Cílem předsedkyně výboru bylo najít kompromisní řešení, které by zajistilo transparentnost a reprezentativnost systému rozšířené odpovědnosti výrobců (EPR) v souladu s evropskou legislativou (PPWR) a judikaturou, aniž by došlo k zablokování legislativního procesu.\n\nPředsedkyně navrhla alternativu: pokud by se akcionáři a oborové organizace shodli na vzniku „klientské rady“ a otevření představenstva společnosti v poměru 3:3:3, byla by ochotna ustoupit od požadavku na plošné otevření akcionářské struktury a snížení kapitálu.",
+    "main_points": [
+      "**Berenike Peštová (předsedkyně výboru)** — Navrhla model 3:3:3 pro složení představenstva jako kompromis za stažení bodu o otevření akcionářské struktury. `[1/02:03]`",
+      "**Ministerstvo životního prostředí** — Potvrdilo přípravu vlastní novely, která bude rovněž pracovat s otevřením akcionářské struktury kvůli požadavkům EU. `[1/04:19]`",
+      "**Představenstvo EKO-KOM** — Odmítlo otevření akcionářské struktury jako zásah do vlastnických práv a navrhlo zřízení „klientské rady“. `[1/10:27]`",
+      "**Akcionáři (Coca-Cola, Orkla, Tetra Pak)** — Vyjádřili nesouhlas s otevřením akcionářské struktury a varovali před riziky spojenými s účastí subjektů bez přímé odpovědnosti v představenstvu. `[1/14:04]`",
+      "**Hospodářská komora a Potravinářská komora** — Podpořily klientskou radu a otevření představenstva jako cestu k vyšší transparentnosti, varovaly však před střetem zájmů u oborových organizací. `[1/52:02]`"
+    ],
+    "outcome": "Formální shoda nebyla dosažena. Předsedkyně výboru vyzvala zúčastněné strany, aby vypracovaly detailní návrh fungování klientské rady a případného rozšíření představenstva. Po obdržení těchto podkladů bude svolán další kulatý stůl. Ministerstvo životního prostředí avizovalo předložení vlastního legislativního návrhu v horizontu několika týdnů.",
+    "notes": "Přepis obsahuje opakující se technické chyby (halucinace modelu), které byly pro účely shrnutí ignorovány."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Berenike Peštová",
+        "person_id": "psp:person:6780",
+        "affiliation": "Poslanecká sněmovna"
+      },
+      {
+        "name": "Michal Kulhavý",
+        "person_id": null,
+        "affiliation": "Svaz průmyslu a dopravy"
+      },
+      {
+        "name": "Ivana Tumová",
+        "person_id": null,
+        "affiliation": "Opavia"
+      }
+    ],
+    "parties": [
+      "ANO"
+    ],
+    "institutions": [
+      "EKO-KOM",
+      "Ministerstvo životního prostředí",
+      "Hospodářská komora",
+      "Potravinářská komora"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Pokud má být jedna společnost, musí tam být definovaná služba obecně hospodářského zájmu, právě protože je jedna.",
+      "type": "paraphrase",
+      "speaker": "Berenike Peštová",
+      "affiliation": "ANO",
+      "timestamp": "1/19:29",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3299_highlight_00.jpg",
+      "context": "Služba obecného hospodářského zájmu (SOHZ) je definována právem EU a českým zákonem o státní pomoci. Pokud stát svěřuje subjektu úkol ve veřejném zájmu, musí být tento úkol jasně vymezen a kompenzace za něj musí splňovat pravidla pro veřejnou podporu."
+    },
+    {
+      "text": "Návrh vstupuje do vlastnických práv a prolamuje jejich ochranu v několika úrovních.",
+      "type": "citation",
+      "speaker": "Zástupce představenstva EKO-KOM",
+      "affiliation": "EKO-KOM",
+      "timestamp": "1/10:54",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3299_highlight_01.jpg",
+      "context": "Tvrzení o zásahu do vlastnických práv je právní interpretací navrhované legislativy. Zda návrh skutečně prolamuje ochranu vlastnictví, závisí na konkrétním znění zákona a jeho souladu s Listinou základních práv a svobod, což je předmětem legislativního procesu a případného přezkumu Ústavním soudem."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Návrh na otevření představenstva v poměru 3:3:3**\n\n*   **Kdo:** Berenike Peštová (předsedkyně výboru)\n*   **Co:** Změna složení představenstva na 3 akcionáře, 3 oborové organizace a 3 klienty.\n*   **Proč:** Akcionáři namítají, že to odporuje zákonu o obchodních korporacích a vytváří to riziko střetu zájmů a přehlasování vlastníků.\n*   **Čas:** 1/02:03",
+      "speaker": "Berenike Peštová",
+      "affiliation": "ANO",
+      "timestamp": "1/02:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3299_controversy_00.jpg",
+      "context": "Zákon o obchodních korporacích (č. 90/2012 Sb.) dává akcionářům širokou autonomii při nastavování stanov společnosti. Návrh na povinné složení představenstva zástupci třetích stran (klientů či oborových organizací) by byl výjimkou z obecného principu, že představenstvo volí valná hromada akcionářů, a mohl by vyvolat právní spory o míru zásahu do správy soukromého majetku."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
