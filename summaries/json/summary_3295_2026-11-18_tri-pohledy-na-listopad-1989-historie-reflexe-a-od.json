@@ -1,0 +1,164 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-24T20:33:48",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3295",
+    "name": "Tři pohledy na listopad 1989: Historie, reflexe a odkaz sametové revoluce",
+    "classification": "Konference",
+    "start_date": "2026-11-18T09:00",
+    "end_date": "2026-11-18T15:28",
+    "sources": [
+      "final/event_3295_2026-11-18_tri-pohledy-na-listopad-1989-historie-reflexe-a-od.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5765",
+        "playback_start": "2026-11-18T09:00:14"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Cílem konference bylo reflektovat události listopadu 1989, analyzovat mocenské struktury komunistického režimu v době jeho rozpadu a diskutovat o odkazu sametové revoluce pro současnou generaci. Jednání se zaměřilo na historickou revizi faktů, dekonstrukci mýtů o „organizovanosti“ revoluce a na roli občanské společnosti a studentů při přechodu k demokracii.\n\nAkce byla rozdělena do tří tematických bloků: historický pohled na mocenské složky (KSČ, Lidové milice, armáda, StB), reflexe studentského hnutí a novinářské práce v porevolučním období a pohled mladé generace na odkaz 17. listopadu.",
+    "main_points": [
+      "**Pavel Žáček (Poslanec, ODS)** — Organizátor a moderátor. Zdůraznil nutnost vycházet z historických faktů a čelit dezinterpretacím. Upozornil na roli StB při infiltraci studentského hnutí a na procesy skartací dokumentů. `[02:02]`",
+      "**Michal Macháček (Muzeum 20. století)** — Analyzoval rozklad komunistické věrchušky a roli Gustava Husáka. Uvedl, že Husák byl v roce 1989 politicky izolovaný, zdravotně indisponovaný a odmítal silové řešení, což přispělo k pádu režimu. `[12:02]`",
+      "**Jan Kalous (Historik)** — Zaměřil se na roli Lidových milicí jako „nelegální armády“ KSČ. Uvedl, že v roce 1989 měly milice přes 84 000 příslušníků a jejich nasazení bylo zvažováno, ale po ztrátě sovětské podpory od něj vedení strany ustoupilo. `[34:01]`",
+      "**Prokop Tomek (Vojenský historický ústav)** — Popsal roli ČSLA. Uvedl, že armáda byla vnitřně rozpolcená mezi radikálními „jestřáby“ ve vedení a vojáky základní služby, kteří sympatizovali s opozicí. K nasazení armády proti demonstrantům nakonec nedošlo. `[54:03]`",
+      "**Jaroslav Šebek (Historik)** — Analyzoval roli církve jako ideového protivníka režimu. Vyzdvihl význam pouti na Velehradě (1985) a roli kardinála Tomáška při podpoře občanského odporu. `[78:08]`",
+      "**Jirguš Sivoš (Ústav paměti národa)** — Prezentoval výzkum skartací dokumentů StB na Slovensku. Doložil, že masivní ničení svazků probíhalo v rozporu s oficiálními pokyny i po 17. listopadu 1989. `[104:00]`",
+      "**Miroslav Vaněk (Historik)** — Zabýval se studentským hnutím. Zdůraznil, že studenti nebyli loutkami, ale samostatnými aktéry, kteří se učili občanské odpovědnosti v „ostrůvcích svobody“ již před rokem 1989. `[120:00]`",
+      "**Zástupci studentských iniciativ (Bára, Martin, David)** — Diskutovali o současné podobě oslav 17. listopadu (Korzo Národní). Zdůraznili, že svátek je živý, apolitický (v nadstranickém smyslu) a slouží k propojování generací. `[288:24]`"
+    ],
+    "outcome": "Jednání potvrdilo, že listopad 1989 nebyl předem připraveným scénářem, ale výsledkem selhání komunistických elit, ztráty sovětské podpory a tlaku občanské společnosti. Účastníci se shodli, že je nutné nadále pracovat s historickými prameny a bránit relativizaci minulosti. Závěrem dominoval konsenzus, že 17. listopad zůstává klíčovým tmelem české společnosti a že jeho připomínání musí být otevřené všem generacím.",
+    "notes": "Přepis obsahuje četné chyby v diakritice, nedokončená slova a opakující se halucinace modelu (např. „Představující se na www.hradeckralove.org“). Tyto artefakty byly při shrnutí ignorovány."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Pavel Žáček",
+        "person_id": "psp:person:5226",
+        "affiliation": "Poslanecká sněmovna / ODS"
+      },
+      {
+        "name": "Michal Macháček",
+        "person_id": "psp:person:1127",
+        "affiliation": "Muzeum 20. století"
+      },
+      {
+        "name": "Jan Kalous",
+        "person_id": "psp:person:6810",
+        "affiliation": "Historik"
+      },
+      {
+        "name": "Prokop Tomek",
+        "person_id": "psp:person:6073",
+        "affiliation": "Vojenský historický ústav"
+      },
+      {
+        "name": "Jaroslav Šebek",
+        "person_id": "psp:person:6829",
+        "affiliation": "Historik"
+      },
+      {
+        "name": "Jirguš Sivoš",
+        "person_id": null,
+        "affiliation": "Ústav paměti národa"
+      },
+      {
+        "name": "Miroslav Vaněk",
+        "person_id": "psp:person:5876",
+        "affiliation": "Historik"
+      },
+      {
+        "name": "Bára",
+        "person_id": "psp:person:557",
+        "affiliation": "Díky, že můžem"
+      },
+      {
+        "name": "Martin",
+        "person_id": "psp:person:5884",
+        "affiliation": "Díky, že můžem"
+      },
+      {
+        "name": "David",
+        "person_id": "psp:person:355",
+        "affiliation": "Díky, že můžem"
+      },
+      {
+        "name": "Bohumil Pečínka",
+        "person_id": null,
+        "affiliation": "Novinář"
+      }
+    ],
+    "parties": [
+      "KSČ",
+      "ODS"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "StB",
+      "ČSLA",
+      "Ústav paměti národa"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Kdo ovládá algoritmy, ovládá značnou část nejen současnosti, ale i budoucnosti.",
+      "type": "paraphrase",
+      "speaker": "Bohumil Pečínka",
+      "affiliation": "Novinář",
+      "timestamp": "1/254:55",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3295_highlight_00.jpg",
+      "context": "Jde o hodnotící úsudek o vlivu technologií na společnost. Vliv algoritmů na šíření informací, politické kampaně a ekonomiku je předmětem odborných studií (např. zprávy Evropského parlamentu o digitálních trzích), ale výrok je filozofickým tvrzením, nikoliv ověřitelným faktem."
+    },
+    {
+      "text": "Listopad 1989 nebyl předem zorganizován státní bezpečností, ta energie ve společnosti byla tak obrovská a nepredikovatelná.",
+      "type": "citation",
+      "speaker": "Klára Pospíšilová",
+      "affiliation": "bývalá redaktorka Studentských listů",
+      "timestamp": "1/222:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3295_highlight_01.jpg",
+      "context": "Historická shoda mezi většinou historiků (např. Ústav pro studium totalitních režimů) potvrzuje, že listopad 1989 byl spontánním vyústěním společenského odporu. Teorie o řízené revoluci Státní bezpečností jsou dlouhodobě vyvraceny jako konspirační, ačkoliv StB se pokoušela dění monitorovat a ovlivňovat."
+    },
+    {
+      "text": "17. listopad je pro mladé oblíbenější než Tři králové, protože si můžou vybrat, s kým tento svátek budou oslavovat.",
+      "type": "citation",
+      "speaker": "Bára",
+      "affiliation": "Díky, že můžem",
+      "timestamp": "1/310:13",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3295_highlight_02.jpg",
+      "context": "Nelze nezávisle ověřit. Srovnání popularity svátků u mladé generace je subjektivní interpretací a neexistují žádná oficiální statistická data (např. z ČSÚ nebo sociologických průzkumů), která by takové srovnání v této podobě potvrzovala."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Dan Hrubý** navrhl, aby se 17. listopad stal „gastronomickým svátkem“ (vytvoření studentského pokrmu), podobně jako má kapr s bramborovým salátem tradici u Vánoc.\n\n*   **Proč:** Může být vnímáno jako banalizace tragických událostí (zranění studentů) a politického významu dne. `[384:12]`",
+      "speaker": "Dan Hrubý",
+      "affiliation": null,
+      "timestamp": "1/384:12",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3295_controversy_00.jpg",
+      "context": "Návrh je subjektivním názorem na formu připomínání státního svátku. 17. listopad je zákonem č. 245/2000 Sb. definován jako Den boje za svobodu a demokracii a Mezinárodní den studentstva; jakákoliv změna formy oslav je otázkou společenské debaty, nikoliv faktické správnosti."
+    },
+    {
+      "statement": "**Bohumil Pečínka** kritizoval současný stav médií a označil je za „charitativní činnost“ v důsledku ztráty inzertních příjmů ve prospěch digitálních platforem.\n\n*   **Proč:** Politicky citlivé téma svobody médií a jejich ekonomické závislosti na majitelích či algoritmech. `[250:07]`",
+      "speaker": "Bohumil Pečínka",
+      "affiliation": "Novinář",
+      "timestamp": "1/250:07",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3295_controversy_01.jpg",
+      "context": "Ekonomická data (např. zprávy Unie vydavatelů) potvrzují dlouhodobý trend poklesu inzertních příjmů tradičních médií ve prospěch globálních digitálních platforem (Google, Meta). Označení médií za „charitativní činnost“ je však metaforickým vyjádřením novináře, nikoliv ekonomickým termínem."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
