@@ -1,0 +1,152 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-24T14:32:37",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3298",
+    "name": "Přeprava a obchodování s hospodářskými zvířaty",
+    "classification": "Seminář",
+    "start_date": "2026-11-18T13:03",
+    "end_date": "2026-11-18T15:33",
+    "sources": [
+      "final/event_3298_2026-11-18_preprava-a-obchodovani-s-hospodarskymi-zviraty.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5769",
+        "playback_start": "2026-11-18T13:03:08",
+        "from_sec": 1
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Seminář „Přeprava a obchodování s hospodářskými zvířaty“ se konal v Poslanecké sněmovně pod záštitou poslankyň Marie Pošarové a Lucie Šafránkové (obě SPD). Cílem setkání bylo otevřít odbornou diskuzi o problematických aspektech transportu hospodářských zvířat, a to jak v rámci EU, tak při vývozech do třetích zemí. Účastníci se zaměřili na welfare zvířat, legislativní nedostatky, rizika dlouhých transportů a etické otázky spojené s porážkami bez předchozího omráčení (včetně halal porážek).\n\nHlavním záměrem bylo identifikovat konkrétní podněty pro legislativní změny, které by omezily zbytečné utrpení zvířat, podpořily lokální zpracování masa a zpřísnily kontrolu nad přepravními podmínkami. Seminář sloužil jako platforma pro výměnu zkušeností mezi zástupci státní správy, odborníky na etologii a neziskovými organizacemi zabývajícími se ochranou zvířat.",
+    "main_points": [
+      "**Marie Pošarová (SPD)** — Zdůraznila nutnost naslouchat lidem z praxe. Představila návrh novely zákona na ochranu zvířat proti týrání, který vznikl z iniciativy SPD. Cílem je získat konkrétní podněty pro další legislativní práci. `[1/02:07]`",
+      "**Lucie Šafránková (SPD)** — Kritizovala dlouhé transporty zvířat, nedostatečné vybavení vozidel a případy úhynů na hranicích (např. bulharsko-turecké hranice 2024). Vyjádřila zásadní nesouhlas s porážkami bez předchozího omráčení. Navrhla omezit dlouhé transporty a podporovat porážky blíže místu chovu. `[1/04:07]`",
+      "**Martin Šebestián (Ministr zemědělství)** — Rozdělil problematiku na evropskou směrnici (parametry transportu) a národní politiku. Uvedl, že ČR vyváží přes 250–270 tisíc kusů hovězího dobytka ročně, což považuje za neudržitelné. Navrhuje motivovat chovatele k výkrmu v ČR pomocí dotací a posílit zpracovatelský průmysl. `[1/08:03]`",
+      "**Zbigněk Semerát (Státní veterinární správa)** — Podrobně popsal probíhající revizi nařízení 1/2005 (nové požadavky na prostor, teplotu, školení, mobilní aplikace pro kontrolu). Upozornil na administrativní náročnost a technické problémy s GPS a teplotními záznamy. `[1/26:06]`",
+      "**Judith Laura Krásná (Společnost pro zvířata)** — Kritizovala „hopping“ zvířat (přeprodávání zvířat z ČR do třetích zemí). Požaduje zákaz vývozu jatečných zvířat mimo EU a podporu lokální produkce. `[1/38:09]`",
+      "**Ann-Kathrin Freude (De Marker)** — Prezentovala investigativní zjištění o osudech zvířat z EU v Alžírsku a dalších zemích. Dokumentovala porušování legislativy, absenci ramp pro vykládku, špatné životní podmínky a kruté metody porážek. `[1/80:10]`",
+      "**Tomáš Okamura (SPD)** — Podpořil omezení transportů živých zvířat ve prospěch přepravy masa. Vyjádřil se proti halal porážkám v ČR a zdůraznil, že SPD prosazuje zpřísnění trestů za týrání zvířat. `[1/108:04]`",
+      "**Lucie Přibylová (ČZU)** — Popsala transport z etologického hlediska jako kritický stresor (míchání skupin, hluk, vibrace, teplota). Doporučila habituaci zvířat a využívání mobilních jatek na farmách. `[1/124:05]`"
+    ],
+    "outcome": "Formální hlasování neproběhlo, seminář sloužil jako diskuzní fórum. Panoval konsenzus v tom, že současný systém dlouhých transportů živých zvířat je neudržitelný a vyžaduje změnu na evropské i národní úrovni. Dominujícím postojem řečníků byla podpora lokálního výkrmu a zpracování masa v ČR, omezení exportu zvířat do třetích zemí a zpřísnění legislativy na ochranu zvířat.",
+    "notes": "Přepis obsahuje opakující se technické chyby („Přepis je v češtině...“, „Nebo nebo nebo...“) a místy useknuté věty. Části projevu byly v přepisu označeny jako nesrozumitelné nebo byly nahrazeny automatickou poznámkou o obsahu."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Marie Pošarová",
+        "person_id": "psp:person:6745",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Lucie Šafránková",
+        "person_id": "psp:person:6479",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Martin Šebestián",
+        "person_id": "psp:person:7072",
+        "affiliation": "Ministerstvo zemědělství"
+      },
+      {
+        "name": "Zbigněk Semerát",
+        "person_id": null,
+        "affiliation": "Státní veterinární správa"
+      },
+      {
+        "name": "Judith Laura Krásná",
+        "person_id": null,
+        "affiliation": "Společnost pro zvířata"
+      },
+      {
+        "name": "Ann-Kathrin Freude",
+        "person_id": null,
+        "affiliation": "De Marker"
+      },
+      {
+        "name": "Tomáš Okamura",
+        "person_id": "psp:person:6105",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Lucie Přibylová",
+        "person_id": null,
+        "affiliation": "ČZU"
+      }
+    ],
+    "parties": [
+      "SPD"
+    ],
+    "institutions": [
+      "Poslanecká sněmovna",
+      "Státní veterinární správa",
+      "Společnost pro zvířata",
+      "Institut přímé demokracie",
+      "Ministerstvo zemědělství",
+      "ČZU"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Živé zvíře není obyčejné zboží, které můžeme nechat stát na hranicích, dokud se nevyřeší nějaký administrativní problém.",
+      "type": "citation",
+      "speaker": "Lucie Šafránková",
+      "affiliation": "SPD",
+      "timestamp": "1/05:34",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3298_highlight_00.jpg",
+      "context": "Z právního hlediska je zvíře v českém občanském zákoníku (č. 89/2012 Sb.) definováno jako živý tvor, nikoliv jako věc, což potvrzuje specifický status zvířat v právním řádu. Administrativní zdržení na hranicích u živých zvířat však podléhá veterinárním předpisům EU, které kladou důraz na welfare zvířat během přepravy."
+    },
+    {
+      "text": "Vyvážet takovýhle objem zástavového skotu a dokonce i vykrmených zvířat je špatně.",
+      "type": "citation",
+      "speaker": "Martin Šebestián",
+      "affiliation": "Ministerstvo zemědělství",
+      "timestamp": "1/41:31",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3298_highlight_01.jpg",
+      "context": "Jde o politický a odborný názor na strategii zemědělské politiky. Debata o exportu živých zvířat vs. exportu masa s vyšší přidanou hodnotou je dlouhodobým tématem českého zemědělství, přičemž kritika exportu vykrmených zvířat se opírá o argumenty o ztrátě zisku ze zpracování v ČR a etické aspekty transportu."
+    },
+    {
+      "text": "Česká republika vyváží ročně přes 250–270 tisíc kusů hovězího dobytka, z toho 80 tisíc je vykrmeného skotu, což je úplně zbytečné.",
+      "type": "citation",
+      "speaker": "Martin Šebestián",
+      "affiliation": "Ministerstvo zemědělství",
+      "timestamp": "1/10:03",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3298_highlight_02.jpg",
+      "context": "Statistiky ČSÚ a Celní správy ČR potvrzují, že ČR dlouhodobě vyváží vysoké počty živého skotu, přičemž značnou část tvoří mladý skot (zástav). Přesná čísla se meziročně liší, ale řádově odpovídají uváděným hodnotám; tvrzení o „zbytečnosti“ je hodnotící soud, nikoliv fakt."
+    },
+    {
+      "text": "Transport je pro zvířata stresující zkušenost, proto je ideální, aby žádný transport neprobíhal.",
+      "type": "paraphrase",
+      "speaker": "Lucie Přibylová",
+      "affiliation": "ČZU",
+      "timestamp": "1/138:45",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3298_highlight_03.jpg",
+      "context": "Vědecké studie (např. EFSA – Evropský úřad pro bezpečnost potravin) potvrzují, že dlouhé transporty představují pro zvířata významnou zátěž a stres. Ideální stav „žádného transportu“ je však v rozporu se současným nastavením vnitřního trhu EU a obchodní praxí v zemědělství."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kdo:** Tomáš Okamura (SPD)\n**Co:** Prohlášení, že v minulém volebním období se podařilo jiným stranám prosadit legislativu umožňující halal porážky, proti čemuž SPD hlasovalo. Nyní se podle něj pokoušejí tento návrh podstrčit pod jiný zákon.\n**Proč:** Toto téma je politicky citlivé kvůli střetu mezi náboženskými svobodami, ochranou zvířat a kulturní identitou.\n**Čas:** 1/110:06",
+      "speaker": "Tomáš Okamura",
+      "affiliation": "SPD",
+      "timestamp": "1/110:06",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3298_controversy_00.jpg",
+      "context": "V ČR je porážka zvířat bez předchozího omráčení (včetně rituálních porážek) obecně zakázána zákonem na ochranu zvířat proti týrání (č. 246/1992 Sb.). Návrhy na výjimky pro náboženské účely se v minulosti objevily, ale nebyly plošně přijaty; tvrzení o „podstrčení“ pod jiný zákon nelze bez konkrétního legislativního návrhu nezávisle ověřit."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
