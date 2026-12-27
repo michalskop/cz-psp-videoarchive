@@ -1,0 +1,290 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-27T19:09:35",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3281",
+    "name": "14. schůze Výboru pro sociální politiku",
+    "classification": "Jednání výborů",
+    "start_date": "2026-11-11T08:06",
+    "end_date": "2026-11-11T12:58",
+    "sources": [
+      "final/event_3281_2026-11-11_14-schuze-vyboru-pro-socialni-politiku.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T08:00:03",
+        "from_sec": 362
+      },
+      {
+        "part": 2,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T08:10:03"
+      },
+      {
+        "part": 3,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T08:20:03"
+      },
+      {
+        "part": 4,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T08:30:03"
+      },
+      {
+        "part": 5,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T08:40:03"
+      },
+      {
+        "part": 6,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T08:50:03"
+      },
+      {
+        "part": 7,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T09:00:03"
+      },
+      {
+        "part": 8,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T09:10:03"
+      },
+      {
+        "part": 9,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T09:20:03"
+      },
+      {
+        "part": 10,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T09:30:03"
+      },
+      {
+        "part": 11,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T09:40:03"
+      },
+      {
+        "part": 12,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T09:50:03"
+      },
+      {
+        "part": 13,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T10:00:03"
+      },
+      {
+        "part": 14,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T10:10:03"
+      },
+      {
+        "part": 15,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T10:20:03"
+      },
+      {
+        "part": 16,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T10:30:03"
+      },
+      {
+        "part": 17,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T10:40:03"
+      },
+      {
+        "part": 18,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T10:50:03"
+      },
+      {
+        "part": 19,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T11:00:03"
+      },
+      {
+        "part": 20,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T11:10:03"
+      },
+      {
+        "part": 21,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T11:20:03"
+      },
+      {
+        "part": 22,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T11:30:03"
+      },
+      {
+        "part": 23,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T11:40:03"
+      },
+      {
+        "part": 24,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T11:50:03"
+      },
+      {
+        "part": 25,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T12:00:03"
+      },
+      {
+        "part": 26,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T12:10:03"
+      },
+      {
+        "part": 27,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T12:20:03"
+      },
+      {
+        "part": 28,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T12:30:03"
+      },
+      {
+        "part": 29,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T12:40:03"
+      },
+      {
+        "part": 30,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5752",
+        "playback_start": "2026-11-11T12:50:03"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 30,
+    "parts_total": 30,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání výboru se zaměřilo na projednávání klíčových vládních návrhů zákonů v oblasti pracovního práva a sociálního zabezpečení. Hlavním cílem byla transpozice evropských směrnic týkajících se platformové práce a transparentnosti v odměňování, a dále projednání souvisejících národních opatření, včetně zpřesnění definice závislé práce, boje proti nelegálnímu zaměstnávání (iniciativa Kobra 26) a změn v systému důchodového pojištění.\n\nJednání mělo za úkol posoudit vládní návrhy (sněmovní tisky 300, 301 a 270) a připravit podklady pro další legislativní proces v Poslanecké sněmovně, včetně hlasování o četných pozměňovacích návrzích.",
+    "main_points": [
+      "**Aleš Juchelka (MPSV)** — Obhajoval vládní návrhy jako minimalistickou transpozici evropských směrnic. Zdůraznil potřebu zpřesnění definice závislé práce pro zvýšení právní jistoty a boj proti nelegálnímu zaměstnávání. `[1/08:06]`",
+      "**Marek Novák (ANO)** — Představil zprávu k tisku 301 a navrhl usnesení výboru. `[2/02:17]`",
+      "**Karin Gajdová (ANO)** — Představila strukturu tisku 300 a shrnula rozsah změn v zákoníku práce a souvisejících předpisech. `[5/06:08]`",
+      "**Pavla Pivoňka-Vaňková (STAN)** — Kritizovala vládní návrhy, zejména zpřesnění definice závislé práce, které podle ní legalizuje „švarcsystém“. Vyjádřila nesouhlas se snižováním podpory v nezaměstnanosti. `[5/08:02]`",
+      "**Jana Pastuchová (ANO)** — Ohradila se proti kritice vlády a poukázala na problémy zděděné po minulé vládě v oblasti digitalizace úřadů práce. `[6/08:18]`",
+      "**Lucie Šafranková (SPD)** — Vyjádřila obavy z dopadů změn na sociální služby a zdůraznila potřebu dostatečného času na implementaci změn v odměňování. `[7/06:22]`",
+      "**Hana Ančincová (Piráti)** — Kritizovala rozvolnění definice závislé práce a navrhla úpravy v informovanosti uchazečů o zaměstnání ohledně odměňování. `[9/08:10]`",
+      "**Olga Richterová (Piráti)** — Argumentovala proti snižování podpory v nezaměstnanosti a zdůraznila nutnost investic do rekvalifikací a celoživotního vzdělávání. `[11/08:02]`",
+      "**Zástupci organizací** — Zazněly protichůdné názory: zaměstnavatelé vítají právní jistotu, zatímco odbory varují před zneužíváním „švarcsystému“ a oslabením práv zaměstnanců."
+    ],
+    "outcome": "Výsledkem jednání bylo nepřijetí usnesení k vládním návrhům zákonů (tisky 301, 300 a 270). Výbor projednal pozměňovací návrhy a v závěru se shodl na nutnosti dalšího projednávání v rámci legislativního procesu.",
+    "notes": "Přepis obsahuje četné technické chyby, opakující se fráze a výpadky textu, které byly při shrnutí ignorovány. Časové značky jsou orientační dle dostupných částí záznamu."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Aleš Juchelka",
+        "person_id": "psp:person:6463",
+        "affiliation": "MPSV"
+      },
+      {
+        "name": "Marek Novák",
+        "person_id": "psp:person:6533",
+        "affiliation": "ANO"
+      },
+      {
+        "name": "Karin Gajdová",
+        "person_id": "psp:person:7005",
+        "affiliation": "ANO"
+      },
+      {
+        "name": "Pavla Pivoňka-Vaňková",
+        "person_id": "psp:person:6762",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Jana Pastuchová",
+        "person_id": "psp:person:6225",
+        "affiliation": "ANO"
+      },
+      {
+        "name": "Lucie Šafranková",
+        "person_id": "psp:person:6479",
+        "affiliation": "SPD"
+      },
+      {
+        "name": "Hana Ančincová",
+        "person_id": "psp:person:6986",
+        "affiliation": "Piráti"
+      },
+      {
+        "name": "Olga Richterová",
+        "person_id": "psp:person:6473",
+        "affiliation": "Piráti"
+      }
+    ],
+    "parties": [
+      "ANO",
+      "STAN",
+      "SPD",
+      "Piráti"
+    ],
+    "institutions": [
+      "Výbor pro sociální politiku",
+      "MPSV",
+      "ČMKOS",
+      "Svaz průmyslu a dopravy"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Provést transpozici směrnice o zlepšení pracovních podmínek při práci prostřednictvím platforem je naše povinnost, nikoli volba.",
+      "type": "citation",
+      "speaker": "Aleš Juchelka",
+      "affiliation": "MPSV",
+      "timestamp": "1/09:52",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3281_highlight_00.jpg",
+      "context": "Členské státy EU mají povinnost transponovat směrnice EU do vnitrostátního práva v určených lhůtách na základě primárního práva EU. V případě směrnice o zlepšení pracovních podmínek při práci prostřednictvím platforem (2024/1576) jde o závazný právní akt, jehož neimplementace by vedla k zahájení řízení o nesplnění povinnosti ze strany Evropské komise."
+    },
+    {
+      "text": "S každými deseti tisíci ičaři stát přichází o 2,4 miliardy korun.",
+      "type": "paraphrase",
+      "speaker": "Ivana Verčíková-Konečná",
+      "affiliation": "KSČM",
+      "timestamp": "15/03:46",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3281_highlight_01.jpg",
+      "context": "Tento údaj je zavádějící, protože výnosy státu z OSVČ závisí na jejich reálných příjmech, uplatněných výdajových paušálech a výši odvodů, nikoliv pouze na počtu osob. Výpočet 2,4 miliardy na 10 000 osob nelze paušálně potvrdit, neboť daňová zátěž se u jednotlivých živnostníků zásadně liší."
+    },
+    {
+      "text": "My tady nechceme mít samostatné zákony pro start-upy, pro další nové ekonomiky, pro nové sektory atd.",
+      "type": "paraphrase",
+      "speaker": "Bohdan Vojnar",
+      "affiliation": "Svaz průmyslu a dopravy",
+      "timestamp": "19/08:08",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3281_highlight_02.jpg",
+      "context": "Toto je politické vyjádření postoje zástupce zaměstnavatelů, nikoliv faktické tvrzení o platné legislativě. V českém právním řádu skutečně neexistuje ucelený zákon o start-upech, přestože o něm probíhají odborné diskuse; regulace nových sektorů je řešena dílčími úpravami stávajících zákonů."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "Návrh na zpřesnění definice závislé práce je vnímán jako legalizace „švarcsystému“ a obcházení zákoníku práce. Je to politicky citlivé téma, které rozděluje zaměstnavatele a odbory.",
+      "speaker": "Pavla Pivoňka-Vaňková",
+      "affiliation": "STAN",
+      "timestamp": "5/08:02",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3281_controversy_00.jpg",
+      "context": "Otázka definice závislé práce a jejího odlišení od podnikání je dlouhodobým předmětem sporů mezi odbory a zaměstnavatelskými svazy. Interpretace, zda konkrétní legislativní návrh legalizuje 'švarcsystém', je subjektivním politickým hodnocením, které závisí na konkrétním znění navrhovaných paragrafů a jejich výkladu v praxi."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "poor",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
