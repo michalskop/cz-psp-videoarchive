@@ -1,0 +1,157 @@
+{
+  "schema_version": "2",
+  "created_at": "2026-12-27T14:39:55",
+  "model_hint": "gemini-3.1-flash-lite",
+  "event": {
+    "id": "3283",
+    "name": "10. schůze Výboru pro vědu, vzdělávání, mládež a sport",
+    "classification": "Jednání výborů",
+    "start_date": "2026-11-11T09:31",
+    "end_date": "2026-11-11T10:59",
+    "sources": [
+      "final/event_3283_2026-11-11_10-schuze-vyboru-pro-vedu-vzdelavani-mladez-a-spor.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5754",
+        "playback_start": "2026-11-11T09:30:00",
+        "from_sec": 115
+      },
+      {
+        "part": 2,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5754",
+        "playback_start": "2026-11-11T09:40:02"
+      },
+      {
+        "part": 3,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5754",
+        "playback_start": "2026-11-11T09:50:04"
+      },
+      {
+        "part": 4,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5754",
+        "playback_start": "2026-11-11T10:00:06"
+      },
+      {
+        "part": 5,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5754",
+        "playback_start": "2026-11-11T10:10:08"
+      },
+      {
+        "part": 6,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5754",
+        "playback_start": "2026-11-11T10:20:00"
+      },
+      {
+        "part": 7,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5754",
+        "playback_start": "2026-11-11T10:30:02"
+      },
+      {
+        "part": 8,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5754",
+        "playback_start": "2026-11-11T10:40:04"
+      },
+      {
+        "part": 9,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5754",
+        "playback_start": "2026-11-11T10:50:06"
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 9,
+    "parts_total": 9,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání výboru se zaměřilo na projednání vládního návrhu zákona o registrech ve vzdělávání (sněmovní tisk 228), který má za cíl digitalizovat a zefektivnit správu dat o žácích, studentech a pedagogických pracovnících. Cílem je debirokratizace školství a vytvoření kvalitního datového základu pro řízení vzdělávací politiky.\n\nDalšími klíčovými tématy byla kontroverze kolem plánovaného zrušení závaznosti „spotřebního koše“ ve školním stravování, vyhodnocení kulatého stolu k rizikovému chování žáků a projednání heraldických symbolů obcí. Jednání mělo za cíl posunout legislativní procesy a zajistit koordinaci mezi resorty školství, vnitra a zdravotnictví.",
+    "main_points": [
+      "**Zdeněk Kettner (Ministerstvo školství)** — Představil návrh zákona o registrech (tisk 228). Zdůraznil, že registry umožní automatizovaný sběr dat, sníží administrativní zátěž škol a zavedou bezvýznamové identifikátory pro ochranu osobních údajů. `[1/06:03]`",
+      "**Matěj Ondřej Havel (zpravodaj, výbor)** — Potvrdil shodu na návrhu zákona o registrech, vyzdvihl nízké náklady (40 mil. Kč ročně) a zdůraznil nutnost vyhnout se duplicitnímu vykazování dat. `[1/08:04]`",
+      "**Prof. Pospíšil (Česká konference rektorů)** — Vyjádřil obavy z duplicity sběru dat, která již vysoké školy odesílají jiným resortům (MPSV). Varoval před nadbytečnou administrativou. `[2/02:09]`",
+      "**Jana Berkovcová (poslankyně)** — Kritizovala „spotřební koš“ jako nevhodný pro sportující mládež a učně. Podpořila jeho zrušení či dobrovolnost. Vyjádřila obavy z bezpečnosti dat v registrech. `[2/07:08]`",
+      "**Marek Výborný (poslanec)** — Představil výsledky kulatého stolu k rizikovému chování žáků (800 incidentů v roce 2025). Navrhl legislativní úpravu rodičovské odpovědnosti a zavedení povinných výchovných plánů. `[7/04:02]`",
+      "**Zajíčková (poslankyně)** — Kritizovala způsob, jakým vláda přistupuje ke zrušení spotřebního koše (bez odborné debaty a mimo připomínkové řízení). `[5/08:01]`"
+    ],
+    "outcome": "Výbor doporučil ke schválení sněmovní tisk 228 (registry). Téma spotřebního koše bylo odloženo na příští jednání kvůli nedostatku informací. Výbor vzal na vědomí závěry kulatého stolu k rizikovému chování žáků a schválil heraldické symboly pro obec Hradiště.",
+    "notes": "Přepis obsahuje četné výpadky diakritiky a nedokončené věty. Části týkající se technických detailů spotřebního koše byly v přepisu místy nesrozumitelné kvůli opakujícím se frázím."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Zdeněk Kettner",
+        "person_id": "psp:person:6773",
+        "affiliation": "Ministerstvo školství"
+      },
+      {
+        "name": "Matěj Ondřej Havel",
+        "person_id": "psp:person:6754",
+        "affiliation": "Výbor pro vědu, vzdělávání, mládež a sport"
+      },
+      {
+        "name": "Prof. Pospíšil",
+        "person_id": "psp:person:3333",
+        "affiliation": "Česká konference rektorů"
+      },
+      {
+        "name": "Jana Berkovcová",
+        "person_id": "psp:person:6723",
+        "affiliation": null
+      },
+      {
+        "name": "Marek Výborný",
+        "person_id": "psp:person:6513",
+        "affiliation": null
+      },
+      {
+        "name": "Zajíčková",
+        "person_id": "psp:person:6793",
+        "affiliation": null
+      }
+    ],
+    "parties": [],
+    "institutions": [
+      "Ministerstvo školství",
+      "Česká konference rektorů",
+      "Poslanecká sněmovna"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Hlavním cílem je vytvořit podmínky pro řízení školství postavené na aktuálních a správných datech.",
+      "type": "citation",
+      "speaker": "Zdeněk Kettner",
+      "affiliation": "Ministerstvo školství",
+      "timestamp": "1/07:08",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3283_highlight_00.jpg",
+      "context": "Jde o deklaraci politického záměru, nikoliv o ověřitelné tvrzení. Digitalizace dat ve školství je dlouhodobým cílem MŠMT, který je ukotven v dokumentech jako Strategie vzdělávací politiky ČR do roku 2030+."
+    },
+    {
+      "text": "Jen v roce 2025 policie ČR a státní zastupitelství řešilo více jak 800 incidentů ve školách, které se dotýkaly rizikového chování žáků.",
+      "type": "citation",
+      "speaker": "Marek Výborný",
+      "affiliation": null,
+      "timestamp": "7/05:48",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3283_highlight_01.jpg",
+      "context": "Nelze nezávisle ověřit. Vzhledem k tomu, že rok 2025 teprve probíhá, není možné mít k dispozici uzavřenou statistiku za celý rok. Údaj o 800 incidentech nelze bez konkrétního zdroje z Policejního prezidia či Nejvyššího státního zastupitelství potvrdit."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Kontroverze: Zrušení závaznosti spotřebního koše**\n* **Kdo:** Jana Berkovcová vs. Marek Výborný a další poslanci.\n* **Co:** Návrh na zrušení závaznosti spotřebního koše (přechod na dobrovolnost).\n* **Proč:** Oponenti (Výborný, Zajíčková) tvrdí, že jde o mocenský krok obcházející odborníky, který povede k devalvaci kvality stravy a návratu k polotovarům. Berkovcová argumentuje, že stávající koš byl „ideologický“ a nevyhovoval praxi.\n* **Čas:** 4/04:10",
+      "speaker": "Jana Berkovcová",
+      "affiliation": null,
+      "timestamp": "4/04:10",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3283_controversy_00.jpg",
+      "context": "Spotřební koš je definován vyhláškou č. 107/2005 Sb., o školním stravování. Debata o jeho zrušení či úpravě je věcným politickým sporem mezi zastánci regulace (garance nutriční kvality) a zastánci flexibility (možnost reagovat na moderní trendy a lokální potřeby)."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null
+}
