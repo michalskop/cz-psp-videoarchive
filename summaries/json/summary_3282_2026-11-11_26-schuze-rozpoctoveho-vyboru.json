@@ -1,0 +1,125 @@
+{
+  "schema_version": "2",
+  "event": {
+    "id": "3282",
+    "name": "26. schůze Rozpočtového výboru",
+    "classification": "Jednání výborů",
+    "start_date": "2026-11-11T08:34",
+    "end_date": "2026-11-11T14:30",
+    "sources": [
+      "final/event_3282_2026-11-11_26-schuze-rozpoctoveho-vyboru.md"
+    ],
+    "video_parts": [
+      {
+        "part": 1,
+        "url": "https://videoarchiv.psp.cz/playa.php?cast=5753",
+        "playback_start": "2026-11-11T08:34:38",
+        "from_sec": 2
+      }
+    ]
+  },
+  "transcription": {
+    "parts_transcribed": 1,
+    "parts_total": 1,
+    "source": "whisper",
+    "model": "whisper-large-v3"
+  },
+  "summary": {
+    "topic": "Jednání 26. schůze Rozpočtového výboru se zaměřilo na projednávání rozpočtových opatření v kapitolách státního rozpočtu, změny platových řádů, vládní návrhy zákonů (včetně zákona o daních z příjmů a zákona o účetnictví) a projednávání finančních závazků státu u klíčových infrastrukturních projektů (PPP projekt dálnice D35). Cílem bylo schválit nezbytné úpravy rozpočtů, projednat legislativní návrhy před druhým čtením a vyjádřit se k aktuálním rozpočtovým otázkám.",
+    "main_points": [
+      "**Martin Plíšek (Kancelář PS)** – Představil rozpočtové opatření (přesun 9 mil. Kč na platy) a změnu platového řádu (navýšení tarifů o 3 000 Kč). `[1/04:12]`",
+      "**Věra Kovářová (STAN)** – Zpravodajka k bodům Kanceláře PS; vyjádřila pochybnost nad snižováním prostředků na cestovné. `[1/06:04]`",
+      "**Stanislav Kouba (MF)** – Odpovídal na dotazy k sektorové dani; zdůraznil, že konkrétní politické rozhodnutí je v kompetenci vlády. `[1/20:00]`",
+      "**Jan Papajanovský (STAN)** – Předložil návrh usnesení kritizující způsob komunikace a přípravy sektorových daní. `[1/34:14]`",
+      "**Milan Klempíř (Svaz průmyslu a dopravy)** – Varoval před negativními dopady sektorových daní na investice. `[1/84:11]`",
+      "**Ivan Bednárik (Ministr dopravy)** – Představil PPP projekt dálnice D35 s celkovými závazky státu cca 123 mld. Kč. `[1/180:00]`"
+    ],
+    "outcome": "Výbor schválil rozpočtová opatření pro Kancelář PS, projednal vládní návrh zákona o daních z příjmů (tisk 311) a schválil finanční závazky pro PPP projekt D35. Projednávání zákona o účetnictví bylo přerušeno do 9. prosince 2026. Návrh zákona o platech politiků (tisk 35) nebyl výborem doporučen.",
+    "notes": "Přepis obsahuje četné technické chyby, opakující se fráze a výpadky textu, které byly pro účely shrnutí ignorovány."
+  },
+  "entities": {
+    "speakers": [
+      {
+        "name": "Martin Plíšek",
+        "person_id": "psp:person:6251",
+        "affiliation": "Kancelář Poslanecké sněmovny"
+      },
+      {
+        "name": "Věra Kovářová",
+        "person_id": "psp:person:6214",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Stanislav Kouba",
+        "person_id": "psp:person:2427",
+        "affiliation": "Ministerstvo financí"
+      },
+      {
+        "name": "Jan Papajanovský",
+        "person_id": "psp:person:7030",
+        "affiliation": "STAN"
+      },
+      {
+        "name": "Ivan Bednárik",
+        "person_id": "psp:person:7071",
+        "affiliation": "Ministerstvo dopravy"
+      }
+    ],
+    "parties": [
+      "STAN",
+      "TOP 09",
+      "ANO"
+    ],
+    "institutions": [
+      "Rozpočtový výbor",
+      "Ministerstvo financí",
+      "Ministerstvo dopravy"
+    ]
+  },
+  "highlights": [
+    {
+      "text": "Zmrazení platových základen pro představitele státní moci do roku 2030 na úrovni roku 2025 povede k významným úsporám v oblasti prostředků na platy.",
+      "type": "paraphrase",
+      "speaker": "Jan Síla",
+      "affiliation": "ANO",
+      "timestamp": "1/220:15",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3282_highlight_00.jpg",
+      "context": "Zmrazení platové základny představitelů státní moci by skutečně vedlo k úsporám oproti scénáři s automatickou valorizací. Reálný objem úspor závisí na budoucím vývoji průměrné mzdy v národním hospodářství, od které se platy politiků odvíjejí dle zákona č. 236/1995 Sb."
+    },
+    {
+      "text": "Sektorové daně omezují investice a jejich náklady se přelévají do cen.",
+      "type": "citation",
+      "speaker": "Milan Klempíř",
+      "affiliation": "Svaz průmyslu a dopravy",
+      "timestamp": "1/85:31",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3282_highlight_01.jpg",
+      "context": "Ekonomická teorie i empirické studie (např. OECD či MMF) potvrzují, že sektorové daně mohou snižovat motivaci k investicím a vést k přenosu nákladů na konečné spotřebitele. Míra tohoto přenosu se však liší podle konkrétního odvětví a elasticity poptávky."
+    },
+    {
+      "text": "Stát začíná platit až ve chvíli, kdy je dálnice zprovozněna a slouží řidičům.",
+      "type": "citation",
+      "speaker": "Ivan Bednárik",
+      "affiliation": "Ministerstvo dopravy",
+      "timestamp": "1/182:25",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3282_highlight_02.jpg",
+      "context": "Toto tvrzení se pravděpodobně vztahuje k projektům typu PPP (Public-Private Partnership). V těchto modelech stát skutečně často začíná splácet investici až po dokončení stavby a zahájení jejího provozu, čímž se riziko nedokončení přenáší na koncesionáře."
+    }
+  ],
+  "controversial": [
+    {
+      "statement": "**Návrh na zmrazení platů politiků do roku 2030 (tisk 35)**\n* **Kdo:** Předkladatelé (Babiš, Okamura, Macinka).\n* **Co:** Zmrazení platové základny na úrovni roku 2025.\n* **Proč:** Politicky citlivé téma v době ekonomické nejistoty; opozice jej označuje za nutnou úsporu, koalice za populismus.\n* **Čas:** 1/218:18",
+      "speaker": "Jan Síla",
+      "affiliation": "ANO",
+      "timestamp": "1/236:11",
+      "screenshot_path": "https://f003.backblazeb2.com/file/cz-psp-videoarchive/screenshots/event_3282_controversy_00.jpg",
+      "context": "Návrh zákona (sněmovní tisk č. 35) skutečně navrhuje zmrazení platové základny představitelů státní moci na úrovni roku 2025. Jde o politicky deklarovaný krok opozice, jehož dopady na státní rozpočet jsou předmětem politického sporu o efektivitu a symboliku úspor."
+    }
+  ],
+  "quality": {
+    "transcript_quality": "partial",
+    "unintelligible_parts": true
+  },
+  "extras": null,
+  "model_hint": "gemini-3.1-flash-lite",
+  "created_at": "2026-12-31T15:12:42"
+}
